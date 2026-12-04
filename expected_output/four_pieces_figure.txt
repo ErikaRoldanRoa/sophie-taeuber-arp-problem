@@ -1,0 +1,8 @@
+# python3 python/four_pieces.py --figure 4
+n=4: 8250 distinct convex pieces; 15515 partitions into four; forms {'Y-T': 1992, 'chord': 13042, 'pinwheel': 232, 'two-Y': 249}; four equal areas {'chord': 12}, of which pairwise non-congruent 0
+  chord: areas [20, 24, 24, 28], defect 8
+  two-Y: areas [12, 14, 31, 39], defect 27
+  Y-T: areas [12, 24, 29, 31], defect 19
+  pinwheel: areas [16, 19, 29, 32], defect 16
+  wrote partitions/four_forms_hex4.json
+exit 0

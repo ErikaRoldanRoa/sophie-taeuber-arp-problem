@@ -1,0 +1,21 @@
+hex(3) [boxes + lowcell]: 54 cells; 2067 convex polyiamonds placed inside, 64 congruence classes (0.0s)
+    window 27..27: 36 placed pieces, no cover, 10 nodes, complete=1 (0.1s)
+  defect <= 0: IMPOSSIBLE (52 windows excluded by the area sum, 1 searched exhaustively, 10 nodes, 0.1s)
+    window 26..27: 60 placed pieces, no cover, 22 nodes, complete=1 (0.1s)
+    window 27..28: 60 placed pieces, no cover, 14 nodes, complete=1 (0.1s)
+  defect <= 1: IMPOSSIBLE (51 windows excluded by the area sum, 2 searched exhaustively, 36 nodes, 0.1s)
+    window 8..10: 251 placed pieces, no cover, 436 nodes, complete=1 (0.1s)
+    window 10..12: 288 placed pieces, no cover, 333 nodes, complete=1 (0.1s)
+    window 17..19: 138 placed pieces, no cover, 28 nodes, complete=1 (0.1s)
+    window 25..27: 84 placed pieces, no cover, 26 nodes, complete=1 (0.1s)
+    window 26..28: 84 placed pieces, no cover, 26 nodes, complete=1 (0.1s)
+    window 27..29: 60 placed pieces, no cover, 14 nodes, complete=1 (0.1s)
+  defect <= 2: IMPOSSIBLE (47 windows excluded by the area sum, 6 searched exhaustively, 863 nodes, 0.1s)
+    window 6..9: 438 placed pieces, COVER FOUND, 146 nodes, complete=0 (0.1s)
+    window 7..10: 401 placed pieces, no cover, 6050 nodes, complete=1 (0.1s)
+    window 8..11: 389 placed pieces, no cover, 1804 nodes, complete=1 (0.1s)
+    window 9..12: 332 placed pieces, no cover, 762 nodes, complete=1 (0.1s)
+  defect <= 3: ACHIEVED in window 6..9; 7 pieces, areas [6, 7, 7, 8, 8, 9, 9] (0.1s)
+  witness: witnesses/hex3_defect3_boxes.json
+TOTAL TIME 0.3s
+exit 0

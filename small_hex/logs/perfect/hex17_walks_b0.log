@@ -1,0 +1,12 @@
+# command: python3 hexdefect.py walks 17 --to 0 --divisor-areas --jobs 4 --timeout 1800
+# code: commit 86aeef5
+# engines: compiled with cc -O2 (Apple clang version 21.0.0 (clang-2100.3.34.2))
+# machine: macOS-26.7.1-arm64-arm-64bit, Python 3.11.5
+# started: 2026-11-17 15:41 local time
+hex(17) [walks + dlx]: 1734 cells; 115915 convex polyiamonds placed inside, 74 congruence classes (only the pieces whose area divides the area of the hexagon) (32.2s)
+    window 289..289: 16860 placed pieces, no cover, 66 nodes, complete=1 (74.9s)
+    window 578..578: 15726 placed pieces, no cover, 118 nodes, complete=1 (52.5s)
+    window 867..867: 4944 placed pieces, no cover, 94 nodes, complete=1 (2.3s)
+  defect <= 0: IMPOSSIBLE (1730 windows excluded by the area sum, 3 searched exhaustively, 278 nodes, 82.4s)
+TOTAL TIME 114.6s
+exit 0

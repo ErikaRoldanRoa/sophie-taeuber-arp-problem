@@ -1,0 +1,17 @@
+# python3 python/four_piece_lemmas.py 16 10
+n=2: apex (both classes) mismatches=0 equal pairs=12; half-hexagon ok=True bisecting chords=0 classes=0; YY configs=5 mismatches=0 equal outer pairs=3
+n=3: apex (both classes) mismatches=0 equal pairs=24; half-hexagon ok=True bisecting chords=0 classes=0; YY configs=28 mismatches=0 equal outer pairs=8
+n=4: apex (both classes) mismatches=0 equal pairs=36; half-hexagon ok=True bisecting chords=2 classes=2; YY configs=83 mismatches=0 equal outer pairs=17
+n=5: apex (both classes) mismatches=0 equal pairs=48; half-hexagon ok=True bisecting chords=0 classes=0; YY configs=184 mismatches=0 equal outer pairs=28
+n=6: apex (both classes) mismatches=0 equal pairs=60; half-hexagon ok=True bisecting chords=0 classes=0; YY configs=345 mismatches=0 equal outer pairs=43
+n=7: apex (both classes) mismatches=0 equal pairs=72; half-hexagon ok=True bisecting chords=0 classes=0; YY configs=580 mismatches=0 equal outer pairs=60
+n=8: apex (both classes) mismatches=0 equal pairs=84; half-hexagon ok=True bisecting chords=2 classes=2; YY configs=903 mismatches=0 equal outer pairs=81
+n=9: apex (both classes) mismatches=0 equal pairs=96; half-hexagon ok=True bisecting chords=0 classes=0; YY configs=1328 mismatches=0 equal outer pairs=104
+n=10: apex (both classes) mismatches=0 equal pairs=108; half-hexagon ok=True bisecting chords=0 classes=0; YY configs=1869 mismatches=0 equal outer pairs=131
+n=11: apex (both classes) mismatches=0 equal pairs=120; half-hexagon ok=True bisecting chords=0 classes=0
+n=12: apex (both classes) mismatches=0 equal pairs=132; half-hexagon ok=True bisecting chords=2 classes=2
+n=13: apex (both classes) mismatches=0 equal pairs=144; half-hexagon ok=True bisecting chords=0 classes=0
+n=14: apex (both classes) mismatches=0 equal pairs=156; half-hexagon ok=True bisecting chords=0 classes=0
+n=15: apex (both classes) mismatches=0 equal pairs=168; half-hexagon ok=True bisecting chords=0 classes=0
+n=16: apex (both classes) mismatches=0 equal pairs=180; half-hexagon ok=True bisecting chords=2 classes=2
+exit 0

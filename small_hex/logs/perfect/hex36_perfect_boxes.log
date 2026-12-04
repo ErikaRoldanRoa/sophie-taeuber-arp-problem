@@ -1,0 +1,17 @@
+# command: engine/perfect_boxes 36
+# code: commit b868596
+# compiled with cc -O2 (Apple clang version 21.0.0 (clang-2100.3.34.2))
+# machine: macOS-26.7.1-arm64-arm-64bit
+# started: 2026-11-17 22:43 local time
+hex(36) [perfect_boxes]: 7776 cells; 7292960 convex polyiamonds placed inside, 690 congruence classes (only the pieces whose area divides the area of the hexagon) (1.4s)
+    window 432..432: 452436 placed pieces, no cover, 162802322063 nodes, complete=1 (165958.8s)
+    window 486..486: 451138 placed pieces, no cover, 818436 nodes, complete=1 (1.8s)
+    window 648..648: 418698 placed pieces, no cover, 40714144 nodes, complete=1 (36.4s)
+    window 864..864: 534010 placed pieces, no cover, 142140921 nodes, complete=1 (172.9s)
+    window 972..972: 530244 placed pieces, no cover, 3011890 nodes, complete=1 (4.4s)
+    window 1296..1296: 467876 placed pieces, no cover, 401385 nodes, complete=1 (1.2s)
+    window 1944..1944: 401569 placed pieces, no cover, 8206 nodes, complete=1 (0.9s)
+    window 2592..2592: 256290 placed pieces, no cover, 1032 nodes, complete=1 (0.8s)
+    window 3888..3888: 62940 placed pieces, no cover, 290 nodes, complete=1 (0.4s)
+  defect <= 0: IMPOSSIBLE (7766 windows excluded by the area sum, 9 searched exhaustively, 162989418367 nodes, 166179.0s)
+exit 0

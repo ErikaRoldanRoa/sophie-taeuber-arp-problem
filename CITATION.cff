@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below and, if relevant, this repository together with the commit you ran."
+type: software
+title: "The Sophie Taeuber-Arp Problem: companion repository"
+abstract: "Code and outputs for the paper The Sophie Taeuber-Arp Problem: Partitioning Hexagons into Non-Congruent Convex Polyiamonds: the count of convex polyiamonds by area; censuses of the partitions of a hexagon into two, three and four convex polyiamonds; two independent programs for the least defect of three pieces, with the checks of its proofs; exhaustive searches for the least defect of every hexagon of side at most 12 by two independent implementations (pieces from lattice half-planes; pieces as closed lattice walks), each covering every side up to 12, and for sides 3, 4 and 5 also an integer program for each window, with the stored optimal partitions and their checkers; and exhaustive searches for perfect partitions, where the half-plane program searched every side up to 38, the walk program every side up to 23, and a third program written from the definitions every side from 14 to 38, so that every side up to 38 is searched by at least two programs."
+authors:
+  - family-names: Roldán
+    given-names: Érika
+    affiliation: "Section de mathématiques, Université de Genève; Max Planck Institute for Mathematics in the Sciences, Leipzig; and Department of Statistical Learning, ScaDS.AI, Leipzig University"
+    email: roldan@mis.mpg.de
+repository-code: "https://github.com/ErikaRoldanRoa/sophie-taeuber-arp-problem"
+# Licensed by part (see LICENSE): MIT for the code; CC BY 4.0 for the documentation, data and expected outputs.
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Mondrian problem
+  - tessellations
+  - convex polyiamonds
+  - triangular lattice
+  - Pell equations
+  - exhaustive search
+preferred-citation:
+  type: article
+  title: "The Sophie Taeuber-Arp Problem: Partitioning Hexagons into Non-Congruent Convex Polyiamonds"
+  authors:
+    - family-names: Roldán
+      given-names: Érika
+  year: 2026

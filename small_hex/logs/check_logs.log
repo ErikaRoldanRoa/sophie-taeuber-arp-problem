@@ -1,0 +1,16 @@
+# python3 check_logs.py
+  n  S(n)  classes  placed pieces   windows searched / all, at defect S(n) - 1
+  1    2        3             18     0 / 5     same counts of windows; second program also run on its own
+  2    4       21            327     7 / 23    same counts of windows; second program also run on its own
+  3    3       64           2067     6 / 53    same counts of windows; second program also run on its own
+  4    4      149           8249    18 / 95    same counts of windows; second program also run on its own
+  5    3      294          25150    11 / 149   same counts of windows; second program also run on its own
+  6    4      524          64109    23 / 215   same windows, window by window
+  7    4      864         143721    26 / 293   same windows, window by window
+  8    4     1347         292431    31 / 383   same windows, window by window
+  9    5     2005         551526    44 / 485   same windows, window by window
+ 10    4     2879         978527    39 / 599   same windows, window by window
+ 11    3     4008        1650979    18 / 725   same windows, window by window
+ 12    2     5441        2670641    16 / 863   same windows, window by window
+every value of the table is backed by the two programs and a witness accepted by both checkers
+exit 0

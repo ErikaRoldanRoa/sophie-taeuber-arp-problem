@@ -1,0 +1,21 @@
+# command: python3 hexdefect.py boxes 30 --to 0 --divisor-areas --engine lowcell_big --jobs 4 --timeout 1800
+# code: commit 86aeef5
+# engines: compiled with cc -O2 (Apple clang version 21.0.0 (clang-2100.3.34.2))
+# machine: macOS-26.7.1-arm64-arm-64bit, Python 3.11.5
+# started: 2026-11-17 15:54 local time
+hex(30) [boxes + lowcell_big]: 5400 cells; 5992008 convex polyiamonds placed inside, 753 congruence classes (only the pieces whose area divides the area of the hexagon) (103.3s)
+    window 270..270: 235785 placed pieces, no cover, 617855 nodes, complete=1 (50.1s)
+    window 450..450: 197826 placed pieces, no cover, 177629 nodes, complete=1 (32.2s)
+    window 600..600: 275902 placed pieces, no cover, 3098891 nodes, complete=1 (7.2s)
+    window 540..540: 322608 placed pieces, no cover, 66612795 nodes, complete=1 (92.0s)
+    window 675..675: 414696 placed pieces, no cover, 940640 nodes, complete=1 (45.9s)
+    window 900..900: 265946 placed pieces, no cover, 57323 nodes, complete=1 (51.1s)
+    window 1080..1080: 273687 placed pieces, no cover, 25105 nodes, complete=1 (64.6s)
+    window 1350..1350: 272065 placed pieces, no cover, 1868 nodes, complete=1 (46.6s)
+    window 1800..1800: 151545 placed pieces, no cover, 1132 nodes, complete=1 (27.6s)
+    window 2700..2700: 51294 placed pieces, no cover, 298 nodes, complete=1 (4.2s)
+    window 300..300: 253884 placed pieces, no cover, 1349061283 nodes, complete=1 (497.2s)
+    window 360..360: 268941 placed pieces, UNDECIDED (stopped after 1800s)
+  defect <= 0: UNDECIDED (1 windows stopped by the time limit: [360]; 11 searched exhaustively, 1845.5s)
+TOTAL TIME 1948.8s
+exit 0

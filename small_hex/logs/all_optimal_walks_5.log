@@ -1,0 +1,27 @@
+pieces enumerated by lattice walks in 40.3s
+hex(1): 3 congruence classes fit; 18 convex polyiamonds placed inside
+  minimum defect 2: 12 partitions as placed, 1 up to the symmetries of the hexagon, 1 different sets of pieces (0.0s)
+    3 pieces, areas [1, 2, 3], 1 arrangement(s) up to symmetry
+hex(2): 21 congruence classes fit; 327 convex polyiamonds placed inside
+  minimum defect 4: 240 partitions as placed, 20 up to the symmetries of the hexagon, 8 different sets of pieces (0.1s)
+    6 pieces, areas [2, 3, 4, 4, 5, 6], 2 arrangement(s) up to symmetry
+    6 pieces, areas [2, 3, 4, 4, 5, 6], 11 arrangement(s) up to symmetry
+    4 pieces, areas [4, 4, 8, 8], 2 arrangement(s) up to symmetry
+    4 pieces, areas [4, 5, 7, 8], 1 arrangement(s) up to symmetry
+    4 pieces, areas [4, 5, 7, 8], 1 arrangement(s) up to symmetry
+    4 pieces, areas [4, 5, 7, 8], 1 arrangement(s) up to symmetry
+    4 pieces, areas [4, 5, 7, 8], 1 arrangement(s) up to symmetry
+    4 pieces, areas [4, 5, 7, 8], 1 arrangement(s) up to symmetry
+hex(3): 64 congruence classes fit; 2067 convex polyiamonds placed inside
+  minimum defect 3: 108 partitions as placed, 9 up to the symmetries of the hexagon, 2 different sets of pieces (1.0s)
+    7 pieces, areas [6, 7, 7, 8, 8, 9, 9], 4 arrangement(s) up to symmetry
+    7 pieces, areas [6, 7, 7, 8, 8, 9, 9], 5 arrangement(s) up to symmetry
+hex(4): 149 congruence classes fit; 8249 convex polyiamonds placed inside
+  minimum defect 4: 96 partitions as placed, 8 up to the symmetries of the hexagon, 2 different sets of pieces (26.7s)
+    10 pieces, areas [8, 8, 8, 9, 9, 10, 10, 11, 11, 12], 1 arrangement(s) up to symmetry
+    10 pieces, areas [8, 8, 8, 9, 9, 10, 10, 11, 11, 12], 7 arrangement(s) up to symmetry
+hex(5): 294 congruence classes fit; 25150 convex polyiamonds placed inside
+  minimum defect 3: 12 partitions as placed, 1 up to the symmetries of the hexagon, 1 different sets of pieces (45.6s)
+    4 pieces, areas [36, 37, 38, 39], 1 arrangement(s) up to symmetry
+TOTAL TIME 113.7s
+exit 0

@@ -1,0 +1,6 @@
+# python3 python/cover_census.py hex3 5
+{"n": 2, "r": 3, "total": 113, "counts": {"F": 99, "B=3; vertices=Y": 14}, "D_r": 6, "seconds": 0.0}
+{"n": 3, "r": 3, "total": 314, "counts": {"F": 276, "B=3; vertices=Y": 38}, "D_r": 8, "seconds": 0.0}
+{"n": 4, "r": 3, "total": 617, "counts": {"F": 543, "B=3; vertices=Y": 74}, "D_r": 5, "seconds": 0.1}
+{"n": 5, "r": 3, "total": 1022, "counts": {"F": 900, "B=3; vertices=Y": 122}, "D_r": 9, "seconds": 0.2}
+exit 0

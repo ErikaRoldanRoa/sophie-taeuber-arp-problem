@@ -1,0 +1,5 @@
+# python3 python/converse_cuts.py 40 --control
+191178 two-chord partitions, 2 <= n <= 40, congruence ignored; proof steps checked at each
+n where the smallest two-chord defect reaches ceil(3/2 delta_min) exactly when delta_min is attained at an x with 4 | x - n, and then equals (3/2) delta_min: 19 of 39
+CONTROL (criterion shifted by 2): 20 exceptions, the first [(3, 6, 3, True), (5, 9, 9, False), (6, 12, 12, False)]
+exit 0

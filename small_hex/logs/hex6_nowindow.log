@@ -1,0 +1,7 @@
+hex(6) [boxes + nowindow]: 216 cells; 64109 convex polyiamonds placed inside, 524 congruence classes; every piece in one instance (1.3s)
+  spread <= 0: IMPOSSIBLE, no window, no area-sum test (7845 nodes, 0.1s)
+  spread <= 1: IMPOSSIBLE, no window, no area-sum test (356328 nodes, 0.3s)
+  spread <= 2: IMPOSSIBLE, no window, no area-sum test (7210939 nodes, 5.4s)
+  spread <= 3: IMPOSSIBLE, no window, no area-sum test (161666352 nodes, 103.1s)
+TOTAL TIME 110.2s
+exit 0

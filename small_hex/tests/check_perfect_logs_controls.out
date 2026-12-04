@@ -1,0 +1,19 @@
+# python3 tests/check_perfect_logs_controls.py 38
+passes on the untouched copy of the logs
+  detected  c01_box_window_deleted
+  detected  c02_third_placed_changed
+  detected  c03_box_cover_found
+  detected  c04_third_no_exit
+  detected  c05_third_nodes_far
+  detected  c06_box_classes_changed
+  detected  c07_box_summary_searched
+  detected  c08_box_not_complete
+  detected  c09_walk_placed_changed
+  detected  c10_hex13_walk_window_deleted
+  detected  c11_third_impossible_lost
+  detected  c12_box_window_of_width_one
+  detected  c13_third_window_moved
+  detected  c14_box_inventory_placed
+  detected  c15_third_log_missing
+check_perfect_logs.py passes on the folder and fails on every corruption
+exit 0

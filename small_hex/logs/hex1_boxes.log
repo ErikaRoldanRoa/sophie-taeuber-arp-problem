@@ -1,0 +1,8 @@
+hex(1) [boxes + lowcell]: 6 cells; 18 convex polyiamonds placed inside, 3 congruence classes (0.0s)
+  defect <= 0: IMPOSSIBLE (5 windows excluded by the area sum, 0 searched exhaustively, 0 nodes, 0.0s)
+  defect <= 1: IMPOSSIBLE (5 windows excluded by the area sum, 0 searched exhaustively, 0 nodes, 0.0s)
+    window 1..3: 18 placed pieces, COVER FOUND, 4 nodes, complete=0 (0.1s)
+  defect <= 2: ACHIEVED in window 1..3; 3 pieces, areas [1, 2, 3] (0.1s)
+  witness: witnesses/hex1_defect2_boxes.json
+TOTAL TIME 0.1s
+exit 0

@@ -1,0 +1,17 @@
+# the b-file of OEIS A096004, downloaded by the user (see README.md)
+b096004.txt
+# compiled engines
+small_hex/engine/lowcell
+small_hex/engine/lowcell_big
+small_hex/engine/dlx
+small_hex/engine/nowindow
+small_hex/engine/highcell
+small_hex/engine/perfect_boxes
+small_hex/third/perfect_search
+small_hex/third/brute2
+out_walks_n*.txt
+# Python bytecode
+__pycache__/
+*.pyc
+# macOS
+.DS_Store

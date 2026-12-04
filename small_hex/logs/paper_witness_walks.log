@@ -1,0 +1,3 @@
+witnesses/hex4_defect4_boxes.json: hex(4), 10 pieces, areas [8, 8, 8, 9, 9, 10, 10, 11, 11, 12], defect 4: exact cover, every piece convex, pairwise non-congruent (walk geometry)
+witnesses/hex5_defect3_boxes.json: hex(5), 4 pieces, areas [36, 37, 38, 39], defect 3: exact cover, every piece convex, pairwise non-congruent (walk geometry)
+exit 0

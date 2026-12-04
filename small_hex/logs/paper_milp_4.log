@@ -1,0 +1,49 @@
+hex(4): board area 96; enumerating convex polyiamonds area 1..95 ...
+usable pieces fitting hex(4): 149 (expect 149)
+enumeration ready in 38.6s
+  écart <= 1: window 23..24 infeasible (8 shapes, 960 placements)
+  écart <= 1: window 24..25 infeasible (7 shapes, 804 placements)
+  écart <= 1: window 31..32 infeasible (7 shapes, 696 placements)
+  écart <= 1: window 32..33 infeasible (6 shapes, 540 placements)
+  écart <= 1: window 47..48 infeasible (6 shapes, 240 placements)
+  écart <= 1: window 48..49 infeasible (3 shapes, 108 placements)
+==> écart <= 1 is IMPOSSIBLE (89 windows ruled out by area-sum, 6 by MILP)
+  écart <= 2: window 15..17 infeasible (8 shapes, 1536 placements)
+  écart <= 2: window 18..20 infeasible (7 shapes, 1188 placements)
+  écart <= 2: window 22..24 infeasible (11 shapes, 1500 placements)
+  écart <= 2: window 23..25 infeasible (10 shapes, 1212 placements)
+  écart <= 2: window 24..26 infeasible (9 shapes, 984 placements)
+  écart <= 2: window 30..32 infeasible (11 shapes, 1068 placements)
+  écart <= 2: window 31..33 infeasible (9 shapes, 864 placements)
+  écart <= 2: window 32..34 infeasible (8 shapes, 684 placements)
+  écart <= 2: window 46..48 infeasible (10 shapes, 396 placements)
+  écart <= 2: window 47..49 infeasible (6 shapes, 240 placements)
+  écart <= 2: window 48..50 infeasible (4 shapes, 168 placements)
+==> écart <= 2 is IMPOSSIBLE (84 windows ruled out by area-sum, 11 by MILP)
+  écart <= 3: window 9..12 infeasible (9 shapes, 2016 placements)
+  écart <= 3: window 12..15 infeasible (11 shapes, 2016 placements)
+  écart <= 3: window 14..17 infeasible (11 shapes, 2112 placements)
+  écart <= 3: window 15..18 infeasible (10 shapes, 1920 placements)
+  écart <= 3: window 17..20 infeasible (8 shapes, 1428 placements)
+  écart <= 3: window 18..21 infeasible (8 shapes, 1344 placements)
+  écart <= 3: window 21..24 infeasible (12 shapes, 1656 placements)
+  écart <= 3: window 22..25 infeasible (13 shapes, 1752 placements)
+  écart <= 3: window 23..26 infeasible (12 shapes, 1392 placements)
+  écart <= 3: window 24..27 infeasible (12 shapes, 1296 placements)
+  écart <= 3: window 29..32 infeasible (12 shapes, 1164 placements)
+  écart <= 3: window 30..33 infeasible (13 shapes, 1236 placements)
+  écart <= 3: window 31..34 infeasible (11 shapes, 1008 placements)
+  écart <= 3: window 32..35 infeasible (11 shapes, 888 placements)
+  écart <= 3: window 45..48 infeasible (12 shapes, 492 placements)
+  écart <= 3: window 46..49 infeasible (10 shapes, 396 placements)
+  écart <= 3: window 47..50 infeasible (7 shapes, 300 placements)
+  écart <= 3: window 48..51 infeasible (6 shapes, 216 placements)
+==> écart <= 3 is IMPOSSIBLE (77 windows ruled out by area-sum, 18 by MILP)
+  écart <= 4: FOUND (window m=8, 2952 placements)
+==> écart <= 4 is ACHIEVABLE; witness: {'disjoint': True, 'covers': True, 'convex': True, 'distinct': True, 'areas': [8, 8, 8, 9, 9, 10, 10, 11, 11, 12], 'defect': 4}
+
+CONCLUSION: the exact minimum defect of hex(4) is 4.
+optimal witness (areas [8, 8, 8, 9, 9, 10, 10, 11, 11, 12], defect 4) written to <temporary folder>/independent/sets_hex4_4.json
+
+TOTAL TIME 52.8s
+exit 0

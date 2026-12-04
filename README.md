@@ -1,0 +1,151 @@
+# The Sophie Taeuber-Arp Problem
+
+Companion repository for the paper *The Sophie Taeuber-Arp Problem: Partitioning Hexagons into
+Non-Congruent Convex Polyiamonds* by Érika Roldán (2026).
+
+It contains the programs behind every computational statement of the paper, with their outputs: the
+count of convex polyiamonds by area (Section 2); censuses of all partitions of the hexagon into two,
+three and four convex polyiamonds, which test Theorem 1, Lemma 3.1 and Propositions 4.4 and 7.1; two
+independent programs for the least defect $D_3(n)$ of three pieces, for every $n \le 300$ and
+$n = 306, 571$ (Table 1, Observation 5.6), and the programs that test the proofs of Sections 4 to 7;
+exhaustive searches for the least defect $S_\triangle(n)$ of every hexagon of side $n \le 12$
+(Table 2, Observation 9.1) by two independent implementations (pieces from lattice half-planes;
+pieces as closed lattice walks), each covering every side up to 12, and for sides 3, 4 and 5 also
+an integer program for each window, with the stored optimal partitions and the programs that check
+them; and exhaustive searches for perfect partitions (Observation 8.1), where the half-plane
+program searched every side up to 38, the walk program every side up to 23, and a third program
+written from the definitions every side from 14 to 38, so that every side up to 38 is searched by
+at least two programs. Statement, table and figure numbers refer to the paper.
+
+---
+
+## Author
+
+**Érika Roldán**, Section de mathématiques, Université de Genève; Max Planck Institute for
+Mathematics in the Sciences, Leipzig; and Department of Statistical Learning, ScaDS.AI, Leipzig
+University · roldan@mis.mpg.de
+
+---
+
+## The mathematics
+
+The regular hexagon $\mathrm{hex}(n)$ of side $n$ is made of $6n^2$ unit triangles of the triangular
+lattice, and a convex polyiamond is a convex union of unit triangles. The Sophie Taeuber-Arp problem
+asks for a partition of $\mathrm{hex}(n)$ into at least two pairwise non-congruent convex
+polyiamonds whose areas are as close as possible. The defect of a partition is the difference
+between its largest and smallest areas, $S_\triangle(n)$ is the least defect, $D_r(n)$ the least
+defect with exactly $r$ pieces, and a partition is perfect when its defect is zero.
+
+The paper proves that no partition into two, three or four pairwise non-congruent convex
+polyiamonds is perfect, for every $n$; that every partition into three convex polyiamonds is made by
+two chords or by three cuts meeting at $120^\circ$ (Theorem 1); that $D_3(n) \ge 3$ for $n \ge 2$,
+with equality exactly when $x^2 - 3n^2 = -2$ has a solution in positive integers with
+$4 \mid x - n$ (Theorem 2); and that no partition into four pieces is perfect (Theorem 3). By
+exhaustive search it gives $S_\triangle(n)$ for every $n \le 12$ and finds no perfect partition for
+$n \le 38$.
+
+---
+
+## What this repository computes
+
+| Claim of the paper | Script | How |
+|---|---|---|
+| Section 2.3 (Proposition 2.6) and Appendix A: $c(k)$, the number of convex polyiamonds of area $k$ up to congruence, agrees with OEIS A096004 for every $k \le 2000$; $c(k) = 1$ there only for $k \in \{1, 2, 3, 5\}$ | `python/ck_bfile_check.py`, `python/ck_pairs_check.py` | Every quadruple $(s, t, a, d)$ of Section 2, its side tuple, and its class under the 12 symmetries; compared term by term with the b-file of A096004; `ck_pairs_check.py` builds, for every $k \le 200\,000$ other than 1, 2, 3 and 5, two non-congruent convex polyiamonds of area $k$, lists the classes of areas 1 to 5, and checks that the same construction fails at $k = 5$ |
+| Lemma 2.3 and Corollary 2.4: every partition into two pieces is a chord cut, and $D_2(n) = 8n - 2$ | `python/cover_census.py hex2 8` | Exact cover by two convex polyiamonds, assuming nothing about the cut: exactly $3(2n - 1)$ partitions for $2 \le n \le 8$, all chord cuts |
+| Theorem 1 and Proposition 4.4: two forms of a partition into three pieces, none perfect | `python/three_pieces.py`, `python/cover_census.py hex3 5` | Every partition of $\mathrm{hex}(n)$ into three convex polyiamonds, $n \le 6$: none of neither form, none perfect; the census of `cover_census.py`, which shares no code with it, gives the same counts for $2 \le n \le 5$ |
+| Propositions 4.2, 4.3 and 4.6: the areas of the wedges of a Y-partition and the least defects | `python/y_case_validation.py` | Every interior apex, both classes, $2 \le n \le 8$: the formulas against the triangles; $D(y) \ge 3d(2n - d)$; the minima $6n - 3$ and, off the mirrors, $12n - 5$, with their equality sets |
+| Observation 5.6 and Table 1: $D_3(n)$ for $n \le 300$ and $n = 306, 571$ | `python/d3_fast.py`, `python/d3_polygons.py`, `python/r3_exact_structure.py` | `d3_fast.py` runs over the configurations of Theorem 1 with cumulative cell counts, testing congruence only between pieces of equal area; `d3_polygons.py` builds every piece of a two-chord partition as an exact polygon (and those of the Y-partitions for $n \le 100$; above, it uses the formulas of Proposition 4.2) and shares no code with it; `r3_exact_structure.py` counts the cells of each piece directly ($3 \le n \le 20$). The three agree wherever they overlap |
+| The statements after Observation 5.6: which partitions are optimal, $D_3(n) \le 2\lfloor n\sqrt3\rfloor + 1$ with equality exactly at $n = 24, 95, 129, 177, 248, 282$, the largest ratio $D_3(129)/129$ | `python/d3_polygons.py --kinds`, `python/d3_conjecture_test.py` | Every optimal configuration is listed by kind (T-partition, two parallel chords, two other full chords, Y-partition) |
+| Theorem 2, Propositions 5.3 and 6.1, Corollary 6.2 | `python/two_chord_checks.py`, `python/two_cuts_cells.py`, `python/two_cuts_polygons.py`, `python/converse_cuts.py` (and `--control`) | All two-chord partitions into pairwise non-congruent pieces, $2 \le n \le 300$: defect at least 3, equal to 3 only at $n = 11, 153$; the partition of Proposition 5.3 for $4 \le n \le 20000$; the pieces of Proposition 6.1 as cells for $n \le 48$ and as polygons for $n \le 2000$ (no shared code); the bound of Corollary 5.2 attained exactly where Corollary 6.2 says, among the values of `d3_fast.py` and among all two-chord partitions with congruence ignored, $2 \le n \le 300$ |
+| Conjecture 6.3: the formula gives every computed $D_3(n)$ | `python/d3_conjecture_test.py` | The formula, with $\mathrm{II}(x)$ over all second cuts, at every computed $n$ |
+| Lemma 3.1 and Proposition 7.1: the angle count and the four forms of a partition into four pieces | `python/four_pieces_census.py` (with `python/r4_core.py`), `python/four_pieces.py`, `python/four_pieces_junctions.py` | Every partition of $\mathrm{hex}(n)$ into four convex polyiamonds, $2 \le n \le 8$: only the four forms, the angle count on each; for $2 \le n \le 6$ the two other programs, which share no code with it and build the pieces in the same way, give the same forms |
+| Figure 4: each partition shown has the least defect of its form among the partitions of $\mathrm{hex}(4)$ into four pairwise non-congruent pieces | `python/four_pieces.py --figure 4` | All partitions of $\mathrm{hex}(4)$ into four convex polyiamonds, sorted by the forms of Proposition 7.1: the least defects of the four forms are 8, 27, 19 and 16; it rewrites `python/partitions/four_forms_hex4.json`, the partitions the figure draws |
+| Lemmas 4.7, 7.2 and 7.3 | `python/four_piece_lemmas.py` | Areas by direct cell counts and congruence by canonical forms: every interior apex in both classes for $2 \le n \le 16$, every pair of Y-junctions joined in direction $0^\circ$, as in the proof, for $2 \le n \le 10$, and every lattice line through the half hexagon for $2 \le n \le 16$ |
+| Theorem 3: four pieces of equal area | `python/four_pieces_census.py`, the searches of Observation 8.1 | For even $n \le 8$, four pieces of equal area occur only at $n = 4$ and $n = 8$, each time with two congruent pieces; no perfect partition into four pieces for even $4 \le n \le 38$ |
+| Observation 9.1 and Tables 2 and 3: $S_\triangle(n)$ for $n \le 12$ | `small_hex/hexdefect.py` with `small_hex/engine/`, `small_hex/small_hex_boxes.py`, `small_hex/independent/`, `small_hex/check_logs.py` | Two implementations that share no code for the pieces, the area check or the search (pieces as boxes, or as closed lattice walks); each rules out every window of defect $S_\triangle(n) - 1$ and stores an optimal partition, and for $3 \le n \le 5$ an integer program in `independent/` also checks each window. `check_logs.py` reads the table back from the logs and the witnesses |
+| Section 9: for $6 \le n \le 10$ the least defect with at most five pieces is 6, 7, 8, 13 and 8, so every optimal partition of these hexagons has at least six pieces | `small_hex/hexdefect.py boxes N --min-area M` and `walks N --min-area M`, with $M = n^2 + 1$ (logs `small_hex/logs/hexN_fivepieces_{boxes,walks}.log`) | The search of Observation 9.1 restricted to the pieces of area larger than $n^2$, by both implementations, each with its witness; a partition into at most five pieces with defect below $n^2/4$ uses only such pieces |
+| Section 9: every optimal partition for $n \le 7$, and the partitions of Table 4 | `small_hex/hexdefect.py countall`, `small_hex/all_optimal_walks.py`, `small_hex/check_witness_walks.py` | Counts by both implementations; the unit-triangle witnesses (the optimal partitions of Table 2, `hex1..7_all_optimal.json`, and the five-piece minima `*_minarea*.json`; `witness_hex1..5_defect*.json` are in an earlier area/sides/box-bounds format) are checked by both geometries |
+| Observation 8.1: no perfect partition for $n \le 38$ | `small_hex/hexdefect.py`, `small_hex/engine/perfect_boxes.c`, `small_hex/third/perfect_search.c`, `small_hex/check_perfect_logs.py` | For every pair $(n, r)$ left by the conditions (N1) to (N3), an exact-cover search by the box program ($n \le 38$, in C for $n \ge 30$), the walk program ($n \le 23$) and a third program written from the definitions ($14 \le n \le 38$); `check_perfect_logs.py` reads back from the logs that every pair was searched completely by two programs with no cover |
+
+**Scope.** The proofs of the paper do not use these computations, except Observations 5.6, 8.1 and
+9.1, which are computations. Every program uses exact integer arithmetic for what it decides, except
+where its first lines say otherwise.
+
+---
+
+## What's inside
+
+| Folder | Contents |
+|---|---|
+| `python/` | The programs of Sections 2 to 7; `partitions/` the partitions drawn in Figure 4 |
+| `data/` | `d3_results.json`: the values of $D_3(n)$ written by `d3_fast.py` |
+| `expected_output/` | The output of each step of `reproduce.sh` |
+| `small_hex/` | The searches of Sections 8 and 9: the driver `hexdefect.py`, the first implementation `small_hex_boxes.py` with its compiled searches in `engine/`, the walk scripts `all_optimal_walks.py` and `min_defect_walks.py`, the third program in `third/` (with `third/brute2.c`, brute force on $\mathrm{hex}(2)$), the checkers `check_logs.py`, `check_perfect_logs.py` and `check_witness_walks.py`, and `verify_paper_claims.sh` |
+| `small_hex/logs/` | The logs of the searches; `logs/perfect/` those at defect 0, for $14 \le n \le 38$. Each log header (`# code:` and `# machine:`) names the commit of the development repository in which it ran (that repository is not public) and the machine |
+| `small_hex/witnesses/` | The optimal partitions of the paper's Table 2 as lists of unit triangles; `witness_hex1..5_defect*.json` in an earlier format (areas, sides, box bounds); and the five-piece minima `*_minarea*.json` of Section 9 |
+| `small_hex/tests/` | Negative controls for the two log checkers: each corrupts one file and must make the checker fail |
+| `small_hex/independent/` | The second implementation, kept byte for byte as first written (`SHA256SUMS.txt`); some docstrings there name helper files of the folder where it was written, which the searches do not use |
+
+---
+
+## How to run
+
+The stored outputs were made with Python 3.11.5, `numpy==1.26.4` and `scipy==1.17.1` (pinned in
+`requirements.txt`; `scipy` is used only by the integer programs of `small_hex/independent/`), and
+Apple clang 21.0.0 for the C programs of `small_hex/`. Because `numpy==1.26.4` does not install on
+Python 3.13 or later, a newer Python needs current unpinned releases (`pip install numpy scipy`,
+with `numpy >= 2.1`) instead of `pip install -r requirements.txt`.
+
+```bash
+sh reproduce.sh --check               # Sections 2 to 7: rerun in a temporary directory and compare with expected_output/
+sh reproduce.sh --check ck_pairs_check cover_census_hex2   # check only the steps named
+sh reproduce.sh d3_fast d3_polygons   # rerun only the steps named and overwrite their files in place
+sh reproduce.sh                       # rerun every step in place (about three hours on one core)
+```
+
+`sh reproduce.sh --check` runs in a temporary copy of `python/` and `data/` and compares each
+step's output and exit code against `expected_output/<step>.txt`, ignoring only the four timing
+patterns listed at the top of `reproduce.sh`. Warning: a bare `sh reproduce.sh` (without
+`--check`) runs in place and rewrites `expected_output/<step>.txt` (`expected_output/*.txt` when
+no step is named), `data/d3_results.json` (in step `d3_fast`), and
+`python/partitions/four_forms_hex4.json` (in step `four_pieces_figure`). The step
+`ck_bfile_check` needs the b-file of A096004 saved as `b096004.txt` (or named by the variable
+`B096004`): `https://oeis.org/A096004/b096004.txt`; when that file is absent, a full
+`sh reproduce.sh --check` skips `ck_bfile_check` (`SKIP`), whereas naming `ck_bfile_check`
+explicitly fails.
+
+```bash
+cd small_hex
+for e in lowcell dlx nowindow highcell perfect_boxes; do cc -O2 -o engine/$e engine/$e.c; done
+cc -O2 -DMAXW=160 -DMAXCW=4096 -o engine/lowcell_big engine/lowcell.c   # boards over 1024 cells
+cc -O2 -o third/perfect_search third/perfect_search.c   # named hexsearch / hexsearch_perfect in its header
+./verify_paper_claims.sh            # n <= 5 again, in a temporary copy, compared with logs/paper_*.log
+./verify_paper_claims.sh --milp     # also rerun the three integer programs (3 <= n <= 5)
+./verify_paper_claims.sh --twelve   # also rerun the box program for 6 <= n <= 12 and check_logs.py
+python3 check_logs.py               # Tables 2 and 3, read back from logs/ and witnesses/
+python3 check_perfect_logs.py 38    # Observation 8.1, read back from logs/perfect/ and third/
+python3 tests/check_logs_controls.py; python3 tests/check_perfect_logs_controls.py 38
+python3 hexdefect.py boxes 7        # one hexagon again with the first implementation
+python3 hexdefect.py walks 7        # and with the second
+```
+
+Run the programs without `python -O`: their checks are assert statements, and they refuse `-O` (apart from `small_hex/independent/`, kept as first written).
+
+**Run times** on an Apple M5 Pro, one core per program, with other programs running: under a minute for most
+steps of `reproduce.sh`; `four_pieces_census` 4 minutes, `d3_fast` 7, `d3_polygons` 8, `two_chord_defect3` and
+`converse_cuts` 10 each, `four_pieces` 12, `four_pieces_junctions` about 90 (78 of them for $n = 6$). In
+`small_hex/`, the checks of the logs take seconds, `verify_paper_claims.sh` a few minutes, and the searches
+themselves from seconds ($n \le 5$) to hours ($n = 9$, about three hours of computing time); the searches of
+Observation 8.1 for the largest $n$ ran for days.
+
+---
+
+## License
+
+The code is under the MIT License; the documentation, the data and the expected outputs under
+Creative Commons Attribution 4.0 International (CC BY 4.0). See `LICENSE` for which file is under
+which.
+
+## How to cite
+
+Please cite the paper, and if relevant this repository with the commit you ran (`CITATION.cff`).

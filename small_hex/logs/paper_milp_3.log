@@ -1,0 +1,45 @@
+== Part A: convex polyiamonds by area (own enumeration) ==
+  area  1: 1
+  area  2: 1
+  area  3: 1
+  area  4: 2
+  area  5: 1
+  area  6: 2
+  area  7: 2
+  area  8: 3
+  area  9: 2
+  area 10: 2
+  area 11: 2
+  area 12: 3
+  area 13: 2
+  area 14: 3
+  area 15: 3
+  ...
+  total distinct convex polyiamonds of area <= 54: 212 (across 54 areas)
+  [ok] convex counts 1..10 match the grow-cell independent enumeration
+  convex polyiamonds usable as pieces (area < 54) that fit in hex(3): 64 (expected 64)
+
+== Part B: area-multiset necessary condition for écart <= 2 ==
+  windows that survive the area-sum test (need the full tiling check):
+    m=8 window 8..10: 1 area-multisets, e.g. (2, 2, 2)
+    m=10 window 10..12: 1 area-multisets, e.g. (2, 2, 1)
+    m=17 window 17..19: 1 area-multisets, e.g. (1, 1, 1)
+    m=25 window 25..27: 1 area-multisets, e.g. (0, 0, 2)
+    m=26 window 26..28: 2 area-multisets, e.g. (0, 2, 0)
+    m=27 window 27..29: 1 area-multisets, e.g. (2, 0, 0)
+
+== Part C: independent exact-cover check (HiGHS MILP) ==
+  window 8..10: 7 shapes, 744 placements -> NO exact cover
+  window 10..12: 6 shapes, 528 placements -> NO exact cover
+  window 17..19: 5 shapes, 300 placements -> NO exact cover
+  window 25..27: 4 shapes, 144 placements -> NO exact cover
+  window 26..28: 5 shapes, 144 placements -> NO exact cover
+  window 27..29: 4 shapes, 120 placements -> NO exact cover
+
+  CONCLUSION: no écart <= 2 partition of hex(3) exists (independent MILP check).
+
+== Part D: verify the recorded écart=3 solutions ==
+  solution 0: pieces=7 disjoint=True covers=True convex=True distinct=True areas_ok=True écart=3
+  solution 1: pieces=7 disjoint=True covers=True convex=True distinct=True areas_ok=True écart=3
+  [ok] recorded écart=3 solutions are valid (7 convex, pairwise non-congruent pieces tiling hex(3)).
+exit 0

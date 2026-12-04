@@ -1,0 +1,6 @@
+# python3 python/ck_bfile_check.py 2000 b096004.txt
+pairs (s,t) scanned: 16138
+k with c(k) != b-file: []
+k with c(k) == 1: [1, 2, 3, 5]
+c(1..20) = [1, 1, 1, 2, 1, 2, 2, 3, 2, 2, 2, 3, 2, 3, 3, 5, 2, 3, 3, 4]
+exit 0

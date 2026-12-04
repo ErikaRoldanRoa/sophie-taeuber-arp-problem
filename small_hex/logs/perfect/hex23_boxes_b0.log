@@ -1,0 +1,12 @@
+# command: python3 hexdefect.py boxes 23 --to 0 --divisor-areas --engine lowcell_big --jobs 4 --timeout 1800
+# code: commit 75cfe07
+# engines: compiled with cc -O2 (Apple clang version 21.0.0 (clang-2100.3.34.2))
+# machine: macOS-26.7.1-arm64-arm-64bit, Python 3.11.5
+# started: 2026-11-17 15:36 local time
+hex(23) [boxes + lowcell_big]: 3174 cells; 280458 convex polyiamonds placed inside, 98 congruence classes (only the pieces whose area divides the area of the hexagon) (23.7s)
+    window 529..529: 48198 placed pieces, no cover, 316 nodes, complete=1 (14.2s)
+    window 1058..1058: 43572 placed pieces, no cover, 259 nodes, complete=1 (5.5s)
+    window 1587..1587: 17328 placed pieces, no cover, 148 nodes, complete=1 (0.9s)
+  defect <= 0: IMPOSSIBLE (3170 windows excluded by the area sum, 3 searched exhaustively, 723 nodes, 20.0s)
+TOTAL TIME 43.7s
+exit 0

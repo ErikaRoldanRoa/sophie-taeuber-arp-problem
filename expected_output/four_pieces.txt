@@ -1,0 +1,7 @@
+# python3 python/four_pieces.py 2 3 4 5 6
+n=2: 328 distinct convex pieces; 1025 partitions into four; forms {'Y-T': 120, 'chord': 878, 'pinwheel': 12, 'two-Y': 15}; four equal areas {}, of which pairwise non-congruent 0
+n=3: 2068 distinct convex pieces; 5367 partitions into four; forms {'Y-T': 672, 'chord': 4535, 'pinwheel': 76, 'two-Y': 84}; four equal areas {}, of which pairwise non-congruent 0
+n=4: 8250 distinct convex pieces; 15515 partitions into four; forms {'Y-T': 1992, 'chord': 13042, 'pinwheel': 232, 'two-Y': 249}; four equal areas {'chord': 12}, of which pairwise non-congruent 0
+n=5: 25151 distinct convex pieces; 33945 partitions into four; forms {'Y-T': 4416, 'chord': 28453, 'pinwheel': 524, 'two-Y': 552}; four equal areas {}, of which pairwise non-congruent 0
+n=6: 64110 distinct convex pieces; 63131 partitions into four; forms {'Y-T': 8280, 'chord': 52824, 'pinwheel': 992, 'two-Y': 1035}; four equal areas {}, of which pairwise non-congruent 0
+exit 0

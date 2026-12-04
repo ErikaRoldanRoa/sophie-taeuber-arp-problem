@@ -1,0 +1,6 @@
+hex(17): 1734 cells; 115915 convex polyiamonds placed inside (the hexagon left out), 74 congruence classes; area formula 2st-a^2-d^2 wrong on 0 pieces; 0 tight tuples with no cell
+  window 289..289: 16860 placed pieces, no cover, 117 nodes (0.0s)
+  window 578..578: 15726 placed pieces, no cover, 118 nodes (0.0s)
+  window 867..867: 4944 placed pieces, no cover, 93 nodes (0.0s)
+hex(17), defect <= 0: 1730 windows ruled out by the area check, 3 searched [A in 1..1733] part 0 of 1, 0 with a cover, 328 nodes (0.1s)
+exit 0

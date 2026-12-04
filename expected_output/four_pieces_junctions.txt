@@ -1,0 +1,17 @@
+# sh -c for n in 2 3 4 5 6; do python3 python/four_pieces_junctions.py $n || exit 1; done
+n=2: 328 distinct convex pieces
+convex 4-partitions: 1025  (0.0s)
+types: {'F': 878, 'TY': 120, 'YY': 15, 'PW': 12}
+n=3: 2068 distinct convex pieces
+convex 4-partitions: 5367  (1.1s)
+types: {'F': 4535, 'TY': 672, 'YY': 84, 'PW': 76}
+n=4: 8250 distinct convex pieces
+convex 4-partitions: 15515  (36.4s)
+types: {'F': 13042, 'TY': 1992, 'YY': 249, 'PW': 232}
+n=5: 25151 distinct convex pieces
+convex 4-partitions: 33945  (535.8s)
+types: {'F': 28453, 'TY': 4416, 'YY': 552, 'PW': 524}
+n=6: 64110 distinct convex pieces
+convex 4-partitions: 63131  (4691.3s)
+types: {'F': 52824, 'TY': 8280, 'YY': 1035, 'PW': 992}
+exit 0

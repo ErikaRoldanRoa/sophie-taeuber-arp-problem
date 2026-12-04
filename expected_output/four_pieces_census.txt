@@ -1,0 +1,62 @@
+# sh -c for n in 2 3 4 5 6 7 8; do python3 python/four_pieces_census.py $n || exit 1; done
+n=2: triangles=24 distinct convex pieces (boxes)=328  [0.0s]
+  r4_core convexity cross-check: 0 non-convex boxes (expect 0)
+  convex 4-partitions: 1025  [0.0s]
+  equal-area (all pieces area 6) partitions by type: {}; PERFECT (pairwise non-congruent): 0
+  types: F=878 YY=15 TY=120 PW=12 OTHER=0
+  master identity B + sum(deg-2) = 6 failures: 0  (over 1025 partitions)
+  (type,B,sum(deg-2)) distribution: {('F', 3, 3): 36, ('F', 4, 2): 633, ('F', 5, 1): 204, ('F', 6, 0): 5, ('PW', 3, 3): 12, ('TY', 4, 2): 120, ('YY', 4, 2): 15}
+  TY (k, branch angle) distribution: {(1, 60): 24, (1, 120): 24, (1, 240): 24, (1, 300): 24, (2, 60): 6, (2, 120): 6, (2, 240): 6, (2, 300): 6}
+  done [0.0s]
+n=3: triangles=54 distinct convex pieces (boxes)=2068  [0.0s]
+  r4_core convexity cross-check: 0 non-convex boxes (expect 0)
+  convex 4-partitions: 5367  [0.0s]
+  types: F=4535 YY=84 TY=672 PW=76 OTHER=0
+  master identity B + sum(deg-2) = 6 failures: 0  (over 5367 partitions)
+  (type,B,sum(deg-2)) distribution: {('F', 3, 3): 228, ('F', 4, 2): 3189, ('F', 5, 1): 1068, ('F', 6, 0): 50, ('PW', 3, 3): 76, ('TY', 4, 2): 672, ('YY', 4, 2): 84}
+  TY (k, branch angle) distribution: {(1, 60): 84, (1, 120): 84, (1, 240): 84, (1, 300): 84, (2, 60): 54, (2, 120): 54, (2, 240): 54, (2, 300): 54, (3, 60): 24, (3, 120): 24, (3, 240): 24, (3, 300): 24, (4, 60): 6, (4, 120): 6, (4, 240): 6, (4, 300): 6}
+  done [0.3s]
+n=4: triangles=96 distinct convex pieces (boxes)=8250  [0.0s]
+  r4_core convexity cross-check: 0 non-convex boxes (expect 0)
+  convex 4-partitions: 15515  [0.4s]
+  equal-area (all pieces area 24) partitions by type: {'F': 12}; PERFECT (pairwise non-congruent): 0
+  types: F=13042 YY=249 TY=1992 PW=232 OTHER=0
+  master identity B + sum(deg-2) = 6 failures: 0  (over 15515 partitions)
+  (type,B,sum(deg-2)) distribution: {('F', 3, 3): 696, ('F', 4, 2): 9123, ('F', 5, 1): 3048, ('F', 6, 0): 175, ('PW', 3, 3): 232, ('TY', 4, 2): 1992, ('YY', 4, 2): 249}
+  TY (k, branch angle) distribution: {(1, 60): 180, (1, 120): 180, (1, 240): 180, (1, 300): 180, (2, 60): 138, (2, 120): 138, (2, 240): 138, (2, 300): 138, (3, 60): 96, (3, 120): 96, (3, 240): 96, (3, 300): 96, (4, 60): 54, (4, 120): 54, (4, 240): 54, (4, 300): 54, (5, 60): 24, (5, 120): 24, (5, 240): 24, (5, 300): 24, (6, 60): 6, (6, 120): 6, (6, 240): 6, (6, 300): 6}
+  done [1.4s]
+n=5: triangles=150 distinct convex pieces (boxes)=25151  [0.0s]
+  r4_core convexity cross-check: 0 non-convex boxes (expect 0)
+  convex 4-partitions: 33945  [2.0s]
+  types: F=28453 YY=552 TY=4416 PW=524 OTHER=0
+  master identity B + sum(deg-2) = 6 failures: 0  (over 33945 partitions)
+  (type,B,sum(deg-2)) distribution: {('F', 3, 3): 1572, ('F', 4, 2): 19851, ('F', 5, 1): 6612, ('F', 6, 0): 418, ('PW', 3, 3): 524, ('TY', 4, 2): 4416, ('YY', 4, 2): 552}
+  TY (k, branch angle) distribution: {(1, 60): 312, (1, 120): 312, (1, 240): 312, (1, 300): 312, (2, 60): 258, (2, 120): 258, (2, 240): 258, (2, 300): 258, (3, 60): 204, (3, 120): 204, (3, 240): 204, (3, 300): 204, (4, 60): 150, (4, 120): 150, (4, 240): 150, (4, 300): 150, (5, 60): 96, (5, 120): 96, (5, 240): 96, (5, 300): 96, (6, 60): 54, (6, 120): 54, (6, 240): 54, (6, 300): 54, (7, 60): 24, (7, 120): 24, (7, 240): 24, (7, 300): 24, (8, 60): 6, (8, 120): 6, (8, 240): 6, (8, 300): 6}
+  done [5.2s]
+n=6: triangles=216 distinct convex pieces (boxes)=64110  [0.0s]
+  r4_core convexity cross-check: 0 non-convex boxes (expect 0)
+  convex 4-partitions: 63131  [9.5s]
+  equal-area (all pieces area 54) partitions by type: {}; PERFECT (pairwise non-congruent): 0
+  types: F=52824 YY=1035 TY=8280 PW=992 OTHER=0
+  master identity B + sum(deg-2) = 6 failures: 0  (over 63131 partitions)
+  (type,B,sum(deg-2)) distribution: {('F', 3, 3): 2976, ('F', 4, 2): 36813, ('F', 5, 1): 12216, ('F', 6, 0): 819, ('PW', 3, 3): 992, ('TY', 4, 2): 8280, ('YY', 4, 2): 1035}
+  TY (k, branch angle) distribution: {(1, 60): 480, (1, 120): 480, (1, 240): 480, (1, 300): 480, (2, 60): 414, (2, 120): 414, (2, 240): 414, (2, 300): 414, (3, 60): 348, (3, 120): 348, (3, 240): 348, (3, 300): 348, (4, 60): 282, (4, 120): 282, (4, 240): 282, (4, 300): 282, (5, 60): 216, (5, 120): 216, (5, 240): 216, (5, 300): 216, (6, 60): 150, (6, 120): 150, (6, 240): 150, (6, 300): 150, (7, 60): 96, (7, 120): 96, (7, 240): 96, (7, 300): 96, (8, 60): 54, (8, 120): 54, (8, 240): 54, (8, 300): 54, (9, 60): 24, (9, 120): 24, (9, 240): 24, (9, 300): 24, (10, 60): 6, (10, 120): 6, (10, 240): 6, (10, 300): 6}
+  done [17.9s]
+n=7: triangles=294 distinct convex pieces (boxes)=143722  [0.1s]
+  r4_core convexity cross-check: 0 non-convex boxes (expect 0)
+  convex 4-partitions: 105549  [37.3s]
+  types: F=88209 YY=1740 TY=13920 PW=1680 OTHER=0
+  master identity B + sum(deg-2) = 6 failures: 0  (over 105549 partitions)
+  (type,B,sum(deg-2)) distribution: {('F', 3, 3): 5040, ('F', 4, 2): 61425, ('F', 5, 1): 20328, ('F', 6, 0): 1416, ('PW', 3, 3): 1680, ('TY', 4, 2): 13920, ('YY', 4, 2): 1740}
+  TY (k, branch angle) distribution: {(1, 60): 684, (1, 120): 684, (1, 240): 684, (1, 300): 684, (2, 60): 606, (2, 120): 606, (2, 240): 606, (2, 300): 606, (3, 60): 528, (3, 120): 528, (3, 240): 528, (3, 300): 528, (4, 60): 450, (4, 120): 450, (4, 240): 450, (4, 300): 450, (5, 60): 372, (5, 120): 372, (5, 240): 372, (5, 300): 372, (6, 60): 294, (6, 120): 294, (6, 240): 294, (6, 300): 294, (7, 60): 216, (7, 120): 216, (7, 240): 216, (7, 300): 216, (8, 60): 150, (8, 120): 150, (8, 240): 150, (8, 300): 150, (9, 60): 96, (9, 120): 96, (9, 240): 96, (9, 300): 96, (10, 60): 54, (10, 120): 54, (10, 240): 54, (10, 300): 54, (11, 60): 24, (11, 120): 24, (11, 240): 24, (11, 300): 24, (12, 60): 6, (12, 120): 6, (12, 240): 6, (12, 300): 6}
+  done [55.2s]
+n=8: triangles=384 distinct convex pieces (boxes)=292432  [0.2s]
+  r4_core convexity cross-check: 0 non-convex boxes (expect 0)
+  convex 4-partitions: 163673  [126.1s]
+  equal-area (all pieces area 96) partitions by type: {'TY': 12, 'F': 12}; PERFECT (pairwise non-congruent): 0
+  types: F=136664 YY=2709 TY=21672 PW=2628 OTHER=0
+  master identity B + sum(deg-2) = 6 failures: 0  (over 163673 partitions)
+  (type,B,sum(deg-2)) distribution: {('F', 3, 3): 7884, ('F', 4, 2): 95127, ('F', 5, 1): 31404, ('F', 6, 0): 2249, ('PW', 3, 3): 2628, ('TY', 4, 2): 21672, ('YY', 4, 2): 2709}
+  TY (k, branch angle) distribution: {(1, 60): 924, (1, 120): 924, (1, 240): 924, (1, 300): 924, (2, 60): 834, (2, 120): 834, (2, 240): 834, (2, 300): 834, (3, 60): 744, (3, 120): 744, (3, 240): 744, (3, 300): 744, (4, 60): 654, (4, 120): 654, (4, 240): 654, (4, 300): 654, (5, 60): 564, (5, 120): 564, (5, 240): 564, (5, 300): 564, (6, 60): 474, (6, 120): 474, (6, 240): 474, (6, 300): 474, (7, 60): 384, (7, 120): 384, (7, 240): 384, (7, 300): 384, (8, 60): 294, (8, 120): 294, (8, 240): 294, (8, 300): 294, (9, 60): 216, (9, 120): 216, (9, 240): 216, (9, 300): 216, (10, 60): 150, (10, 120): 150, (10, 240): 150, (10, 300): 150, (11, 60): 96, (11, 120): 96, (11, 240): 96, (11, 300): 96, (12, 60): 54, (12, 120): 54, (12, 240): 54, (12, 300): 54, (13, 60): 24, (13, 120): 24, (13, 240): 24, (13, 300): 24, (14, 60): 6, (14, 120): 6, (14, 240): 6, (14, 300): 6}
+  done [159.9s]
+exit 0

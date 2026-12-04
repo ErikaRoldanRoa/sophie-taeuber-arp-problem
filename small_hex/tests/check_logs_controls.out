@@ -1,0 +1,92 @@
+# python3 tests/check_logs_controls.py
+NOT DETECTED [c00_baseline] no corruption (must pass)
+      exit 0: every value of the table is backed by the two programs and a witness accepted by both checkers
+DETECTED     [c01_count_walks] hex8_walks.log: "31 searched" -> "30 searched" at defect 3
+      exit 1: AssertionError: ('hex8_walks.log', 3, '31 window lines, the summary says 30')
+DETECTED     [c02_count_boxes] hex8_boxes.log: "352 windows excluded" -> "351" at defect 3
+      exit 1: AssertionError: (8, 3, (351, 31))
+DETECTED     [c03_count_small] small_hex_boxes_1-5_all.log, hex(4): "18 searched" -> "17 searched" at defect 3
+      exit 1: AssertionError: (4, '3', 'windows listed and counted')
+DETECTED     [c04_count_both_consistent] (two edits) hex8 boxes AND walks: 352/31 -> 353/30 at defect 3 (window lines untouched)
+      exit 1: AssertionError: ('hex8_boxes.log', 3, '31 window lines, the summary says 30')
+DETECTED     [c05_window_line_deleted] hex8_boxes.log: one "window ..: no cover" line of defect 3 deleted
+      exit 1: AssertionError: ('hex8_boxes.log', 3, '30 window lines, the summary says 31')
+DETECTED     [c06_window_complete0] hex8_walks.log: one window line of defect 3 "complete=1" -> "complete=0"
+      exit 1: AssertionError: ('hex8_walks.log', 'not a complete search without cover', '    window 33..36: 8116 placed pieces, no cover, 168863 nodes, complete=0 (
+DETECTED     [c07_window_coverfound] hex12_boxes.log: a window of defect 1 "no cover" -> "COVER FOUND"
+      exit 1: AssertionError: ('hex12_boxes.log', 'not a complete search without cover', '    window 95..96: 28531 placed pieces, COVER FOUND, 19424920 nodes, compl
+DETECTED     [c08_window_undecided] hex10_walks.log: a window line of defect 3 replaced by "UNDECIDED (stopped after 60s)"
+      exit 1: AssertionError: ('hex10_walks.log', 'not a complete search without cover', '    window 45..48: 20469 placed pieces, UNDECIDED (stopped after 60s)')
+DETECTED     [c09_hex9_window_deleted] hex9_boxes.log: one of the 44 window lines of defect 4 deleted
+      exit 1: AssertionError: ('hex9_boxes.log', 4, '43 window lines, the summary says 44')
+DETECTED     [c10_hex9_window_complete0] hex9_boxes.log: the window 28..32 of defect 4 "complete=1" -> "complete=0"
+      exit 1: AssertionError: ('hex9_boxes.log', 'not a complete search without cover', '    window 28..32: 17001 placed pieces, no cover, 64662269035 nodes, comple
+DETECTED     [c11_hex9_missing_impossible] hex9_boxes.log: the line "defect <= 4: IMPOSSIBLE ..." deleted
+      exit 1: AssertionError: (9, [0, 1, 2, 3])
+DETECTED     [c12_missing_impossible_boxes] hex7_boxes.log: the line "defect <= 2: IMPOSSIBLE ..." deleted
+      exit 1: AssertionError: ('hex7_boxes.log', 3, 'a window of another width')
+DETECTED     [c13_missing_impossible_walks] hex12_walks.log: the line "defect <= 1: IMPOSSIBLE ..." deleted
+      exit 1: KeyError: 1
+DETECTED     [c14_impossible_to_undecided] hex10_walks.log: "defect <= 3: IMPOSSIBLE" -> "defect <= 3: UNDECIDED"
+      exit 1: KeyError: 3
+DETECTED     [c15_walks_small_min_defect] all_optimal_walks_5.log, hex(4): "minimum defect 4" -> "minimum defect 3"
+      exit 1: AssertionError
+DETECTED     [c16_extra_impossible] hex7_boxes.log: an extra line "defect <= 4: IMPOSSIBLE (267 ..., 26 ...)" appended
+      exit 1: AssertionError: ('hex7_boxes.log', 4, '0 window lines, the summary says 26')
+DETECTED     [c17_inventory_walks] hex7_walks.log: "143721 convex polyiamonds placed inside" -> 143722
+      exit 1: AssertionError: (7, 864, 143721, 864, 143722)
+DETECTED     [c18_inventory_classes_small] all_optimal_walks_5.log, hex(3): "64 congruence classes fit" -> 65
+      exit 1: AssertionError: (3, 64, 2067, 65, 2067)
+DETECTED     [c19_second_log_is_first] hex12_walks.log replaced by a copy of hex12_boxes.log (one program, two file names)
+      exit 1: AssertionError: ('hex12_walks.log', '[boxes + lowcell]', 'is not', '[walks + dlx]')
+DETECTED     [c20_witness_missing_cell] hex12_defect2_boxes.json: one cell removed from the first piece
+      exit 1: AssertionError: ('hex12_defect2_boxes.json', [214, 216, 216, 217])
+DETECTED     [c21_witness_cell_moved] hex10_defect4_boxes-dlx.json: one cell moved from piece 0 to piece 1 (still a cover)
+      exit 1: AssertionError: ('hex10_defect4_boxes-dlx.json', [43, 44, 44, 45, 45, 45, 47, 47, 48, 48, 48, 48, 48])
+DETECTED     [c22_witness_overlap] hex9_defect5_boxes-dlx.json: one cell of piece 0 replaced by a cell of piece 1
+      exit 1: AssertionError: ('hex9_defect5_boxes-dlx.json', 'logs_controls_z6cv5hr3/c22_witness_overlap/small_hex_boxes.py", line 475, in _check_cube_one\n    ass
+DETECTED     [c23_witness_congruent] hex1_all_optimal.json: hex(1) = three unit triangles + one trapezoid (defect 2, congruent pieces)
+      exit 1: AssertionError: ('hex1_all_optimal.json', '^^\n  File "<temporary folder>/check_logs_controls_z6cv5hr3/c23_witness_congr
+DETECTED     [c24_witness_empty] hex5_all_optimal.json replaced by {"n": 5, "defect": 3, "partitions": []} (no partition at all)
+      exit 1: AssertionError: ('hex5_all_optimal.json', 'holds no partition')
+DETECTED     [c25_witness_wrong_n] hex8_defect4_walks.json replaced by a copy of hex6_defect4_boxes.json (a partition of hex(6), defect 4)
+      exit 1: AssertionError: ('hex8_defect4_walks.json', 'is a partition of hex(6)')
+DETECTED     [c26_witness_wrong_n_all] hex3_all_optimal.json replaced by a copy of hex5_all_optimal.json (hex(5), defect 3)
+      exit 1: AssertionError: ('hex3_all_optimal.json', 'is a partition of hex(5)')
+DETECTED     [c27_witness_worse_defect] hex8_defect4_walks.json replaced by the defect-8 five-piece partition of hex(8)
+      exit 1: AssertionError: ('hex8_defect4_walks.json', [72, 76, 77, 79, 80])
+DETECTED     [c28_witness_merged] hex2_all_optimal.json: one partition, its pieces of area 2 and 3 merged into one piece
+      exit 1: AssertionError: ('hex2_all_optimal.json', [4, 4, 5, 5, 6])
+
+SUMMARY: 28 controls, 28 detected, 0 not detected
+  PASSES    c00_baseline
+  detected  c01_count_walks
+  detected  c02_count_boxes
+  detected  c03_count_small
+  detected  c04_count_both_consistent
+  detected  c05_window_line_deleted
+  detected  c06_window_complete0
+  detected  c07_window_coverfound
+  detected  c08_window_undecided
+  detected  c09_hex9_window_deleted
+  detected  c10_hex9_window_complete0
+  detected  c11_hex9_missing_impossible
+  detected  c12_missing_impossible_boxes
+  detected  c13_missing_impossible_walks
+  detected  c14_impossible_to_undecided
+  detected  c15_walks_small_min_defect
+  detected  c16_extra_impossible
+  detected  c17_inventory_walks
+  detected  c18_inventory_classes_small
+  detected  c19_second_log_is_first
+  detected  c20_witness_missing_cell
+  detected  c21_witness_cell_moved
+  detected  c22_witness_overlap
+  detected  c23_witness_congruent
+  detected  c24_witness_empty
+  detected  c25_witness_wrong_n
+  detected  c26_witness_wrong_n_all
+  detected  c27_witness_worse_defect
+  detected  c28_witness_merged
+check_logs.py passes on the folder and fails on every corruption
+exit 0

@@ -1,0 +1,5 @@
+hex(7) [walks + highcell], defect exactly 4: 36 partitions as placed, 3 up to the symmetries of the hexagon, 3 different sets of pieces; by number of pieces {6: 2, 9: 1} (39 windows, 213.5s)
+    6 pieces, areas [47, 48, 48, 49, 51, 51], 1 arrangement(s) up to symmetry
+    6 pieces, areas [47, 48, 48, 49, 51, 51], 1 arrangement(s) up to symmetry
+    9 pieces, areas [31, 31, 32, 32, 32, 32, 34, 35, 35], 1 arrangement(s) up to symmetry
+exit 0

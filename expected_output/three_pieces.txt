@@ -1,0 +1,20 @@
+# python3 python/three_pieces.py 1 2 3 4 5 6
+hex(1): 19 convex polyiamonds inside; 14 partitions into three: 12 two-chord only, 2 Y only, 0 of both forms, 0 of neither
+   chords: 12 with pairwise non-congruent pieces; smallest defect 2, 12 partitions as placed, areas [(1, 2, 3)]
+   Y: no partition into pairwise non-congruent pieces
+hex(2): 328 convex polyiamonds inside; 113 partitions into three: 99 two-chord only, 14 Y only, 0 of both forms, 0 of neither
+   chords: 90 with pairwise non-congruent pieces; smallest defect 6, 12 partitions as placed, areas [(5, 8, 11)]
+   Y: no partition into pairwise non-congruent pieces
+hex(3): 2068 convex polyiamonds inside; 314 partitions into three: 276 two-chord only, 38 Y only, 0 of both forms, 0 of neither
+   chords: 264 with pairwise non-congruent pieces; smallest defect 8, 24 partitions as placed, areas [(15, 16, 23)]
+   Y: 12 with pairwise non-congruent pieces; smallest defect 31, 12 partitions as placed, areas [(4, 15, 35)]
+hex(4): 8250 convex polyiamonds inside; 617 partitions into three: 543 two-chord only, 74 Y only, 0 of both forms, 0 of neither
+   chords: 522 with pairwise non-congruent pieces; smallest defect 5, 12 partitions as placed, areas [(29, 33, 34)]
+   Y: 36 with pairwise non-congruent pieces; smallest defect 43, 12 partitions as placed, areas [(12, 29, 55)]
+hex(5): 25151 convex polyiamonds inside; 1022 partitions into three: 900 two-chord only, 122 Y only, 0 of both forms, 0 of neither
+   chords: 876 with pairwise non-congruent pieces; smallest defect 9, 12 partitions as placed, areas [(47, 47, 56)]
+   Y: 72 with pairwise non-congruent pieces; smallest defect 55, 12 partitions as placed, areas [(24, 47, 79)]
+hex(6): 64110 convex polyiamonds inside; 1529 partitions into three: 1347 two-chord only, 182 Y only, 0 of both forms, 0 of neither
+   chords: 1314 with pairwise non-congruent pieces; smallest defect 12, 12 partitions as placed, areas [(64, 76, 76)]
+   Y: 120 with pairwise non-congruent pieces; smallest defect 67, 12 partitions as placed, areas [(40, 69, 107)]
+exit 0

@@ -1,0 +1,6 @@
+hex(11) [walks + dlx]: 726 cells; 1650979 convex polyiamonds placed inside, 4008 congruence classes (1920.2s)
+    window 240..243: 11886 placed pieces, COVER FOUND, 62 nodes, complete=0 (11.6s)
+  defect <= 3: ACHIEVED in window 240..243; 3 pieces, areas [240, 243, 243] (11.6s)
+  witness: witnesses/hex11_defect3_walks.json
+TOTAL TIME 1931.7s
+exit 0

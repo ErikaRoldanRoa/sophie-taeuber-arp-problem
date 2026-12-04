@@ -1,0 +1,4 @@
+hex(6) [boxes + lowcell], defect exactly 4: 384 partitions as placed, 32 up to the symmetries of the hexagon, 1 different sets of pieces; by number of pieces {15: 32} (36 windows, 271.1s)
+    15 pieces, areas [12, 12, 12, 13, 14, 14, 14, 15, 15, 15, 16, 16, 16, 16, 16], 32 arrangement(s) up to symmetry
+    one partition of each orbit: witnesses/hex6_all_optimal.json
+exit 0

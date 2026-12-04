@@ -1,0 +1,9 @@
+# python3 python/cover_census.py hex2 8
+{"n": 2, "r": 2, "total": 9, "counts": {"F": 9}, "D_r": 14, "seconds": 0.0}
+{"n": 3, "r": 2, "total": 15, "counts": {"F": 15}, "D_r": 22, "seconds": 0.0}
+{"n": 4, "r": 2, "total": 21, "counts": {"F": 21}, "D_r": 30, "seconds": 0.0}
+{"n": 5, "r": 2, "total": 27, "counts": {"F": 27}, "D_r": 38, "seconds": 0.1}
+{"n": 6, "r": 2, "total": 33, "counts": {"F": 33}, "D_r": 46, "seconds": 0.2}
+{"n": 7, "r": 2, "total": 39, "counts": {"F": 39}, "D_r": 54, "seconds": 0.8}
+{"n": 8, "r": 2, "total": 45, "counts": {"F": 45}, "D_r": 62, "seconds": 2.1}
+exit 0

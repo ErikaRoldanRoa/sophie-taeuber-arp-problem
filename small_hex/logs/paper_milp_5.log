@@ -1,0 +1,39 @@
+hex(5): board area 150; enumerating convex polyiamonds area 1..149 ...
+usable pieces fitting hex(5): 294
+enumeration ready in 222.4s
+  écart <= 1: window 37..38 infeasible (6 shapes, 1200 placements)
+  écart <= 1: window 49..50 infeasible (6 shapes, 516 placements)
+  écart <= 1: window 50..51 infeasible (6 shapes, 600 placements)
+  écart <= 1: window 74..75 infeasible (6 shapes, 228 placements)
+  écart <= 1: window 75..76 infeasible (7 shapes, 324 placements)
+==> écart <= 1 is IMPOSSIBLE (144 windows ruled out by area-sum, 5 by MILP)
+  écart <= 2: window 16..18 infeasible (10 shapes, 3144 placements)
+  écart <= 2: window 24..26 infeasible (9 shapes, 2592 placements)
+  écart <= 2: window 29..31 infeasible (9 shapes, 2232 placements)
+  écart <= 2: window 36..38 infeasible (10 shapes, 1704 placements)
+  écart <= 2: window 37..39 infeasible (9 shapes, 1716 placements)
+  écart <= 2: window 48..50 infeasible (11 shapes, 1128 placements)
+  écart <= 2: window 49..51 infeasible (9 shapes, 816 placements)
+  écart <= 2: window 50..52 infeasible (10 shapes, 1152 placements)
+  écart <= 2: window 73..75 infeasible (9 shapes, 456 placements)
+  écart <= 2: window 74..76 infeasible (9 shapes, 432 placements)
+  écart <= 2: window 75..77 infeasible (8 shapes, 372 placements)
+==> écart <= 2 is IMPOSSIBLE (138 windows ruled out by area-sum, 11 by MILP)
+  écart <= 3: window 13..16 infeasible (13 shapes, 4752 placements)
+  écart <= 3: window 15..18 infeasible (13 shapes, 4164 placements)
+  écart <= 3: window 16..19 infeasible (13 shapes, 3984 placements)
+  écart <= 3: window 17..20 infeasible (11 shapes, 3192 placements)
+  écart <= 3: window 20..23 infeasible (10 shapes, 3504 placements)
+  écart <= 3: window 23..26 infeasible (12 shapes, 3576 placements)
+  écart <= 3: window 24..27 infeasible (12 shapes, 3396 placements)
+  écart <= 3: window 28..31 infeasible (13 shapes, 3108 placements)
+  écart <= 3: window 29..32 infeasible (15 shapes, 3360 placements)
+  écart <= 3: window 35..38 infeasible (14 shapes, 2400 placements)
+  écart <= 3: FOUND (window m=36, 2220 placements)
+==> écart <= 3 is ACHIEVABLE; witness: {'disjoint': True, 'covers': True, 'convex': True, 'distinct': True, 'areas': [36, 37, 38, 39], 'defect': 3}
+
+CONCLUSION: the exact minimum defect of hex(5) is 3.
+optimal witness (areas [36, 37, 38, 39], defect 3) written to <temporary folder>/independent/sets_hex5_3.json
+
+TOTAL TIME 264.8s
+exit 0

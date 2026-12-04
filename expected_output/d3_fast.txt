@@ -1,0 +1,309 @@
+# sh -c python3 python/d3_fast.py 300 2 && python3 python/d3_fast.py 306 306 && python3 python/d3_fast.py 571 571
+n=  2  D3=    6  kind=1  areas=[5, 8, 11]  unconstr=    0  checks=  7  t=  0.00s  
+n=  3  D3=    8  kind=1  areas=[15, 16, 23]  unconstr=    0  checks= 11  t=  0.00s  OK
+n=  4  D3=    5  kind=1  areas=[29, 33, 34]  unconstr=    0  checks= 11  t=  0.00s  OK
+n=  5  D3=    9  kind=1  areas=[47, 47, 56]  unconstr=    0  checks= 11  t=  0.00s  OK
+n=  6  D3=   12  kind=1  areas=[64, 76, 76]  unconstr=    0  checks= 11  t=  0.00s  OK
+n=  7  D3=    9  kind=1  areas=[95, 95, 104]  unconstr=    0  checks= 12  t=  0.00s  OK
+n=  8  D3=   20  kind=1  areas=[116, 132, 136]  unconstr=    0  checks= 11  t=  0.00s  OK
+n=  9  D3=   25  kind=1  areas=[150, 161, 175]  unconstr=    0  checks= 10  t=  0.00s  OK
+n= 10  D3=   23  kind=1  areas=[189, 199, 212]  unconstr=    0  checks= 11  t=  0.01s  OK
+n= 11  D3=    3  kind=1  areas=[240, 243, 243]  unconstr=    0  checks= 12  t=  0.01s  OK
+n= 12  D3=   21  kind=1  areas=[276, 291, 297]  unconstr=    0  checks= 11  t=  0.00s  OK
+n= 13  D3=   43  kind=1  areas=[315, 341, 358]  unconstr=    0  checks= 10  t=  0.01s  OK
+n= 14  D3=   36  kind=1  areas=[380, 380, 416]  unconstr=    0  checks= 12  t=  0.01s  OK
+n= 15  D3=   19  kind=1  areas=[440, 451, 459]  unconstr=    0  checks= 11  t=  0.01s  OK
+n= 16  D3=   24  kind=1  areas=[504, 504, 528]  unconstr=    0  checks= 12  t=  0.02s  OK
+n= 17  D3=   39  kind=1  areas=[552, 591, 591]  unconstr=    0  checks= 11  t=  0.01s  OK
+n= 18  D3=   28  kind=1  areas=[637, 642, 665]  unconstr=    0  checks= 11  t=  0.01s  OK
+n= 19  D3=   48  kind=1  areas=[695, 728, 743]  unconstr=    0  checks= 11  t=  0.01s  OK
+n= 20  D3=   50  kind=1  areas=[775, 800, 825]  unconstr=    0  checks= 10  t=  0.02s  OK
+n= 21  D3=   54  kind=1  areas=[855, 882, 909]  unconstr=    0  checks= 10  t=  0.01s  
+n= 22  D3=   12  kind=1  areas=[960, 972, 972]  unconstr=    0  checks= 12  t=  0.02s  
+n= 23  D3=   34  kind=1  areas=[1037, 1066, 1071]  unconstr=    0  checks= 11  t=  0.02s  
+n= 24  D3=   83  kind=0  areas=[1105, 1163, 1188]  unconstr=    0  checks= 10  t=  0.02s  
+n= 25  D3=   71  kind=1  areas=[1224, 1231, 1295]  unconstr=    0  checks= 11  t=  0.02s  
+n= 26  D3=   33  kind=1  areas=[1337, 1349, 1370]  unconstr=    0  checks= 11  t=  0.02s  
+n= 27  D3=   33  kind=1  areas=[1447, 1447, 1480]  unconstr=    0  checks= 12  t=  0.02s  
+n= 28  D3=   72  kind=1  areas=[1520, 1592, 1592]  unconstr=    0  checks= 11  t=  0.02s  
+n= 29  D3=   53  kind=1  areas=[1659, 1675, 1712]  unconstr=    0  checks= 11  t=  0.02s  
+n= 30  D3=   76  kind=1  areas=[1760, 1804, 1836]  unconstr=    0  checks= 11  t=  0.03s  
+n= 31  D3=   69  kind=1  areas=[1886, 1925, 1955]  unconstr=    0  checks= 11  t=  0.03s  
+n= 32  D3=   91  kind=1  areas=[2001, 2051, 2092]  unconstr=    0  checks= 10  t=  0.03s  
+n= 33  D3=   27  kind=1  areas=[2160, 2187, 2187]  unconstr=    0  checks= 12  t=  0.04s  
+n= 34  D3=   43  kind=1  areas=[2284, 2325, 2327]  unconstr=    0  checks= 11  t=  0.03s  
+n= 35  D3=  113  kind=1  areas=[2383, 2471, 2496]  unconstr=    0  checks= 10  t=  0.03s  
+n= 36  D3=  112  kind=1  areas=[2548, 2568, 2660]  unconstr=    0  checks= 10  t=  0.04s  
+n= 37  D3=   47  kind=1  areas=[2720, 2727, 2767]  unconstr=    0  checks= 11  t=  0.05s  
+n= 38  D3=   36  kind=1  areas=[2876, 2876, 2912]  unconstr=    0  checks= 12  t=  0.05s  
+n= 39  D3=  111  kind=1  areas=[2968, 3079, 3079]  unconstr=    0  checks= 11  t=  0.05s  
+n= 40  D3=   84  kind=1  areas=[3161, 3194, 3245]  unconstr=    0  checks= 11  t=  0.05s  
+n= 41  D3=  104  kind=1  areas=[3311, 3360, 3415]  unconstr=    0  checks= 11  t=  0.05s  
+n= 42  D3=   82  kind=1  areas=[3483, 3536, 3565]  unconstr=    0  checks= 11  t=  0.05s  
+n= 43  D3=  117  kind=1  areas=[3659, 3659, 3776]  unconstr=    0  checks= 11  t=  0.06s  
+n= 44  D3=   48  kind=1  areas=[3840, 3888, 3888]  unconstr=    0  checks= 12  t=  0.07s  
+n= 45  D3=   57  kind=1  areas=[4017, 4059, 4074]  unconstr=    0  checks= 11  t=  0.06s  
+n= 46  D3=  136  kind=1  areas=[4148, 4264, 4284]  unconstr=    0  checks= 11  t=  0.07s  
+n= 47  D3=  159  kind=1  areas=[4352, 4391, 4511]  unconstr=    0  checks= 10  t=  0.06s  
+n= 48  D3=   65  kind=1  areas=[4585, 4589, 4650]  unconstr=    0  checks= 11  t=  0.07s  
+n= 49  D3=   33  kind=1  areas=[4791, 4791, 4824]  unconstr=    0  checks= 12  t=  0.08s  
+n= 50  D3=  135  kind=1  areas=[4934, 4997, 5069]  unconstr=    0  checks= 10  t=  0.07s  
+n= 51  D3=  121  kind=1  areas=[5143, 5199, 5264]  unconstr=    0  checks= 11  t=  0.08s  
+n= 52  D3=  132  kind=1  areas=[5348, 5396, 5480]  unconstr=    0  checks= 11  t=  0.09s  
+n= 53  D3=   89  kind=1  areas=[5566, 5633, 5655]  unconstr=    0  checks= 11  t=  0.09s  
+n= 54  D3=  132  kind=1  areas=[5788, 5788, 5920]  unconstr=    0  checks= 11  t=  0.09s  
+n= 55  D3=   75  kind=1  areas=[6000, 6075, 6075]  unconstr=    0  checks= 12  t=  0.10s  
+n= 56  D3=   71  kind=1  areas=[6236, 6273, 6307]  unconstr=    0  checks= 11  t=  0.10s  
+n= 57  D3=  153  kind=1  areas=[6399, 6543, 6552]  unconstr=    0  checks= 11  t=  0.11s  
+n= 58  D3=  200  kind=1  areas=[6637, 6710, 6837]  unconstr=    0  checks= 10  t=  0.10s  
+n= 59  D3=   96  kind=1  areas=[6923, 6944, 7019]  unconstr=    0  checks= 11  t=  0.11s  
+n= 60  D3=   24  kind=1  areas=[7192, 7192, 7216]  unconstr=    0  checks= 12  t=  0.12s  
+n= 61  D3=  148  kind=1  areas=[7367, 7444, 7515]  unconstr=    0  checks= 10  t=  0.11s  
+n= 62  D3=  164  kind=1  areas=[7605, 7690, 7769]  unconstr=    0  checks= 10  t=  0.11s  
+n= 63  D3=  160  kind=1  areas=[7871, 7912, 8031]  unconstr=    0  checks= 11  t=  0.12s  
+n= 64  D3=   90  kind=1  areas=[8135, 8216, 8225]  unconstr=    0  checks= 11  t=  0.13s  
+n= 65  D3=  141  kind=1  areas=[8403, 8403, 8544]  unconstr=    0  checks= 11  t=  0.14s  
+n= 66  D3=  108  kind=1  areas=[8640, 8748, 8748]  unconstr=    0  checks= 12  t=  0.15s  
+n= 67  D3=   85  kind=1  areas=[8941, 8967, 9026]  unconstr=    0  checks= 11  t=  0.14s  
+n= 68  D3=  172  kind=1  areas=[9136, 9300, 9308]  unconstr=    0  checks= 11  t=  0.15s  
+n= 69  D3=  219  kind=1  areas=[9420, 9507, 9639]  unconstr=    0  checks= 10  t=  0.14s  
+n= 70  D3=  133  kind=1  areas=[9741, 9785, 9874]  unconstr=    0  checks= 11  t=  0.16s  
+n= 71  D3=    9  kind=1  areas=[10079, 10079, 10088]  unconstr=    0  checks= 12  t=  0.18s  
+n= 72  D3=  155  kind=1  areas=[10286, 10377, 10441]  unconstr=    0  checks= 11  t=  0.17s  
+n= 73  D3=  213  kind=1  areas=[10547, 10667, 10760]  unconstr=    0  checks= 10  t=  0.16s  
+n= 74  D3=  188  kind=1  areas=[10880, 10908, 11068]  unconstr=    0  checks= 11  t=  0.18s  
+n= 75  D3=   95  kind=1  areas=[11190, 11275, 11285]  unconstr=    0  checks= 11  t=  0.19s  
+n= 76  D3=  144  kind=1  areas=[11504, 11504, 11648]  unconstr=    0  checks= 11  t=  0.19s  
+n= 77  D3=  147  kind=1  areas=[11760, 11907, 11907]  unconstr=    0  checks= 11  t=  0.20s  
+n= 78  D3=   99  kind=1  areas=[12132, 12141, 12231]  unconstr=    0  checks= 11  t=  0.20s  
+n= 79  D3=  200  kind=1  areas=[12359, 12528, 12559]  unconstr=    0  checks= 11  t=  0.21s  
+n= 80  D3=  232  kind=1  areas=[12689, 12790, 12921]  unconstr=    0  checks= 10  t=  0.20s  
+n= 81  D3=  176  kind=1  areas=[13039, 13112, 13215]  unconstr=    0  checks= 11  t=  0.23s  
+n= 82  D3=   12  kind=1  areas=[13440, 13452, 13452]  unconstr=    0  checks= 12  t=  0.26s  
+n= 83  D3=  156  kind=1  areas=[13691, 13796, 13847]  unconstr=    0  checks= 11  t=  0.25s  
+n= 84  D3=  268  kind=1  areas=[13969, 14130, 14237]  unconstr=    0  checks= 10  t=  0.22s  
+n= 85  D3=  216  kind=1  areas=[14375, 14384, 14591]  unconstr=    0  checks= 11  t=  0.25s  
+n= 86  D3=  109  kind=1  areas=[14731, 14805, 14840]  unconstr=    0  checks= 11  t=  0.26s  
+n= 87  D3=  141  kind=1  areas=[15091, 15091, 15232]  unconstr=    0  checks= 12  t=  0.28s  
+n= 88  D3=  192  kind=1  areas=[15360, 15552, 15552]  unconstr=    0  checks= 11  t=  0.28s  
+n= 89  D3=  127  kind=1  areas=[15795, 15809, 15922]  unconstr=    0  checks= 11  t=  0.29s  
+n= 90  D3=  228  kind=1  areas=[16068, 16236, 16296]  unconstr=    0  checks= 11  t=  0.29s  
+n= 91  D3=  239  kind=1  areas=[16444, 16559, 16683]  unconstr=    0  checks= 10  t=  0.27s  
+n= 92  D3=  225  kind=1  areas=[16817, 16925, 17042]  unconstr=    0  checks= 10  t=  0.27s  
+n= 93  D3=   39  kind=1  areas=[17272, 17311, 17311]  unconstr=    0  checks= 12  t=  0.32s  
+n= 94  D3=  151  kind=1  areas=[17582, 17701, 17733]  unconstr=    0  checks= 11  t=  0.31s  
+n= 95  D3=  329  kind=0  areas=[17871, 18079, 18200]  unconstr=    0  checks= 10  t=  0.29s  
+n= 96  D3=  260  kind=1  areas=[18340, 18356, 18600]  unconstr=    0  checks= 11  t=  0.33s  
+n= 97  D3=  123  kind=1  areas=[18758, 18815, 18881]  unconstr=    0  checks= 11  t=  0.33s  
+n= 98  D3=  132  kind=1  areas=[19164, 19164, 19296]  unconstr=    0  checks= 12  t=  0.36s  
+n= 99  D3=  243  kind=1  areas=[19440, 19683, 19683]  unconstr=    0  checks= 11  t=  0.34s  
+n=100  D3=  170  kind=1  areas=[19929, 19972, 20099]  unconstr=    0  checks= 11  t=  0.34s  
+n=101  D3=  256  kind=1  areas=[20263, 20424, 20519]  unconstr=    0  checks= 11  t=  0.35s  
+n=102  D3=  240  kind=1  areas=[20685, 20814, 20925]  unconstr=    0  checks= 11  t=  0.36s  
+n=103  D3=  280  kind=1  areas=[21075, 21224, 21355]  unconstr=    0  checks= 10  t=  0.34s  
+n=104  D3=   72  kind=1  areas=[21584, 21656, 21656]  unconstr=    0  checks= 12  t=  0.42s  
+n=105  D3=  140  kind=1  areas=[21959, 22092, 22099]  unconstr=    0  checks= 11  t=  0.39s  
+n=106  D3=  356  kind=1  areas=[22264, 22532, 22620]  unconstr=    0  checks= 10  t=  0.36s  
+n=107  D3=  319  kind=1  areas=[22776, 22823, 23095]  unconstr=    0  checks= 11  t=  0.43s  
+n=108  D3=  137  kind=1  areas=[23271, 23305, 23408]  unconstr=    0  checks= 11  t=  0.42s  
+n=109  D3=  117  kind=1  areas=[23723, 23723, 23840]  unconstr=    0  checks= 12  t=  0.45s  
+n=110  D3=  300  kind=1  areas=[24000, 24300, 24300]  unconstr=    0  checks= 11  t=  0.42s  
+n=111  D3=  219  kind=1  areas=[24543, 24621, 24762]  unconstr=    0  checks= 11  t=  0.43s  
+n=112  D3=  284  kind=1  areas=[24944, 25092, 25228]  unconstr=    0  checks= 11  t=  0.44s  
+n=113  D3=  235  kind=1  areas=[25412, 25555, 25647]  unconstr=    0  checks= 11  t=  0.45s  
+n=114  D3=  324  kind=1  areas=[25884, 25884, 26208]  unconstr=    0  checks= 11  t=  0.45s  
+n=115  D3=  111  kind=1  areas=[26376, 26487, 26487]  unconstr=    0  checks= 12  t=  0.51s  
+n=116  D3=  147  kind=1  areas=[26822, 26945, 26969]  unconstr=    0  checks= 11  t=  0.47s  
+n=117  D3=  361  kind=1  areas=[27159, 27455, 27520]  unconstr=    0  checks= 10  t=  0.44s  
+n=118  D3=  384  kind=1  areas=[27692, 27776, 28076]  unconstr=    0  checks= 10  t=  0.45s  
+n=119  D3=  151  kind=1  areas=[28270, 28275, 28421]  unconstr=    0  checks= 11  t=  0.49s  
+n=120  D3=   96  kind=1  areas=[28768, 28768, 28864]  unconstr=    0  checks= 12  t=  0.56s  
+n=121  D3=  342  kind=1  areas=[29117, 29270, 29459]  unconstr=    0  checks= 10  t=  0.48s  
+n=122  D3=  274  kind=1  areas=[29637, 29756, 29911]  unconstr=    0  checks= 11  t=  0.52s  
+n=123  D3=  312  kind=1  areas=[30111, 30240, 30423]  unconstr=    0  checks= 11  t=  0.54s  
+n=124  D3=  224  kind=1  areas=[30625, 30782, 30849]  unconstr=    0  checks= 11  t=  0.56s  
+n=125  D3=  321  kind=1  areas=[31143, 31143, 31464]  unconstr=    0  checks= 11  t=  0.54s  
+n=126  D3=  156  kind=1  areas=[31648, 31804, 31804]  unconstr=    0  checks= 12  t=  0.64s  
+n=127  D3=  161  kind=1  areas=[32171, 32271, 32332]  unconstr=    0  checks= 11  t=  0.59s  
+n=128  D3=  360  kind=1  areas=[32540, 32864, 32900]  unconstr=    0  checks= 11  t=  0.60s  
+n=129  D3=  447  kind=0  areas=[33088, 33223, 33535]  unconstr=    0  checks= 10  t=  0.58s  
+n=130  D3=  195  kind=1  areas=[33725, 33755, 33920]  unconstr=    0  checks= 11  t=  0.64s  
+n=131  D3=   69  kind=1  areas=[34299, 34299, 34368]  unconstr=    0  checks= 12  t=  0.74s  
+n=132  D3=  337  kind=1  areas=[34680, 34847, 35017]  unconstr=    0  checks= 10  t=  0.60s  
+n=133  D3=  335  kind=1  areas=[35211, 35377, 35546]  unconstr=    0  checks= 10  t=  0.60s  
+n=134  D3=  340  kind=1  areas=[35764, 35868, 36104]  unconstr=    0  checks= 11  t=  0.70s  
+n=135  D3=  207  kind=1  areas=[36324, 36495, 36531]  unconstr=    0  checks= 11  t=  0.73s  
+n=136  D3=  312  kind=1  areas=[36888, 36888, 37200]  unconstr=    0  checks= 11  t=  0.71s  
+n=137  D3=  207  kind=1  areas=[37400, 37607, 37607]  unconstr=    0  checks= 12  t=  0.79s  
+n=138  D3=  175  kind=1  areas=[38006, 38077, 38181]  unconstr=    0  checks= 11  t=  0.72s  
+n=139  D3=  353  kind=1  areas=[38407, 38759, 38760]  unconstr=    0  checks= 11  t=  0.75s  
+n=140  D3=  462  kind=1  areas=[38987, 39164, 39449]  unconstr=    0  checks= 10  t=  0.70s  
+n=141  D3=  250  kind=1  areas=[39655, 39726, 39905]  unconstr=    0  checks= 11  t=  0.76s  
+n=142  D3=   36  kind=1  areas=[40316, 40316, 40352]  unconstr=    0  checks= 12  t=  0.84s  
+n=143  D3=  326  kind=1  areas=[40729, 40910, 41055]  unconstr=    0  checks= 11  t=  0.81s  
+n=144  D3=  402  kind=1  areas=[41265, 41484, 41667]  unconstr=    0  checks= 10  t=  0.75s  
+n=145  D3=  368  kind=1  areas=[41903, 41976, 42271]  unconstr=    0  checks= 11  t=  0.84s  
+n=146  D3=  185  kind=1  areas=[42509, 42693, 42694]  unconstr=    0  checks= 11  t=  0.81s  
+n=147  D3=  297  kind=1  areas=[43119, 43119, 43416]  unconstr=    0  checks= 11  t=  0.92s  
+n=148  D3=  264  kind=1  areas=[43632, 43896, 43896]  unconstr=    0  checks= 11  t=  0.85s  
+n=149  D3=  189  kind=1  areas=[44327, 44363, 44516]  unconstr=    0  checks= 11  t=  0.87s  
+n=150  D3=  380  kind=1  areas=[44760, 45100, 45140]  unconstr=    0  checks= 11  t=  0.88s  
+n=151  D3=  457  kind=1  areas=[45386, 45577, 45843]  unconstr=    0  checks= 10  t=  0.82s  
+n=152  D3=  311  kind=1  areas=[46065, 46183, 46376]  unconstr=    0  checks= 11  t=  0.90s  
+n=153  D3=    3  kind=1  areas=[46816, 46819, 46819]  unconstr=    0  checks= 12  t=  1.00s  
+n=154  D3=  309  kind=1  areas=[47264, 47459, 47573]  unconstr=    0  checks= 11  t=  0.93s  
+n=155  D3=  475  kind=1  areas=[47799, 48077, 48274]  unconstr=    0  checks= 10  t=  0.92s  
+n=156  D3=  396  kind=1  areas=[48528, 48564, 48924]  unconstr=    0  checks= 11  t=  0.97s  
+n=157  D3=  199  kind=1  areas=[49180, 49335, 49379]  unconstr=    0  checks= 11  t=  0.97s  
+n=158  D3=  276  kind=1  areas=[49836, 49836, 50112]  unconstr=    0  checks= 11  t=  1.01s  
+n=159  D3=  327  kind=1  areas=[50344, 50671, 50671]  unconstr=    0  checks= 11  t=  0.99s  
+n=160  D3=  208  kind=1  areas=[51129, 51134, 51337]  unconstr=    0  checks= 11  t=  1.00s  
+n=161  D3=  408  kind=1  areas=[51599, 51920, 52007]  unconstr=    0  checks= 11  t=  1.02s  
+n=162  D3=  446  kind=1  areas=[52271, 52476, 52717]  unconstr=    0  checks= 10  t=  0.96s  
+n=163  D3=  378  kind=1  areas=[52955, 53126, 53333]  unconstr=    0  checks= 11  t=  1.11s  
+n=164  D3=   48  kind=1  areas=[53760, 53808, 53808]  unconstr=    0  checks= 12  t=  1.21s  
+n=165  D3=  286  kind=1  areas=[54285, 54494, 54571]  unconstr=    0  checks= 11  t=  1.10s  
+n=166  D3=  554  kind=1  areas=[54813, 55156, 55367]  unconstr=    0  checks= 10  t=  1.01s  
+n=167  D3=  431  kind=1  areas=[55632, 55639, 56063]  unconstr=    0  checks= 11  t=  1.10s  
+n=168  D3=  213  kind=1  areas=[56337, 56457, 56550]  unconstr=    0  checks= 11  t=  1.17s  
+n=169  D3=  249  kind=1  areas=[57039, 57039, 57288]  unconstr=    0  checks= 12  t=  1.22s  
+n=170  D3=  396  kind=1  areas=[57536, 57932, 57932]  unconstr=    0  checks= 11  t=  1.19s  
+n=171  D3=  269  kind=1  areas=[58375, 58427, 58644]  unconstr=    0  checks= 11  t=  1.15s  
+n=172  D3=  436  kind=1  areas=[58924, 59220, 59360]  unconstr=    0  checks= 11  t=  1.22s  
+n=173  D3=  429  kind=1  areas=[59642, 59861, 60071]  unconstr=    0  checks= 10  t=  1.10s  
+n=174  D3=  451  kind=1  areas=[60325, 60555, 60776]  unconstr=    0  checks= 10  t=  1.09s  
+n=175  D3=   99  kind=1  areas=[61184, 61283, 61283]  unconstr=    0  checks= 12  t=  1.35s  
+n=176  D3=  257  kind=1  areas=[61792, 62015, 62049]  unconstr=    0  checks= 11  t=  1.25s  
+n=177  D3=  613  kind=0  areas=[62307, 62747, 62920]  unconstr=    0  checks= 10  t=  1.19s  
+n=178  D3=  508  kind=1  areas=[63180, 63236, 63688]  unconstr=    0  checks= 11  t=  1.33s  
+n=179  D3=  227  kind=1  areas=[63980, 64059, 64207]  unconstr=    0  checks= 11  t=  1.32s  
+n=180  D3=  216  kind=1  areas=[64728, 64728, 64944]  unconstr=    0  checks= 12  t=  1.45s  
+n=181  D3=  471  kind=1  areas=[65208, 65679, 65679]  unconstr=    0  checks= 11  t=  1.36s  
+n=182  D3=  336  kind=1  areas=[66101, 66206, 66437]  unconstr=    0  checks= 11  t=  1.36s  
+n=183  D3=  464  kind=1  areas=[66735, 67000, 67199]  unconstr=    0  checks= 11  t=  1.41s  
+n=184  D3=  406  kind=1  areas=[67499, 67732, 67905]  unconstr=    0  checks= 11  t=  1.39s  
+n=185  D3=  530  kind=1  areas=[68175, 68470, 68705]  unconstr=    0  checks= 10  t=  1.30s  
+n=186  D3=  156  kind=1  areas=[69088, 69244, 69244]  unconstr=    0  checks= 12  t=  1.57s  
+n=187  D3=  237  kind=1  areas=[69785, 70007, 70022]  unconstr=    0  checks= 11  t=  1.49s  
+n=188  D3=  604  kind=1  areas=[70328, 70804, 70932]  unconstr=    0  checks= 10  t=  1.36s  
+n=189  D3=  591  kind=1  areas=[71208, 71319, 71799]  unconstr=    0  checks= 10  t=  1.41s  
+n=190  D3=  241  kind=1  areas=[72109, 72141, 72350]  unconstr=    0  checks= 11  t=  1.56s  
+n=191  D3=  177  kind=1  areas=[72903, 72903, 73080]  unconstr=    0  checks= 12  t=  1.70s  
+n=192  D3=  552  kind=1  areas=[73360, 73912, 73912]  unconstr=    0  checks= 11  t=  1.56s  
+n=193  D3=  409  kind=1  areas=[74307, 74471, 74716]  unconstr=    0  checks= 11  t=  1.60s  
+n=194  D3=  492  kind=1  areas=[75032, 75260, 75524]  unconstr=    0  checks= 11  t=  1.63s  
+n=195  D3=  377  kind=1  areas=[75842, 76089, 76219]  unconstr=    0  checks= 11  t=  1.62s  
+n=196  D3=  528  kind=1  areas=[76656, 76656, 77184]  unconstr=    0  checks= 11  t=  1.65s  
+n=197  D3=  219  kind=1  areas=[77472, 77691, 77691]  unconstr=    0  checks= 12  t=  1.75s  
+n=198  D3=  251  kind=1  areas=[78264, 78445, 78515]  unconstr=    0  checks= 11  t=  1.69s  
+n=199  D3=  585  kind=1  areas=[78839, 79343, 79424]  unconstr=    0  checks= 11  t=  1.71s  
+n=200  D3=  680  kind=1  areas=[79716, 79888, 80396]  unconstr=    0  checks= 10  t=  1.61s  
+n=201  D3=  276  kind=1  areas=[80703, 80724, 80979]  unconstr=    0  checks= 11  t=  1.80s  
+n=202  D3=  132  kind=1  areas=[81564, 81564, 81696]  unconstr=    0  checks= 12  t=  1.95s  
+n=203  D3=  544  kind=1  areas=[82151, 82408, 82695]  unconstr=    0  checks= 10  t=  1.66s  
+n=204  D3=  488  kind=1  areas=[82993, 83222, 83481]  unconstr=    0  checks= 10  t=  1.68s  
+n=205  D3=  520  kind=1  areas=[83815, 84000, 84335]  unconstr=    0  checks= 11  t=  1.86s  
+n=206  D3=  342  kind=1  areas=[84671, 84932, 85013]  unconstr=    0  checks= 11  t=  1.88s  
+n=207  D3=  501  kind=1  areas=[85531, 85531, 86032]  unconstr=    0  checks= 11  t=  1.82s  
+n=208  D3=  288  kind=1  areas=[86336, 86624, 86624]  unconstr=    0  checks= 12  t=  2.04s  
+n=209  D3=  265  kind=1  areas=[87229, 87363, 87494]  unconstr=    0  checks= 11  t=  1.89s  
+n=210  D3=  560  kind=1  areas=[87836, 88368, 88396]  unconstr=    0  checks= 11  t=  1.90s  
+n=211  D3=  723  kind=1  areas=[88712, 88979, 89435]  unconstr=    0  checks= 10  t=  1.69s  
+n=212  D3=  349  kind=1  areas=[89745, 89825, 90094]  unconstr=    0  checks= 11  t=  1.95s  
+n=213  D3=   81  kind=1  areas=[90711, 90711, 90792]  unconstr=    0  checks= 12  t=  2.16s  
+n=214  D3=  515  kind=1  areas=[91330, 91601, 91845]  unconstr=    0  checks= 10  t=  1.79s  
+n=215  D3=  573  kind=1  areas=[92159, 92459, 92732]  unconstr=    0  checks= 10  t=  1.80s  
+n=216  D3=  548  kind=1  areas=[93084, 93220, 93632]  unconstr=    0  checks= 11  t=  2.02s  
+n=217  D3=  301  kind=1  areas=[93986, 94261, 94287]  unconstr=    0  checks= 11  t=  2.08s  
+n=218  D3=  468  kind=1  areas=[94892, 94892, 95360]  unconstr=    0  checks= 11  t=  1.99s  
+n=219  D3=  363  kind=1  areas=[95680, 96043, 96043]  unconstr=    0  checks= 12  t=  2.23s  
+n=220  D3=  279  kind=1  areas=[96680, 96761, 96959]  unconstr=    0  checks= 11  t=  2.06s  
+n=221  D3=  560  kind=1  areas=[97319, 97848, 97879]  unconstr=    0  checks= 11  t=  2.08s  
+n=222  D3=  700  kind=1  areas=[98241, 98522, 98941]  unconstr=    0  checks= 10  t=  1.91s  
+n=223  D3=  428  kind=1  areas=[99267, 99412, 99695]  unconstr=    0  checks= 11  t=  2.10s  
+n=224  D3=   24  kind=1  areas=[100344, 100344, 100368]  unconstr=    0  checks= 12  t=  2.34s  
+n=225  D3=  480  kind=1  areas=[100995, 101280, 101475]  unconstr=    0  checks= 11  t=  2.17s  
+n=226  D3=  664  kind=1  areas=[101805, 102182, 102469]  unconstr=    0  checks= 10  t=  2.12s  
+n=227  D3=  576  kind=1  areas=[102839, 102920, 103415]  unconstr=    0  checks= 11  t=  2.35s  
+n=228  D3=  289  kind=1  areas=[103787, 104041, 104076]  unconstr=    0  checks= 11  t=  2.32s  
+n=229  D3=  429  kind=1  areas=[104739, 104739, 105168]  unconstr=    0  checks= 11  t=  2.36s  
+n=230  D3=  444  kind=1  areas=[105504, 105948, 105948]  unconstr=    0  checks= 11  t=  2.51s  
+n=231  D3=  293  kind=1  areas=[106617, 106639, 106910]  unconstr=    0  checks= 11  t=  2.49s  
+n=232  D3=  588  kind=1  areas=[107288, 107780, 107876]  unconstr=    0  checks= 11  t=  2.40s  
+n=233  D3=  671  kind=1  areas=[108256, 108551, 108927]  unconstr=    0  checks= 10  t=  2.21s  
+n=234  D3=  513  kind=1  areas=[109269, 109485, 109782]  unconstr=    0  checks= 11  t=  2.46s  
+n=235  D3=   39  kind=1  areas=[110424, 110463, 110463]  unconstr=    0  checks= 12  t=  2.61s  
+n=236  D3=  439  kind=1  areas=[111146, 111445, 111585]  unconstr=    0  checks= 11  t=  2.45s  
+n=237  D3=  761  kind=1  areas=[111931, 112391, 112692]  unconstr=    0  checks= 10  t=  2.21s  
+n=238  D3=  604  kind=1  areas=[113080, 113100, 113684]  unconstr=    0  checks= 11  t=  2.46s  
+n=239  D3=  303  kind=1  areas=[114074, 114275, 114377]  unconstr=    0  checks= 11  t=  2.56s  
+n=240  D3=  384  kind=1  areas=[115072, 115072, 115456]  unconstr=    0  checks= 12  t=  2.78s  
+n=241  D3=  531  kind=1  areas=[115808, 116339, 116339]  unconstr=    0  checks= 11  t=  2.60s  
+n=242  D3=  350  kind=1  areas=[116997, 117040, 117347]  unconstr=    0  checks= 11  t=  2.68s  
+n=243  D3=  616  kind=1  areas=[117743, 118192, 118359]  unconstr=    0  checks= 11  t=  2.82s  
+n=244  D3=  636  kind=1  areas=[118757, 119066, 119393]  unconstr=    0  checks= 10  t=  2.43s  
+n=245  D3=  604  kind=1  areas=[119751, 120044, 120355]  unconstr=    0  checks= 10  t=  2.46s  
+n=246  D3=  108  kind=1  areas=[120960, 121068, 121068]  unconstr=    0  checks= 12  t=  3.00s  
+n=247  D3=  392  kind=1  areas=[121783, 122096, 122175]  unconstr=    0  checks= 11  t=  2.74s  
+n=248  D3=  859  kind=0  areas=[122537, 123091, 123396]  unconstr=    0  checks= 10  t=  2.52s  
+n=249  D3=  679  kind=1  areas=[123760, 123807, 124439]  unconstr=    0  checks= 11  t=  2.77s  
+n=250  D3=  317  kind=1  areas=[124847, 124989, 125164]  unconstr=    0  checks= 11  t=  2.76s  
+n=251  D3=  333  kind=1  areas=[125891, 125891, 126224]  unconstr=    0  checks= 12  t=  3.12s  
+n=252  D3=  624  kind=1  areas=[126592, 127216, 127216]  unconstr=    0  checks= 11  t=  2.68s  
+n=253  D3=  435  kind=1  areas=[127835, 127949, 128270]  unconstr=    0  checks= 11  t=  2.66s  
+n=254  D3=  644  kind=1  areas=[128684, 129084, 129328]  unconstr=    0  checks= 11  t=  2.74s  
+n=255  D3=  595  kind=1  areas=[129744, 130067, 130339]  unconstr=    0  checks= 11  t=  2.81s  
+n=256  D3=  701  kind=1  areas=[130713, 131089, 131414]  unconstr=    0  checks= 10  t=  2.60s  
+n=257  D3=  183  kind=1  areas=[131976, 132159, 132159]  unconstr=    0  checks= 12  t=  3.21s  
+n=258  D3=  339  kind=1  areas=[132906, 133233, 133245]  unconstr=    0  checks= 11  t=  3.10s  
+n=259  D3=  865  kind=1  areas=[133655, 134311, 134520]  unconstr=    0  checks= 10  t=  3.01s  
+n=260  D3=  780  kind=1  areas=[134900, 135020, 135680]  unconstr=    0  checks= 11  t=  3.26s  
+n=261  D3=  331  kind=1  areas=[136106, 136183, 136437]  unconstr=    0  checks= 11  t=  3.12s  
+n=262  D3=  276  kind=1  areas=[137196, 137196, 137472]  unconstr=    0  checks= 12  t=  3.49s  
+n=263  D3=  723  kind=1  areas=[137856, 138579, 138579]  unconstr=    0  checks= 11  t=  3.18s  
+n=264  D3=  526  kind=1  areas=[139153, 139344, 139679]  unconstr=    0  checks= 11  t=  3.29s  
+n=265  D3=  672  kind=1  areas=[140111, 140456, 140783]  unconstr=    0  checks= 11  t=  3.30s  
+n=266  D3=  548  kind=1  areas=[141217, 141554, 141765]  unconstr=    0  checks= 11  t=  3.22s  
+n=267  D3=  753  kind=1  areas=[142327, 142327, 143080]  unconstr=    0  checks= 11  t=  3.24s  
+n=268  D3=  264  kind=1  areas=[143472, 143736, 143736]  unconstr=    0  checks= 12  t=  3.68s  
+n=269  D3=  341  kind=1  areas=[144515, 144795, 144856]  unconstr=    0  checks= 11  t=  3.49s  
+n=270  D3=  828  kind=1  areas=[145296, 145980, 146124]  unconstr=    0  checks= 10  t=  2.98s  
+n=271  D3=  887  kind=1  areas=[146520, 146719, 147407]  unconstr=    0  checks= 10  t=  3.05s  
+n=272  D3=  345  kind=1  areas=[147851, 147857, 148196]  unconstr=    0  checks= 11  t=  3.32s  
+n=273  D3=  213  kind=1  areas=[148987, 148987, 149200]  unconstr=    0  checks= 12  t=  3.67s  
+n=274  D3=  769  kind=1  areas=[149780, 150127, 150549]  unconstr=    0  checks= 10  t=  3.10s  
+n=275  D3=  623  kind=1  areas=[150951, 151225, 151574]  unconstr=    0  checks= 11  t=  3.34s  
+n=276  D3=  700  kind=1  areas=[152024, 152308, 152724]  unconstr=    0  checks= 11  t=  3.40s  
+n=277  D3=  495  kind=1  areas=[153176, 153527, 153671]  unconstr=    0  checks= 11  t=  3.42s  
+n=278  D3=  708  kind=1  areas=[154332, 154332, 155040]  unconstr=    0  checks= 11  t=  3.38s  
+n=279  D3=  351  kind=1  areas=[155448, 155799, 155799]  unconstr=    0  checks= 12  t=  3.86s  
+n=280  D3=  355  kind=1  areas=[156610, 156825, 156965]  unconstr=    0  checks= 11  t=  3.50s  
+n=281  D3=  785  kind=1  areas=[157423, 158135, 158208]  unconstr=    0  checks= 11  t=  3.56s  
+n=282  D3=  977  kind=0  areas=[158620, 158927, 159597]  unconstr=    0  checks= 10  t=  3.28s  
+n=283  D3=  430  kind=1  areas=[160011, 160082, 160441]  unconstr=    0  checks= 11  t=  3.72s  
+n=284  D3=  144  kind=1  areas=[161264, 161264, 161408]  unconstr=    0  checks= 12  t=  4.16s  
+n=285  D3=  722  kind=1  areas=[162089, 162450, 162811]  unconstr=    0  checks= 10  t=  3.59s  
+n=286  D3=  726  kind=1  areas=[163229, 163592, 163955]  unconstr=    0  checks= 10  t=  3.67s  
+n=287  D3=  728  kind=1  areas=[164423, 164640, 165151]  unconstr=    0  checks= 11  t=  3.98s  
+n=288  D3=  436  kind=1  areas=[165621, 165986, 166057]  unconstr=    0  checks= 11  t=  3.98s  
+n=289  D3=  657  kind=1  areas=[166823, 166823, 167480]  unconstr=    0  checks= 11  t=  4.02s  
+n=290  D3=  444  kind=1  areas=[167904, 168348, 168348]  unconstr=    0  checks= 12  t=  4.36s  
+n=291  D3=  369  kind=1  areas=[169191, 169335, 169560]  unconstr=    0  checks= 11  t=  3.97s  
+n=292  D3=  740  kind=1  areas=[170036, 170772, 170776]  unconstr=    0  checks= 11  t=  4.06s  
+n=293  D3=  961  kind=1  areas=[171254, 171625, 172215]  unconstr=    0  checks= 10  t=  3.65s  
+n=294  D3=  527  kind=1  areas=[172645, 172799, 173172]  unconstr=    0  checks= 11  t=  4.12s  
+n=295  D3=   69  kind=1  areas=[174027, 174027, 174096]  unconstr=    0  checks= 12  t=  4.44s  
+n=296  D3=  669  kind=1  areas=[174884, 175259, 175553]  unconstr=    0  checks= 11  t=  4.24s  
+n=297  D3=  835  kind=1  areas=[175987, 176445, 176822]  unconstr=    0  checks= 10  t=  3.84s  
+n=298  D3=  756  kind=1  areas=[177308, 177452, 178064]  unconstr=    0  checks= 11  t=  4.15s  
+n=299  D3=  379  kind=1  areas=[178552, 178923, 178931]  unconstr=    0  checks= 11  t=  4.06s  
+n=300  D3=  600  kind=1  areas=[179800, 179800, 180400]  unconstr=    0  checks= 11  t=  4.09s  
+MERGED 299 new entries into data/d3_results.json (301 total)
+MISMATCHES: none
+n=306  D3=   12  kind=1  areas=[187264, 187276, 187276]  unconstr=    0  checks= 12  t=  4.72s  
+MERGED 1 new entries into data/d3_results.json (301 total)
+MISMATCHES: none
+n=571  D3= 1448  kind=1  areas=[651359, 652080, 652807]  unconstr=    0  checks= 11  t= 16.93s  
+MERGED 1 new entries into data/d3_results.json (301 total)
+MISMATCHES: none
+exit 0

@@ -1,0 +1,56 @@
+independent/sets_hex3_3.json: 7 pieces, areas [6, 7, 7, 8, 8, 9, 9], defect 3: exact cover of hex(3), every piece convex, pairwise non-congruent
+      area   6  sides (0, 1, 3, 0, 1, 3)
+      area   7  sides (0, 1, 3, 1, 0, 4)
+      area   7  sides (0, 2, 1, 1, 1, 2)
+      area   8  sides (0, 1, 4, 0, 1, 4)
+      area   8  sides (0, 2, 1, 2, 0, 3)
+      area   9  sides (0, 1, 4, 1, 0, 5)
+      area   9  sides (0, 3, 0, 3, 0, 3)
+independent/sets_hex3_3.json: 7 pieces, areas [6, 7, 7, 8, 8, 9, 9], defect 3: exact cover of hex(3), every piece convex, pairwise non-congruent
+      area   6  sides (0, 1, 3, 0, 1, 3)
+      area   7  sides (0, 1, 3, 1, 0, 4)
+      area   7  sides (0, 2, 1, 1, 1, 2)
+      area   8  sides (0, 1, 4, 0, 1, 4)
+      area   8  sides (0, 2, 2, 0, 2, 2)
+      area   9  sides (0, 1, 4, 1, 0, 5)
+      area   9  sides (0, 3, 0, 3, 0, 3)
+independent/sets_hex4_4.json: 10 pieces, areas [8, 8, 8, 9, 9, 10, 10, 11, 11, 12], defect 4: exact cover of hex(4), every piece convex, pairwise non-congruent
+      area   8  sides (0, 1, 4, 0, 1, 4)
+      area   8  sides (0, 2, 1, 2, 0, 3)
+      area   8  sides (0, 2, 2, 0, 2, 2)
+      area   9  sides (0, 1, 4, 1, 0, 5)
+      area   9  sides (0, 3, 0, 3, 0, 3)
+      area  10  sides (0, 1, 5, 0, 1, 5)
+      area  10  sides (1, 1, 2, 1, 1, 2)
+      area  11  sides (0, 1, 5, 1, 0, 6)
+      area  11  sides (0, 2, 2, 1, 1, 3)
+      area  12  sides (0, 2, 2, 2, 0, 4)
+independent/sets_hex5_3.json: 4 pieces, areas [36, 37, 38, 39], defect 3: exact cover of hex(5), every piece convex, pairwise non-congruent
+      area  36  sides (0, 6, 0, 6, 0, 6)
+      area  37  sides (1, 2, 5, 2, 1, 6)
+      area  38  sides (0, 3, 5, 2, 1, 7)
+      area  39  sides (0, 3, 5, 3, 0, 8)
+witnesses/hex11_defect3_boxes.json: hex(11), 3 pieces, areas [240, 243, 243], defect 3: exact cover, every piece convex, pairwise non-congruent
+witnesses/hex12_defect2_boxes.json: hex(12), 4 pieces, areas [215, 216, 216, 217], defect 2: exact cover, every piece convex, pairwise non-congruent
+witnesses/hex4_defect4_boxes.json: hex(4), 10 pieces, areas [8, 8, 8, 9, 9, 10, 10, 11, 11, 12], defect 4: exact cover, every piece convex, pairwise non-congruent
+witnesses/hex4_defect4_walks.json: hex(4), 10 pieces, areas [8, 8, 8, 9, 9, 10, 10, 11, 11, 12], defect 4: exact cover, every piece convex, pairwise non-congruent
+witnesses/hex5_defect3_boxes.json: hex(5), 4 pieces, areas [36, 37, 38, 39], defect 3: exact cover, every piece convex, pairwise non-congruent
+witnesses/hex5_defect3_walks.json: hex(5), 4 pieces, areas [36, 37, 38, 39], defect 3: exact cover, every piece convex, pairwise non-congruent
+witnesses/hex6_defect4_boxes.json: hex(6), 15 pieces, areas [12, 12, 12, 13, 14, 14, 14, 15, 15, 15, 16, 16, 16, 16, 16], defect 4: exact cover, every piece convex, pairwise non-congruent
+witnesses/hex6_defect4_walks.json: hex(6), 15 pieces, areas [12, 12, 12, 13, 14, 14, 14, 15, 15, 15, 16, 16, 16, 16, 16], defect 4: exact cover, every piece convex, pairwise non-congruent
+witnesses/hex7_defect4_boxes.json: hex(7), 9 pieces, areas [31, 31, 32, 32, 32, 32, 34, 35, 35], defect 4: exact cover, every piece convex, pairwise non-congruent
+witnesses/hex7_defect4_walks.json: hex(7), 9 pieces, areas [31, 31, 32, 32, 32, 32, 34, 35, 35], defect 4: exact cover, every piece convex, pairwise non-congruent
+witnesses/hex8_defect4_boxes.json: hex(8), 11 pieces, areas [32, 33, 34, 35, 35, 35, 36, 36, 36, 36, 36], defect 4: exact cover, every piece convex, pairwise non-congruent
+witnesses/hex8_defect4_walks.json: hex(8), 10 pieces, areas [36, 36, 38, 38, 39, 39, 39, 39, 40, 40], defect 4: exact cover, every piece convex, pairwise non-congruent
+witnesses/hex11_defect3_boxes.json: hex(11), 3 pieces, areas [240, 243, 243], defect 3: exact cover, every piece convex, pairwise non-congruent (walk geometry)
+witnesses/hex12_defect2_boxes.json: hex(12), 4 pieces, areas [215, 216, 216, 217], defect 2: exact cover, every piece convex, pairwise non-congruent (walk geometry)
+witnesses/hex4_defect4_boxes.json: hex(4), 10 pieces, areas [8, 8, 8, 9, 9, 10, 10, 11, 11, 12], defect 4: exact cover, every piece convex, pairwise non-congruent (walk geometry)
+witnesses/hex4_defect4_walks.json: hex(4), 10 pieces, areas [8, 8, 8, 9, 9, 10, 10, 11, 11, 12], defect 4: exact cover, every piece convex, pairwise non-congruent (walk geometry)
+witnesses/hex5_defect3_boxes.json: hex(5), 4 pieces, areas [36, 37, 38, 39], defect 3: exact cover, every piece convex, pairwise non-congruent (walk geometry)
+witnesses/hex5_defect3_walks.json: hex(5), 4 pieces, areas [36, 37, 38, 39], defect 3: exact cover, every piece convex, pairwise non-congruent (walk geometry)
+witnesses/hex6_defect4_boxes.json: hex(6), 15 pieces, areas [12, 12, 12, 13, 14, 14, 14, 15, 15, 15, 16, 16, 16, 16, 16], defect 4: exact cover, every piece convex, pairwise non-congruent (walk geometry)
+witnesses/hex6_defect4_walks.json: hex(6), 15 pieces, areas [12, 12, 12, 13, 14, 14, 14, 15, 15, 15, 16, 16, 16, 16, 16], defect 4: exact cover, every piece convex, pairwise non-congruent (walk geometry)
+witnesses/hex7_defect4_boxes.json: hex(7), 9 pieces, areas [31, 31, 32, 32, 32, 32, 34, 35, 35], defect 4: exact cover, every piece convex, pairwise non-congruent (walk geometry)
+witnesses/hex7_defect4_walks.json: hex(7), 9 pieces, areas [31, 31, 32, 32, 32, 32, 34, 35, 35], defect 4: exact cover, every piece convex, pairwise non-congruent (walk geometry)
+witnesses/hex8_defect4_boxes.json: hex(8), 11 pieces, areas [32, 33, 34, 35, 35, 35, 36, 36, 36, 36, 36], defect 4: exact cover, every piece convex, pairwise non-congruent (walk geometry)
+witnesses/hex8_defect4_walks.json: hex(8), 10 pieces, areas [36, 36, 38, 38, 39, 39, 39, 39, 40, 40], defect 4: exact cover, every piece convex, pairwise non-congruent (walk geometry)

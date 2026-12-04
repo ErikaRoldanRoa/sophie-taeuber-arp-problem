@@ -1,0 +1,5 @@
+hex(5), no window, no area-sum test: spread <= 0 impossible (2689 nodes, 0.0s)
+hex(5), no window, no area-sum test: spread <= 1 impossible (56550 nodes, 0.9s)
+hex(5), no window, no area-sum test: spread <= 2 impossible (865197 nodes, 13.7s)
+hex(5), no window, no area-sum test: spread <= 3 ACHIEVED, areas [36, 37, 38, 39] (3220157 nodes, 52.9s)
+exit 0

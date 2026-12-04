@@ -1,0 +1,4 @@
+# python3 python/two_chord_checks.py defect3 300
+defect3: 80954848 two-chord partitions, 2 <= n <= 300; pairwise non-congruent ones of defect <= 3 occur exactly at the n with x^2 - 3n^2 = -2, 4 | x - n, and have defect 3: True
+exceptions (must be empty): []
+exit 0

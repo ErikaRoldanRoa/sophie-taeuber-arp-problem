@@ -1,0 +1,9 @@
+convex polyiamonds with all sides <= 10 and area < 150: 565 classes (6.2s)
+hex(5): board 150 cells; fitting convex pieces 294
+  écart <= 1: IMPOSSIBLE (144 windows ruled out by area-sum, 5 by exhaustive exact cover)
+  écart <= 2: IMPOSSIBLE (138 windows ruled out by area-sum, 11 by exhaustive exact cover)
+  écart <= 3: ACHIEVABLE (window m=36, 1361 placements); witness areas [36, 37, 38, 39]; pieces 4
+
+hex(5): minimum defect = 3; witness areas [36, 37, 38, 39]
+TOTAL TIME 21.8s
+exit 0

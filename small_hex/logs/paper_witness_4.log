@@ -1,0 +1,12 @@
+independent/sets_hex4_4.json: 10 pieces, areas [8, 8, 8, 9, 9, 10, 10, 11, 11, 12], defect 4: exact cover of hex(4), every piece convex, pairwise non-congruent
+      area   8  sides (0, 1, 4, 0, 1, 4)
+      area   8  sides (0, 2, 1, 2, 0, 3)
+      area   8  sides (0, 2, 2, 0, 2, 2)
+      area   9  sides (0, 1, 4, 1, 0, 5)
+      area   9  sides (0, 3, 0, 3, 0, 3)
+      area  10  sides (0, 1, 5, 0, 1, 5)
+      area  10  sides (1, 1, 2, 1, 1, 2)
+      area  11  sides (0, 1, 5, 1, 0, 6)
+      area  11  sides (0, 2, 2, 1, 1, 3)
+      area  12  sides (0, 2, 2, 2, 0, 4)
+exit 0

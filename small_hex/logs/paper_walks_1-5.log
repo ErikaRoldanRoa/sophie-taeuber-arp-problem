@@ -1,0 +1,39 @@
+enumerating convex polyiamonds area 1..149 (own walk + raster + convexity) ...
+enumeration done in 55.4s
+[ok] convex counts 1..10 match; total convex polyiamonds area <= 54 = 212 (expected 212)
+
+hex(1): board 6 cells; fitting convex pieces 3
+  écart <= 1: IMPOSSIBLE (5 windows ruled out by area-sum, 0 by exhaustive exact cover)
+  écart <= 2: ACHIEVABLE (window m=1, 18 placements); witness areas [1, 2, 3]; pieces 3
+
+hex(2): board 24 cells; fitting convex pieces 21
+  écart <= 1: IMPOSSIBLE (23 windows ruled out by area-sum, 0 by exhaustive exact cover)
+  écart <= 2: IMPOSSIBLE (20 windows ruled out by area-sum, 3 by exhaustive exact cover)
+  écart <= 3: IMPOSSIBLE (16 windows ruled out by area-sum, 7 by exhaustive exact cover)
+  écart <= 4: ACHIEVABLE (window m=2, 169 placements); witness areas [2, 3, 4, 4, 5, 6]; pieces 6
+
+hex(3): board 54 cells; fitting convex pieces 64
+  écart <= 1: IMPOSSIBLE (51 windows ruled out by area-sum, 2 by exhaustive exact cover)
+  écart <= 2: IMPOSSIBLE (47 windows ruled out by area-sum, 6 by exhaustive exact cover)
+  écart <= 3: ACHIEVABLE (window m=6, 438 placements); witness areas [6, 7, 7, 8, 8, 9, 9]; pieces 7
+
+hex(4): board 96 cells; fitting convex pieces 149
+  écart <= 1: IMPOSSIBLE (89 windows ruled out by area-sum, 6 by exhaustive exact cover)
+  écart <= 2: IMPOSSIBLE (84 windows ruled out by area-sum, 11 by exhaustive exact cover)
+  écart <= 3: IMPOSSIBLE (77 windows ruled out by area-sum, 18 by exhaustive exact cover)
+  écart <= 4: ACHIEVABLE (window m=8, 1355 placements); witness areas [8, 8, 8, 9, 9, 10, 10, 11, 11, 12]; pieces 10
+
+hex(5): board 150 cells; fitting convex pieces 294
+  écart <= 1: IMPOSSIBLE (144 windows ruled out by area-sum, 5 by exhaustive exact cover)
+  écart <= 2: IMPOSSIBLE (138 windows ruled out by area-sum, 11 by exhaustive exact cover)
+  écart <= 3: ACHIEVABLE (window m=36, 1361 placements); witness areas [36, 37, 38, 39]; pieces 4
+
+SUMMARY (this independent engine):
+  hex(1): minimum defect = 2; witness areas [1, 2, 3]
+  hex(2): minimum defect = 4; witness areas [2, 3, 4, 4, 5, 6]
+  hex(3): minimum defect = 3; witness areas [6, 7, 7, 8, 8, 9, 9]
+  hex(4): minimum defect = 4; witness areas [8, 8, 8, 9, 9, 10, 10, 11, 11, 12]
+  hex(5): minimum defect = 3; witness areas [36, 37, 38, 39]
+
+TOTAL TIME 128.6s
+exit 0
