@@ -7,7 +7,7 @@ authors:
   - family-names: Roldán
     given-names: Érika
     affiliation: "Section de mathématiques, Université de Genève; Max Planck Institute for Mathematics in the Sciences, Leipzig; and Department of Statistical Learning, ScaDS.AI, Leipzig University"
-    email: roldan@mis.mpg.de
+    email: erika.roldan@unige.ch
 repository-code: "https://github.com/ErikaRoldanRoa/sophie-taeuber-arp-problem"
 # Licensed by part (see LICENSE): MIT for the code; CC BY 4.0 for the documentation, data and expected outputs.
 license:
