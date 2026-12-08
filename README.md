@@ -1,9 +1,44 @@
-# The Sophie Taeuber-Arp Problem
+<p align="center">
+  <img src="images/banner.svg" width="100%" alt="The Sophie Taeuber-Arp Problem, by Dr. Érika Roldán: an optimal partition of the hexagon of side 10 into thirteen pairwise non-congruent convex polyiamonds, each labeled by its area, from 44 to 48">
+</p>
 
 Companion repository for the paper *The Sophie Taeuber-Arp Problem: Partitioning Hexagons into
-Non-Congruent Convex Polyiamonds* by Érika Roldán (2026).
+Non-Congruent Convex Polyiamonds* by [Dr. Érika Roldán](https://erikaroldan.net) (2026).
 
-It contains the programs behind every computational statement of the paper, each with its stored
+---
+
+## Author
+
+**[Dr. Érika Roldán](https://erikaroldan.net)**, scientific collaborator, Section de mathématiques,
+Université de Genève; Max Planck Institute for Mathematics in the Sciences, Leipzig; and Department
+of Statistical Learning, ScaDS.AI, Leipzig University · erika.roldan@unige.ch · roldan@mis.mpg.de
+
+Dr. Érika Roldán is a Mexican mathematician who works in stochastic topology and its applications
+(random cell growth, polyforms, extremal problems), increasingly with AI as a research tool. Érika
+leads the Stochastic Topology research group at the Max Planck Institute for Mathematics in the
+Sciences and ScaDS.AI, Leipzig University, holds a PhD in probability and statistics from CIMAT
+(Mexico), was a Marie Skłodowska-Curie EuroTechPostdoc fellow at TUM and EPFL, and created the
+[Fence Challenge](https://erikaroldanroa.github.io/fence-challenge/).
+
+---
+
+## Authorship
+
+The author chose the problem, named it, set its definitions and decided which results to pursue and
+how to state them. The work was done in collaboration with AI assistants, among them Claude Opus 5.5
+and Claude Fable 5.2 (Anthropic) and Gemini 4 Carbon (Google), directed by the author throughout.
+The assistants checked all the results for mathematical accuracy, caught gaps in the proofs, and
+helped to improve the algorithms and some of the proofs. Two results were first found by an
+assistant, in a last reading of the manuscript by Claude Fable 5.2: the closed form of Lemma 6.4,
+with Proposition 6.5, and the infinite family of Corollary 5.5. No assistant is an author. The
+author has checked every proof by hand and is responsible for every statement of the paper; every
+computed statement is labeled as computed, and its programs are in this repository.
+
+---
+
+## Overview
+
+This repository contains the programs behind every computational statement of the paper, each with its stored
 output, so that a rerun can be compared with it.
 
 They count the convex polyiamonds by area (Section 2) and take a census of all partitions of the
@@ -22,14 +57,6 @@ from the definitions, every side from 14 to 38, so that every side up to 38 was 
 two programs. A Lean 4 file checks the arithmetic of Corollary 5.5.
 
 Statement, table and figure numbers refer to the paper.
-
----
-
-## Author
-
-**Érika Roldán**, Section de mathématiques, Université de Genève; Max Planck Institute for
-Mathematics in the Sciences, Leipzig; and Department of Statistical Learning, ScaDS.AI, Leipzig
-University · erika.roldan@unige.ch · roldan@mis.mpg.de
 
 ---
 
@@ -58,6 +85,11 @@ The problem is named after Sophie Taeuber-Arp (1889–1943). In 1915–1916, bef
 Mondrian's and Malevich's earliest geometric abstractions, she made her *Vertical-Horizontal
 Compositions*, grids of colored rectangles derived from textile structure, and from 1916 she also
 composed with triangles and circles.
+
+The banner at the top of this page shows an optimal partition of $\mathrm{hex}(10)$, the second
+panel of Figure 10: thirteen pairwise non-congruent convex polyiamonds, labeled by area, whose areas
+run from 44 to 48, so that its defect is $S_\triangle(10) = 4$. Like every figure of the paper, it is
+drawn in colors after Sophie Taeuber-Arp's palette.
 
 ---
 
@@ -97,6 +129,7 @@ where its first lines say otherwise.
 | `data/` | `d3_results.json`: the values of $D_3(n)$ written by `d3_fast.py` |
 | `expected_output/` | The output of each step of `reproduce.sh` |
 | `lean/` | `FourPieces.lean`: the arithmetic of Corollary 5.5 in Lean 4 |
+| `images/` | `banner.svg`: the banner at the top of this page, drawn from Figure 10 |
 | `small_hex/` | The searches of Sections 8 and 9: the driver `hexdefect.py`, the first implementation `small_hex_boxes.py` with its compiled searches in `engine/`, the walk scripts `all_optimal_walks.py` and `min_defect_walks.py`, the third program in `third/` (with `third/brute2.c`, brute force on $\mathrm{hex}(2)$), the checkers `check_logs.py`, `check_perfect_logs.py` and `check_witness_walks.py`, and `verify_paper_claims.sh` |
 | `small_hex/logs/` | The logs of the searches; `logs/perfect/` those at defect 0, for $14 \le n \le 38$. Each log header (`# code:` and `# machine:`) names the commit of the development repository in which it ran (that repository is not public) and the machine |
 | `small_hex/witnesses/` | The optimal partitions of the paper's Table 2 as lists of unit triangles; `witness_hex1..5_defect*.json` in an earlier format (areas, sides, box bounds); and the five-piece minima `*_minarea*.json` of Section 9 |

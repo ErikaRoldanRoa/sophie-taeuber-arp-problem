@@ -9,7 +9,7 @@ The files of this repository are licensed by part:
     small_hex/independent/*.py, small_hex/third/*.c,
     small_hex/tests/*.py, lean/*.lean
   Documentation, data and expected outputs: README.md,        Creative Commons Attribution
-    CITATION.cff, requirements.txt, data/,                    4.0 International (CC BY 4.0)
+    CITATION.cff, requirements.txt, images/, data/,           4.0 International (CC BY 4.0)
     python/partitions/four_forms_hex4.json, expected_output/,
     small_hex/logs/, small_hex/witnesses/,
     small_hex/independent/*.json,
@@ -48,8 +48,8 @@ International (CC BY 4.0)
 --------------------------------------------------------------------------------
 
 Applies to the documentation files (README.md, CITATION.cff, requirements.txt and
-small_hex/independent/SHA256SUMS.txt), to the data in data/,
-python/partitions/four_forms_hex4.json, small_hex/witnesses/ and
+small_hex/independent/SHA256SUMS.txt), to the banner images/banner.svg, to the
+data in data/, python/partitions/four_forms_hex4.json, small_hex/witnesses/ and
 small_hex/independent/*.json, and to the program outputs in expected_output/,
 small_hex/logs/, small_hex/third/*.txt and small_hex/tests/*.out.
 
