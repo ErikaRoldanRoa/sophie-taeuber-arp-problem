@@ -94,6 +94,20 @@ drawn in colors after Sophie Taeuber-Arp's palette.
 
 ---
 
+## Cut the hexagon
+
+[Cut the hexagon](https://erikaroldanroa.github.io/sophie-taeuber-arp-problem/) is an interactive lab, in English,
+French, Spanish and German: cut the hexagon along the lattice lines into pairwise non-congruent convex pieces and
+bring the defect down. For sides 1 to 12 it knows the minimum; from side 13 on, nobody knows.
+
+From research to outreach: on paper and with colored pencils, the same question became an art-and-maths workshop
+for girls at Élargis tes Horizons (Geneva, November 2026): *low floor, no ceiling*. The lab runs on the triangular
+engine of the [Fence Challenge](https://erikaroldanroa.github.io/fence-challenge/).
+
+*Designed with math love by Dr. Erika Roldán Roa.*
+
+---
+
 ## What this repository computes
 
 | Claim of the paper | Script | How |
@@ -131,6 +145,7 @@ where its first lines say otherwise.
 | `expected_output/` | The output of each step of `reproduce.sh` |
 | `lean/` | `FourPieces.lean`: the arithmetic of Corollary 5.5 in Lean 4 |
 | `images/` | `banner.svg`: the banner at the top of this page, drawn from Figure 10 |
+| `docs/` | The lab Cut the hexagon, served by GitHub Pages; `engine/lattice-triangular.js` is the Fence Challenge's triangular engine, unchanged |
 | `small_hex/` | The searches of Sections 8 and 9: the driver `hexdefect.py`, the first implementation `small_hex_boxes.py` with its compiled searches in `engine/`, the walk scripts `all_optimal_walks.py` and `min_defect_walks.py`, the third program in `third/` (with `third/brute2.c`, brute force on $\mathrm{hex}(2)$), the checkers `check_logs.py`, `check_perfect_logs.py` and `check_witness_walks.py`, and `verify_paper_claims.sh` |
 | `small_hex/logs/` | The logs of the searches; `logs/perfect/` those at defect 0, for $14 \le n \le 38$. Each log header (`# code:` and `# machine:`) names the commit of the development repository in which it ran (that repository is not public) and the machine |
 | `small_hex/witnesses/` | The optimal partitions of the paper's Table 2 as lists of unit triangles; `witness_hex1..5_defect*.json` in an earlier format (areas, sides, box bounds); and the five-piece minima `*_minarea*.json` of Section 9 |
@@ -201,4 +216,15 @@ which.
 
 ## How to cite
 
-Please cite the paper, and if relevant this repository with the commit you ran (`CITATION.cff`).
+Please cite the paper, and if relevant this repository with the commit you ran (`CITATION.cff`):
+
+> Dr. Érika Roldán. *The Sophie Taeuber-Arp Problem: Partitioning Hexagons into Non-Congruent Convex
+> Polyiamonds.* 2026.
+
+```bibtex
+@misc{roldan2026taeuberarp,
+  author = {Rold{\'a}n, {\'E}rika},
+  title  = {The {S}ophie {T}aeuber-{A}rp Problem: Partitioning Hexagons into Non-Congruent Convex Polyiamonds},
+  year   = {2026}
+}
+```
