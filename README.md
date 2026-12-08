@@ -15,7 +15,7 @@ an integer program for each window, with the stored optimal partitions and the p
 them; and exhaustive searches for perfect partitions (Observation 8.1), where the half-plane
 program searched every side up to 38, the walk program every side up to 23, and a third program
 written from the definitions every side from 14 to 38, so that every side up to 38 is searched by
-at least two programs. Statement, table and figure numbers refer to the paper.
+at least two programs. A Lean 4 file checks the arithmetic of Corollary 5.5. Statement, table and figure numbers refer to the paper.
 
 ---
 
@@ -56,7 +56,8 @@ $n \le 38$.
 | Propositions 4.2, 4.3 and 4.6: the areas of the wedges of a Y-partition and the least defects | `python/y_case_validation.py` | Every interior apex, both classes, $2 \le n \le 8$: the formulas against the triangles; $D(y) \ge 3d(2n - d)$; the minima $6n - 3$ and, off the mirrors, $12n - 5$, with their equality sets |
 | Observation 5.6 and Table 1: $D_3(n)$ for $n \le 300$ and $n = 306, 571$ | `python/d3_fast.py`, `python/d3_polygons.py`, `python/r3_exact_structure.py` | `d3_fast.py` runs over the configurations of Theorem 1 with cumulative cell counts, testing congruence only between pieces of equal area; `d3_polygons.py` builds every piece of a two-chord partition as an exact polygon (and those of the Y-partitions for $n \le 100$; above, it uses the formulas of Proposition 4.2) and shares no code with it; `r3_exact_structure.py` counts the cells of each piece directly ($3 \le n \le 20$). The three agree wherever they overlap |
 | The statements after Observation 5.6: which partitions are optimal, $D_3(n) \le 2\lfloor n\sqrt3\rfloor + 1$ with equality exactly at $n = 24, 95, 129, 177, 248, 282$, the largest ratio $D_3(129)/129$ | `python/d3_polygons.py --kinds`, `python/d3_conjecture_test.py` | Every optimal configuration is listed by kind (T-partition, two parallel chords, two other full chords, Y-partition) |
-| Theorem 2, Propositions 5.3 and 6.1, Corollary 6.2 | `python/two_chord_checks.py`, `python/two_cuts_cells.py`, `python/two_cuts_polygons.py`, `python/converse_cuts.py` (and `--control`) | All two-chord partitions into pairwise non-congruent pieces, $2 \le n \le 300$: defect at least 3, equal to 3 only at $n = 11, 153$; the partition of Proposition 5.3 for $4 \le n \le 20000$; the pieces of Proposition 6.1 as cells for $n \le 48$ and as polygons for $n \le 2000$ (no shared code); the bound of Corollary 5.2 attained exactly where Corollary 6.2 says, among the values of `d3_fast.py` and among all two-chord partitions with congruence ignored, $2 \le n \le 300$ |
+| Theorem 2, Propositions 5.3, 6.1 and 6.2 | `python/two_chord_checks.py`, `python/two_cuts_cells.py`, `python/two_cuts_polygons.py`, `python/converse_cuts.py` (and `--control`) | All two-chord partitions into pairwise non-congruent pieces, $2 \le n \le 300$: defect at least 3, equal to 3 only at $n = 11, 153$; the partition of Proposition 5.3 for $4 \le n \le 20000$; the pieces of Proposition 6.1 as cells for $n \le 48$ and as polygons for $n \le 2000$ (no shared code); the bound of Corollary 5.2 attained exactly where Proposition 6.2 says, among the values of `d3_fast.py` and among all two-chord partitions with congruence ignored, $2 \le n \le 300$ |
+| Corollary 5.5: the arithmetic of the four-piece family ($m$ even, the four areas, no defect 1) | `lean/FourPieces.lean` | Checked in Lean 4, with no library beyond Lean's core: that $x^2 - 10m^2 = 1$ forces $m$ even, the four areas, that four areas within 1 of each other with a sum divisible by 4 are equal, $n < x < 2n$, the first three members and the recurrence that gives infinitely many. The geometry (that the four pieces are convex polyiamonds that tile the hexagon) is proved in the paper and is not formalized |
 | Conjecture 6.3: the formula gives every computed $D_3(n)$ | `python/d3_conjecture_test.py` | The formula, with $\mathrm{II}(x)$ over all second cuts, at every computed $n$ |
 | Lemma 3.1 and Proposition 7.1: the angle count and the four forms of a partition into four pieces | `python/four_pieces_census.py` (with `python/r4_core.py`), `python/four_pieces.py`, `python/four_pieces_junctions.py` | Every partition of $\mathrm{hex}(n)$ into four convex polyiamonds, $2 \le n \le 8$: only the four forms, the angle count on each; for $2 \le n \le 6$ the two other programs, which share no code with it and build the pieces in the same way, give the same forms |
 | Figure 4: each partition shown has the least defect of its form among the partitions of $\mathrm{hex}(4)$ into four pairwise non-congruent pieces | `python/four_pieces.py --figure 4` | All partitions of $\mathrm{hex}(4)$ into four convex polyiamonds, sorted by the forms of Proposition 7.1: the least defects of the four forms are 8, 27, 19 and 16; it rewrites `python/partitions/four_forms_hex4.json`, the partitions the figure draws |
@@ -80,6 +81,7 @@ where its first lines say otherwise.
 | `python/` | The programs of Sections 2 to 7; `partitions/` the partitions drawn in Figure 4 |
 | `data/` | `d3_results.json`: the values of $D_3(n)$ written by `d3_fast.py` |
 | `expected_output/` | The output of each step of `reproduce.sh` |
+| `lean/` | `FourPieces.lean`: the arithmetic of Corollary 5.5 in Lean 4 |
 | `small_hex/` | The searches of Sections 8 and 9: the driver `hexdefect.py`, the first implementation `small_hex_boxes.py` with its compiled searches in `engine/`, the walk scripts `all_optimal_walks.py` and `min_defect_walks.py`, the third program in `third/` (with `third/brute2.c`, brute force on $\mathrm{hex}(2)$), the checkers `check_logs.py`, `check_perfect_logs.py` and `check_witness_walks.py`, and `verify_paper_claims.sh` |
 | `small_hex/logs/` | The logs of the searches; `logs/perfect/` those at defect 0, for $14 \le n \le 38$. Each log header (`# code:` and `# machine:`) names the commit of the development repository in which it ran (that repository is not public) and the machine |
 | `small_hex/witnesses/` | The optimal partitions of the paper's Table 2 as lists of unit triangles; `witness_hex1..5_defect*.json` in an earlier format (areas, sides, box bounds); and the five-piece minima `*_minarea*.json` of Section 9 |
@@ -130,6 +132,8 @@ python3 hexdefect.py walks 7        # and with the second
 ```
 
 Run the programs without `python -O`: their checks are assert statements, and they refuse `-O` (apart from `small_hex/independent/`, kept as first written).
+
+`lean/FourPieces.lean` needs only Lean 4 (checked with Lean 4.29.0, no Mathlib): `lean lean/FourPieces.lean` checks it and prints nothing.
 
 **Run times** on an Apple M5 Pro, one core per program, with other programs running: under a minute for most
 steps of `reproduce.sh`; `four_pieces_census` 4 minutes, `d3_fast` 7, `d3_polygons` 8, `two_chord_defect3` and

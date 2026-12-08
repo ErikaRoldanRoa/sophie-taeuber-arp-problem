@@ -1,4 +1,4 @@
-# Python dependencies (tested with Python 3.11.5, numpy 1.26.4, scipy 1.17.1); a C compiler for small_hex/engine,
-# small_hex/third and small_hex/counts (tested with Apple clang 21.0.0). Every other program uses the standard library.
+# Python dependencies (tested with Python 3.11.5, numpy 1.26.4, scipy 1.17.1); a C compiler for small_hex/engine and
+# small_hex/third (tested with Apple clang 21.0.0); Lean 4 for lean/ (tested with 4.29.0). Every other program uses the standard library.
 numpy==1.26.4    # python/d3_fast.py, python/four_piece_lemmas.py
 scipy==1.17.1    # small_hex/independent/indep_verify.py, side4_exact2.py, side5_exact2.py (scipy.optimize.milp)

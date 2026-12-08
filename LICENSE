@@ -7,7 +7,7 @@ The files of this repository are licensed by part:
   Code: reproduce.sh, python/*.py, small_hex/*.py,            MIT License
     small_hex/verify_paper_claims.sh, small_hex/engine/*.c,
     small_hex/independent/*.py, small_hex/third/*.c,
-    small_hex/tests/*.py
+    small_hex/tests/*.py, lean/*.lean
   Documentation, data and expected outputs: README.md,        Creative Commons Attribution
     CITATION.cff, requirements.txt, data/,                    4.0 International (CC BY 4.0)
     python/partitions/four_forms_hex4.json, expected_output/,

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The converse of Corollary 6.2, tested without the solver (shares no code with d3_fast.py).
+"""The converse of Proposition 6.2, tested without the solver (shares no code with d3_fast.py).
 
 For every n <= NMAX, every partition of hex(n) into three pieces by two chords is built as exact polygons, congruence
 ignored: crossing (a second chord ending at an interior point of a first, full chord) and non-crossing (two full
