@@ -15,9 +15,10 @@ of Statistical Learning, ScaDS.AI, Leipzig University · erika.roldan@unige.ch �
 
 Dr. Érika Roldán is a Mexican mathematician who works in stochastic topology and its applications
 (random cell growth, polyforms, extremal problems), increasingly with AI as a research tool. Érika
-leads the Stochastic Topology research group at the Max Planck Institute for Mathematics in the
-Sciences and ScaDS.AI, Leipzig University, holds a PhD in probability and statistics from CIMAT
-(Mexico), was a Marie Skłodowska-Curie EuroTechPostdoc fellow at TUM and EPFL, and created the
+leads the research group Stochastic Topology and its Applications at the Max Planck Institute for
+Mathematics in the Sciences and is also affiliated with ScaDS.AI, Leipzig University, as a research
+group leader. Érika holds a PhD in probability and statistics from CIMAT (Mexico), was a Marie
+Skłodowska-Curie EuroTechPostdoc fellow at TUM and EPFL, and created the
 [Fence Challenge](https://erikaroldanroa.github.io/fence-challenge/).
 
 ---
