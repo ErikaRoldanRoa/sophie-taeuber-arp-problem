@@ -258,6 +258,7 @@
       en: {
         defect: "defect", side: "side", undo: "Undo", clear: "Clear", about: "About", trophies: "Trophies",
         plain: "Hide the numbers",
+        tipShelf: "Your trophies, side by side", tipDefect: "The defect: the largest area minus the smallest", tipAbout: "About the problem, and how to play", tipMinus: "Make the hexagon smaller", tipPlus: "Make the hexagon larger", tipSide: "The side of the hexagon", tipUndo: "Undo the last cut", tipClear: "Remove every cut", tipPlain: "Hide or show the numbers", tipArxiv: "Read the paper on arXiv", tipGithub: "The code and the data on GitHub",
         close: "Close", area: "area", notConvex: "not convex", twin: "same shape as another piece",
         sides: "Your sides", unknown: "nobody knows", minus: "Smaller hexagon", plus: "Larger hexagon",
         cupSmall: "Different convex pieces", cupBig: "The smallest possible defect",
@@ -278,6 +279,7 @@
       fr: {
         defect: "écart", side: "côté", undo: "Annuler", clear: "Tout effacer", about: "À propos", trophies: "Trophées",
         plain: "Cacher les nombres",
+        tipShelf: "Tes trophées, côté par côté", tipDefect: "L'écart\u00a0: la plus grande aire moins la plus petite", tipAbout: "À propos du problème, et comment jouer", tipMinus: "Réduire l'hexagone", tipPlus: "Agrandir l'hexagone", tipSide: "Le côté de l'hexagone", tipUndo: "Annuler la dernière coupe", tipClear: "Effacer toutes les coupes", tipPlain: "Cacher ou montrer les nombres", tipArxiv: "Lire l'article sur arXiv", tipGithub: "Le code et les données sur GitHub",
         close: "Fermer", area: "aire", notConvex: "pas convexe", twin: "même forme qu'une autre pièce",
         sides: "Tes côtés", unknown: "personne ne sait", minus: "Hexagone plus petit", plus: "Hexagone plus grand",
         cupSmall: "Des pièces convexes toutes différentes", cupBig: "Le plus petit écart possible",
@@ -298,6 +300,7 @@
       es: {
         defect: "defecto", side: "lado", undo: "Deshacer", clear: "Borrar todo", about: "Acerca de", trophies: "Trofeos",
         plain: "Ocultar los números",
+        tipShelf: "Tus trofeos, lado por lado", tipDefect: "El defecto: el área más grande menos la más pequeña", tipAbout: "Acerca del problema, y cómo jugar", tipMinus: "Hacer el hexágono más pequeño", tipPlus: "Hacer el hexágono más grande", tipSide: "El lado del hexágono", tipUndo: "Deshacer el último corte", tipClear: "Borrar todos los cortes", tipPlain: "Ocultar o mostrar los números", tipArxiv: "Leer el artículo en arXiv", tipGithub: "El código y los datos en GitHub",
         close: "Cerrar", area: "área", notConvex: "no es convexa", twin: "misma forma que otra pieza",
         sides: "Tus lados", unknown: "nadie lo sabe", minus: "Hexágono más pequeño", plus: "Hexágono más grande",
         cupSmall: "Piezas convexas todas distintas", cupBig: "El menor defecto posible",
@@ -318,6 +321,7 @@
       de: {
         defect: "Defekt", side: "Seite", undo: "Rückgängig", clear: "Alles löschen", about: "Über", trophies: "Pokale",
         plain: "Zahlen ausblenden",
+        tipShelf: "Deine Pokale, Seite für Seite", tipDefect: "Der Defekt: die größte Fläche minus die kleinste", tipAbout: "Über das Problem und wie man spielt", tipMinus: "Das Sechseck verkleinern", tipPlus: "Das Sechseck vergrößern", tipSide: "Die Seitenlänge des Sechsecks", tipUndo: "Den letzten Schnitt rückgängig machen", tipClear: "Alle Schnitte löschen", tipPlain: "Die Zahlen aus- oder einblenden", tipArxiv: "Den Artikel auf arXiv lesen", tipGithub: "Code und Daten auf GitHub",
         close: "Schließen", area: "Fläche", notConvex: "nicht konvex", twin: "gleiche Form wie ein anderes Teil",
         sides: "Deine Seiten", unknown: "niemand weiß es", minus: "Kleineres Sechseck", plus: "Größeres Sechseck",
         cupSmall: "Lauter verschiedene konvexe Teile", cupBig: "Der kleinstmögliche Defekt",
@@ -530,8 +534,8 @@
       const big = $("cup-big");
       big.classList.toggle("on", best !== undefined && an.optimum !== null && best === an.optimum);
       big.classList.toggle("unknown", an.optimum === null);
-      big.title = an.optimum === null ? t("cupUnknown") : t("cupBig");
-      $("cup-small").title = t("cupSmall");
+      big.dataset.tip = an.optimum === null ? "cupUnknown" : "cupBig";
+      $("cup-small").dataset.tip = "cupSmall";
       $("n-val").textContent = String(n);
       $("n-minus").disabled = n <= 1;
       $("n-plus").disabled = n >= T.N_MAX;
@@ -709,7 +713,9 @@
         if (opt === null) b.classList.add("open");
         b.innerHTML = `<span class="tile-n">${n}</span><span class="tile-v">${best === undefined ? "·" : best}</span>`
           + (opt === null ? '<span class="tile-q">?</span>' : "");
-        b.title = opt === null ? t("unknown") : `${t("side")} ${n}`;
+        const word = t("side").charAt(0).toUpperCase() + t("side").slice(1);
+        b.dataset.tipText = `${word} ${n}` + (opt === null ? `${state.lang === "fr" ? "\u00a0: " : ": "}${t("unknown")}` : "");
+        b.setAttribute("aria-label", b.dataset.tipText + (best === undefined ? "" : ` · ${best}`));
         b.addEventListener("click", () => {
           $("case").close();
           setN(n);
@@ -730,6 +736,66 @@
     for (const b of document.querySelectorAll("[data-close]")) {
       b.addEventListener("click", () => b.closest("dialog").close());
     }
+
+    // ---- a short sentence for each icon and chip: under the mouse after a short wait, or at once for the keyboard's
+    // focus; none on a touch screen, none on the languages, which say what they are
+    const hint = document.createElement("div");
+    hint.className = "tip";
+    hint.hidden = true;
+    hint.setAttribute("aria-hidden", "true");
+    document.body.appendChild(hint);
+    let hintFor = null, hintWait = 0;
+    const hintText = (el) => el.dataset.tipText || (el.dataset.tip && t(el.dataset.tip)) || "";
+    function hideHint() {
+      clearTimeout(hintWait);
+      hintFor = null;
+      hint.hidden = true;
+    }
+    function showHint(el) {
+      const text = hintText(el);
+      if (!text || !el.isConnected) { hideHint(); return; }
+      const host = el.closest("dialog[open]") || document.body;   // a sheet sits above the page: its sentence goes in it
+      if (hint.parentNode !== host) host.appendChild(hint);
+      hint.textContent = text;
+      hint.hidden = false;
+      hint.style.left = "0px";
+      hint.style.top = "0px";
+      const r = el.getBoundingClientRect(), o = hint.getBoundingClientRect(), m = 8;
+      const x = Math.min(Math.max(m, r.left + r.width / 2 - o.width / 2), innerWidth - m - o.width);
+      const y = r.bottom + m + o.height <= innerHeight - m ? r.bottom + m : Math.max(m, r.top - m - o.height);
+      hint.style.left = `${x - o.left}px`;   // from where 0,0 landed, in case a sheet moves what is fixed inside it
+      hint.style.top = `${y - o.top}px`;
+      hintFor = el;
+    }
+    function hintTarget(ev) {
+      const el = ev.target.closest ? ev.target.closest("[data-tip], [data-tip-text]") : null;
+      if (el) return el;
+      for (const d of document.querySelectorAll("[data-tip]:disabled")) {   // a disabled chip lets the pointer through
+        const r = d.getBoundingClientRect();
+        if (ev.clientX >= r.left && ev.clientX <= r.right && ev.clientY >= r.top && ev.clientY <= r.bottom) return d;
+      }
+      return null;
+    }
+    document.addEventListener("pointermove", (ev) => {
+      if (ev.pointerType !== "mouse") return;
+      const el = hintTarget(ev);
+      if (el === hintFor) return;
+      hideHint();
+      if (!el) return;
+      hintFor = el;
+      hintWait = setTimeout(() => showHint(el), 350);
+    });
+    document.addEventListener("focusin", (ev) => {
+      const el = ev.target.closest ? ev.target.closest("[data-tip], [data-tip-text]") : null;
+      let keyboard = false;
+      try { keyboard = ev.target.matches(":focus-visible"); } catch (e) { keyboard = false; }
+      if (el && keyboard) { clearTimeout(hintWait); showHint(el); }
+    });
+    document.addEventListener("focusout", (ev) => { if (hintFor && hintFor.contains(ev.target)) hideHint(); });
+    for (const type of ["pointerdown", "wheel", "resize", "blur"]) window.addEventListener(type, hideHint, { capture: true, passive: true });
+    document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") hideHint(); });
+    document.documentElement.addEventListener("pointerleave", hideHint);
+    for (const dlg of document.querySelectorAll("dialog")) dlg.addEventListener("close", hideHint);
 
     function applyLang() {
       document.documentElement.lang = state.lang;
