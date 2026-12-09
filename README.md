@@ -2,8 +2,8 @@
   <img src="images/banner.svg" width="100%" alt="The Sophie Taeuber-Arp Problem, by Dr. Érika Roldán: an optimal partition of the hexagon of side 10 into thirteen pairwise non-congruent convex polyiamonds, each labeled by its area, from 44 to 48">
 </p>
 
-Companion repository for the paper *The Sophie Taeuber-Arp Problem: Partitioning Hexagons into
-Non-Congruent Convex Polyiamonds* by [Dr. Érika Roldán](https://erikaroldan.net) (2026).
+Companion repository for the paper [*The Sophie Taeuber-Arp Problem: Partitioning Hexagons into
+Non-Congruent Convex Polyiamonds*](https://arxiv.org/abs/2612.12915) by [Dr. Érika Roldán](https://erikaroldan.net) (2026).
 
 ---
 
@@ -218,13 +218,17 @@ which.
 
 Please cite the paper, and if relevant this repository with the commit you ran (`CITATION.cff`):
 
-> Dr. Érika Roldán. *The Sophie Taeuber-Arp Problem: Partitioning Hexagons into Non-Congruent Convex
-> Polyiamonds.* 2026.
+> Érika Roldán. *The Sophie Taeuber-Arp Problem: Partitioning Hexagons into Non-Congruent Convex
+> Polyiamonds.* [arXiv:2612.12915](https://arxiv.org/abs/2612.12915) [math.CO], 2026.
 
 ```bibtex
 @misc{roldan2026taeuberarp,
   author = {Rold{\'a}n, {\'E}rika},
   title  = {The {S}ophie {T}aeuber-{A}rp Problem: Partitioning Hexagons into Non-Congruent Convex Polyiamonds},
-  year   = {2026}
+  year   = {2026},
+  eprint = {2612.12915},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.CO},
+  url    = {https://arxiv.org/abs/2612.12915}
 }
 ```
