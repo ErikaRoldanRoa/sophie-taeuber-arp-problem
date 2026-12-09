@@ -233,6 +233,11 @@ button:focus-visible, a:focus-visible { outline: 2.5px solid var(--blue); outlin
 .credit cite { font-style: italic; }
 .credit a.paper { color: inherit; font-size: inherit; font-weight: inherit; }
 .credit .maker { color: var(--ink); font-size: 15px; text-align: center; }
+/* the paper on arXiv and the code on GitHub, each a word with its icon */
+.credit .ext { display: inline-flex; align-items: center; column-gap: 14px; }
+.credit .ext-link svg { width: 18px; height: 18px; margin-right: 5px; flex: none; }
+.credit .ext-link svg.doc { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.credit .ext-link svg.mark { fill: currentColor; }
 .byline { white-space: nowrap; }   /* the preposition stays with the name: a wrapped line starts with it */
 
 /* ---- the install offer, on a first visit until it is used or set aside; the hexagon makes room for it */

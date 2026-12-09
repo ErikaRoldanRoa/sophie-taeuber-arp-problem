@@ -5,7 +5,7 @@
 // after 3 s or offline. Never cached: other sites, anything but GET, test/, failed or opaque answers, no-store answers.
 // A new version (VERSION changed with the files) takes over at once, with nothing to tap; the page reloads itself the
 // next time it is hidden (lab.js). The cuts, the sides and the cups live in localStorage, which no version touches.
-const VERSION = '2026-12-08d';
+const VERSION = '1';
 const PREFIX = 'tarp-cut-';
 const CACHE = PREFIX + VERSION;
 const ROOT = new URL('./', self.location).pathname;          // the lab's folder, e.g. "/sophie-taeuber-arp-problem/"

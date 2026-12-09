@@ -269,7 +269,7 @@
           "For sides 1 to 12 the smallest possible defect is known, from two independent exhaustive computer searches. From side 13 on, nobody knows.",
           "The same question, on paper and with coloured pencils, became an art-and-maths workshop for girls at Élargis tes Horizons (Geneva, November 2026): <i>low floor, no ceiling</i>, from mathematical research to outreach.",
         ],
-        cite: "How to cite:", citeName: "Dr. Érika Roldán", code: "Code and data", made: "Designed with math love", byWord: "by", dr: "Dr. Erika Roldán Roa",
+        cite: "How to cite:", citeName: "Érika Roldán", code: "Code and data", onArxiv: "The paper on arXiv", onGithub: "Code and data on GitHub", made: "Designed with math love", byWord: "by", dr: "Dr. Erika Roldán Roa",
         install: "Install the lab", later: "Not now",
         installIos: "To install it, tap Share, then Add to Home Screen.",
         installMac: "To install it, choose File, then Add to Dock, in Safari.",
@@ -289,7 +289,7 @@
           "Pour les côtés 1 à 12, le plus petit écart possible est connu, grâce à deux recherches exhaustives indépendantes par ordinateur. À partir du côté 13, personne ne le connaît.",
           "La même question, sur papier et aux crayons de couleur, est devenue un atelier art et maths pour les filles à Élargis tes Horizons (Genève, novembre 2026) : <i>low floor, no ceiling</i>, de la recherche en mathématiques à la médiation scientifique.",
         ],
-        cite: "Pour citer\u00a0:", citeName: "Dr. Érika Roldán", code: "Code et données", made: "Conçu avec l'amour des maths", byWord: "par", dr: "Dr. Erika Roldán Roa",
+        cite: "Pour citer\u00a0:", citeName: "Érika Roldán", code: "Code et données", onArxiv: "L'article sur arXiv", onGithub: "Code et données sur GitHub", made: "Conçu avec l'amour des maths", byWord: "par", dr: "Dr. Erika Roldán Roa",
         install: "Installer le labo", later: "Plus tard",
         installIos: "Pour l'installer, touche Partager, puis Sur l'écran d'accueil.",
         installMac: "Pour l'installer, choisis Fichier, puis Ajouter au Dock, dans Safari.",
@@ -309,7 +309,7 @@
           "Para los lados 1 a 12 se conoce el menor defecto posible, gracias a dos búsquedas exhaustivas independientes por computadora. A partir del lado 13, nadie lo sabe.",
           "La misma pregunta, en papel y con lápices de colores, se convirtió en un taller de arte y matemáticas para chicas en Élargis tes Horizons (Ginebra, noviembre de 2026): <i>low floor, no ceiling</i>, de la investigación matemática a la divulgación.",
         ],
-        cite: "Cómo citar:", citeName: "Dra. Érika Roldán", code: "Código y datos", made: "Diseñado con amor matemático", byWord: "por la", dr: "Dra. Erika Roldán Roa",
+        cite: "Cómo citar:", citeName: "Érika Roldán", code: "Código y datos", onArxiv: "El artículo en arXiv", onGithub: "Código y datos en GitHub", made: "Diseñado con amor matemático", byWord: "por la", dr: "Dra. Erika Roldán Roa",
         install: "Instalar el laboratorio", later: "Ahora no",
         installIos: "Para instalarlo, toca Compartir y elige agregarlo a la pantalla de inicio.",
         installMac: "Para instalarlo, elige Archivo y luego Añadir al Dock, en Safari.",
@@ -329,7 +329,7 @@
           "Für die Seitenlängen 1 bis 12 ist der kleinstmögliche Defekt bekannt, aus zwei unabhängigen erschöpfenden Computersuchen. Ab Seitenlänge 13 weiß es niemand.",
           "Dieselbe Frage wurde, auf Papier und mit Buntstiften, zu einem Kunst-und-Mathematik-Workshop für Mädchen bei Élargis tes Horizons (Genf, November 2026): <i>low floor, no ceiling</i>, von der mathematischen Forschung zur Wissenschaftsvermittlung.",
         ],
-        cite: "Zitieren:", citeName: "Dr. Érika Roldán", code: "Code und Daten", made: "Mit Liebe zur Mathematik gestaltet", byWord: "von", dr: "Dr. Erika Roldán Roa",
+        cite: "Zitieren:", citeName: "Érika Roldán", code: "Code und Daten", onArxiv: "Der Artikel auf arXiv", onGithub: "Code und Daten auf GitHub", made: "Mit Liebe zur Mathematik gestaltet", byWord: "von", dr: "Dr. Erika Roldán Roa",
         install: "Labor installieren", later: "Nicht jetzt",
         installIos: "Zum Installieren: Teilen antippen, dann Zum Home-Bildschirm.",
         installMac: "Zum Installieren in Safari Ablage wählen, dann Zum Dock hinzufügen.",
@@ -338,6 +338,7 @@
     };
     const PAPER_TITLE = "The Sophie Taeuber-Arp Problem: Partitioning Hexagons into Non-Congruent Convex Polyiamonds";
     const PAPER_URL = "https://github.com/ErikaRoldanRoa/sophie-taeuber-arp-problem";
+    const ARXIV_URL = "https://arxiv.org/abs/2612.12915";
     const STORE = "tarp-cut:v1:";
     const load = (k, d) => {
       try {
@@ -737,7 +738,7 @@
       for (const b of document.querySelectorAll("[data-lang]")) b.classList.toggle("on", b.dataset.lang === state.lang);
       document.title = `${t("title")} · The Sophie Taeuber-Arp Problem`;
       $("about-body").innerHTML = t("body").map((p) => `<p>${p}</p>`).join("")
-        + `<p class="ref"><b>${t("cite")}</b> ${t("citeName")}, <i>${PAPER_TITLE}</i>, 2026. `
+        + `<p class="ref"><b>${t("cite")}</b> ${t("citeName")}, <a href="${ARXIV_URL}" target="_blank" rel="noopener"><i>${PAPER_TITLE}</i></a>, arXiv:2612.12915, 2026. `
         + `<a href="${PAPER_URL}" target="_blank" rel="noopener">${t("code")}</a></p>`
         + `<p class="ref">${t("made")} <span class="byline">${t("byWord")} <a href="https://erikaroldan.net" target="_blank" rel="noopener">${t("dr")}</a></span></p>`;
       aboutInstall();
@@ -822,7 +823,7 @@
       document.addEventListener("visibilitychange", () => { if (document.hidden && stale) location.reload(); });
     }
 
-    // for the browser tests: where a lattice point sits on the screen
+    // where a lattice point sits on the screen
     root.TarpCutLab = {
       state,
       vertexClient(i, j) {

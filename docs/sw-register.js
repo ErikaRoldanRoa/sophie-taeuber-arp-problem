@@ -1,5 +1,5 @@
-// Registers the site's service worker (sw.js at the site root) for the whole site, and looks for a new version on open,
-// when the tab comes back and every 30 minutes. A new version takes over quietly; nothing to tap.
+// Registers the lab's service worker (sw.js, in this script's folder) with that folder as its scope, and looks for a
+// new version on open, when the tab comes back and every 30 minutes. A new version takes over quietly; nothing to tap.
 (function () {
   if (!('serviceWorker' in navigator)) return;
   var s = document.currentScript, root = new URL('./', s && s.src ? s.src : location.href).href;
