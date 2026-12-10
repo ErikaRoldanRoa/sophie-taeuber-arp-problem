@@ -258,6 +258,9 @@
       en: {
         defect: "defect", side: "side", undo: "Undo", clear: "Clear", about: "About", trophies: "Trophies",
         plain: "Hide the numbers",
+        countNote: "This lab counts its visits to see how it is used. It notes when you come, random numbers kept in your browser, your country (from your time zone), device type, language, the site you came from, what you do here (cuts, hexagon sizes, best results, buttons, links) and how long you stay. No name: your IP address reaches Google's servers, but the lab does not record it.", countAsked: "Your browser asks sites not to track it, so this lab does not count it.", privacy: "Privacy",
+        countOff: "This browser is not counted.",
+        countInfo: "How this lab counts its visits",
         tipShelf: "Your trophies, side by side", tipDefect: "The defect: the largest area minus the smallest", tipAbout: "About the problem, and how to play", tipMinus: "Make the hexagon smaller", tipPlus: "Make the hexagon larger", tipSide: "The side of the hexagon", tipUndo: "Undo the last cut", tipClear: "Remove every cut", tipPlain: "Hide or show the numbers", tipArxiv: "Read the paper on arXiv", tipGithub: "The code and the data on GitHub",
         close: "Close", area: "area", notConvex: "not convex", twin: "same shape as another piece",
         sides: "Your sides", unknown: "nobody knows", minus: "Smaller hexagon", plus: "Larger hexagon",
@@ -279,6 +282,9 @@
       fr: {
         defect: "écart", side: "côté", undo: "Annuler", clear: "Tout effacer", about: "À propos", trophies: "Trophées",
         plain: "Cacher les nombres",
+        countNote: "Ce labo compte ses visites pour voir comment il sert. Il note quand tu viens, des nombres au hasard gardés dans ton navigateur, ton pays (d'après ton fuseau horaire), ton type d'appareil, ta langue, le site d'où tu viens, ce que tu fais ici (coupes, tailles d'hexagone, meilleurs résultats, boutons, liens) et combien de temps tu restes. Pas de nom\u00a0: ton adresse IP passe par les serveurs de Google, mais le labo ne la note pas.", countAsked: "Ton navigateur demande aux sites de ne pas le suivre\u00a0: ce labo ne le compte pas.", privacy: "Vie privée",
+        countOff: "Ce navigateur n'est pas compté.",
+        countInfo: "Comment ce labo compte ses visites",
         tipShelf: "Tes trophées, côté par côté", tipDefect: "L'écart\u00a0: la plus grande aire moins la plus petite", tipAbout: "À propos du problème, et comment jouer", tipMinus: "Réduire l'hexagone", tipPlus: "Agrandir l'hexagone", tipSide: "Le côté de l'hexagone", tipUndo: "Annuler la dernière coupe", tipClear: "Effacer toutes les coupes", tipPlain: "Cacher ou montrer les nombres", tipArxiv: "Lire l'article sur arXiv", tipGithub: "Le code et les données sur GitHub",
         close: "Fermer", area: "aire", notConvex: "pas convexe", twin: "même forme qu'une autre pièce",
         sides: "Tes côtés", unknown: "personne ne sait", minus: "Hexagone plus petit", plus: "Hexagone plus grand",
@@ -300,6 +306,9 @@
       es: {
         defect: "defecto", side: "lado", undo: "Deshacer", clear: "Borrar todo", about: "Acerca de", trophies: "Trofeos",
         plain: "Ocultar los números",
+        countNote: "Este laboratorio cuenta sus visitas para ver cómo se usa. Anota cuándo vienes, números al azar guardados en tu navegador, tu país (según tu zona horaria), tu tipo de aparato, tu idioma, el sitio de donde vienes, lo que haces aquí (cortes, tamaños de hexágono, mejores resultados, botones, enlaces) y cuánto tiempo te quedas. Sin nombre: tu dirección IP pasa por los servidores de Google, pero el laboratorio no la anota.", countAsked: "Tu navegador pide a los sitios que no lo sigan, así que este laboratorio no lo cuenta.", privacy: "Privacidad",
+        countOff: "Este navegador no se cuenta.",
+        countInfo: "Cómo cuenta este laboratorio sus visitas",
         tipShelf: "Tus trofeos, lado por lado", tipDefect: "El defecto: el área más grande menos la más pequeña", tipAbout: "Acerca del problema, y cómo jugar", tipMinus: "Hacer el hexágono más pequeño", tipPlus: "Hacer el hexágono más grande", tipSide: "El lado del hexágono", tipUndo: "Deshacer el último corte", tipClear: "Borrar todos los cortes", tipPlain: "Ocultar o mostrar los números", tipArxiv: "Leer el artículo en arXiv", tipGithub: "El código y los datos en GitHub",
         close: "Cerrar", area: "área", notConvex: "no es convexa", twin: "misma forma que otra pieza",
         sides: "Tus lados", unknown: "nadie lo sabe", minus: "Hexágono más pequeño", plus: "Hexágono más grande",
@@ -321,6 +330,9 @@
       de: {
         defect: "Defekt", side: "Seite", undo: "Rückgängig", clear: "Alles löschen", about: "Über", trophies: "Pokale",
         plain: "Zahlen ausblenden",
+        countNote: "Dieses Labor zählt seine Besuche, um zu sehen, wie es genutzt wird. Es notiert, wann du kommst, Zufallszahlen in deinem Browser, dein Land (aus deiner Zeitzone), deine Geräteart, deine Sprache, die Website, von der du kommst, was du hier machst (Schnitte, Sechseckgrößen, beste Ergebnisse, Knöpfe, Links) und wie lange du bleibst. Kein Name: Deine IP-Adresse geht über die Server von Google, aber das Labor notiert sie nicht.", countAsked: "Dein Browser bittet Websites, ihm nicht zu folgen, also zählt dieses Labor ihn nicht.", privacy: "Datenschutz",
+        countOff: "Dieser Browser wird nicht gezählt.",
+        countInfo: "Wie dieses Labor seine Besuche zählt",
         tipShelf: "Deine Pokale, Seite für Seite", tipDefect: "Der Defekt: die größte Fläche minus die kleinste", tipAbout: "Über das Problem und wie man spielt", tipMinus: "Das Sechseck verkleinern", tipPlus: "Das Sechseck vergrößern", tipSide: "Die Seitenlänge des Sechsecks", tipUndo: "Den letzten Schnitt rückgängig machen", tipClear: "Alle Schnitte löschen", tipPlain: "Die Zahlen aus- oder einblenden", tipArxiv: "Den Artikel auf arXiv lesen", tipGithub: "Code und Daten auf GitHub",
         close: "Schließen", area: "Fläche", notConvex: "nicht konvex", twin: "gleiche Form wie ein anderes Teil",
         sides: "Deine Seiten", unknown: "niemand weiß es", minus: "Kleineres Sechseck", plus: "Größeres Sechseck",
@@ -390,6 +402,230 @@
       return state.undo[state.n];
     };
     const t = (k) => I18N[state.lang][k];
+
+    // ---- visits, counted without knowing who visits: a random number kept in this browser (renewed after 13 months),
+    // the time zone, the kind of device, the site the visitor came from, how long the page was seen and what was done in
+    // it. Only on the published site; never by an automated browser, never when the browser asks sites not to track it,
+    // never once a link carrying ?nous switched this browser off (the lab shows no button for it). A visit
+    // is one tab, reloads included, and ends after 30 minutes away; its clock stops two minutes after the last touch,
+    // key or move. What it sends holds no name and no address, and goes without cookies (a fetch kept alive, never a beacon).
+    const count = (() => {
+      const ENDPOINT = "https://script.google.com/macros/s/AKfycbxR84v8EDB4bV5icuTFLuRPZn5g0fwYmQd9fm0vPKkOGERLzldZwkV0JTup3UxFX5g/exec";
+      const REF = "tarp-lab", OFF = "count:off", HOST = "erikaroldanroa.github.io", VISIT = STORE + "visit", ANON = STORE + "anon";
+      const AWAY = 30 * 60 * 1000, IDLE = 2 * 60 * 1000;
+      const params = new URLSearchParams(location.search);
+      const read = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+      const write = (k, v) => {
+        try { if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { /* private mode */ }
+        try { if (v === null) sessionStorage.removeItem(k); else sessionStorage.setItem(k, v); } catch (e) { /* refused */ }
+      };
+      let mem = false;   // the switch held here too, so a browser that refuses storage is not counted once it said so
+      const stop = () => { mem = true; write(OFF, "1"); write(ANON, null); };   // this browser's number goes with it
+      const tag = (params.get("from") || "").toLowerCase();
+      if (params.has("nous") || params.has("from")) {   // read once, then gone from the address: a shared link carries neither
+        if (params.has("nous")) stop();
+        params.delete("nous");
+        params.delete("from");
+        const q = params.toString();
+        try { history.replaceState(history.state, "", location.pathname + (q ? "?" + q : "") + location.hash); } catch (e) { /* kept */ }
+      }
+      const off = () => {
+        if (mem || read(OFF) === "1") return true;
+        try { return sessionStorage.getItem(OFF) === "1"; } catch (e) { return false; }
+      };
+      const asked = () => {
+        try { return navigator.globalPrivacyControl === true || navigator.doNotTrack === "1" || window.doNotTrack === "1"; } catch (e) { return false; }
+      };
+      const allowed = () => {
+        try {
+          return location.hostname === HOST && navigator.webdriver !== true && !off() && !asked()
+            && !params.has("live")
+            && !/\bbot\b|bot[/;]|crawl|spider|slurp|preview|lighthouse|headless/i.test(navigator.userAgent || "")
+            && typeof fetch === "function";
+        } catch (e) {
+          return false;
+        }
+      };
+      const rid = () => {
+        const b = new Uint8Array(8);
+        try { crypto.getRandomValues(b); } catch (e) { for (let i = 0; i < 8; i++) b[i] = Math.floor(Math.random() * 256); }
+        return "v-" + Array.from(b, (x) => x.toString(16).padStart(2, "0")).join("");
+      };
+      // where the visitor came from: the tag a link carried, else the site of the page before: its domain, never a
+      // subdomain (which can name a person or a department) and never its path
+      const site = (h) => {
+        h = h.replace(/\.$/, "");
+        if (h === HOST) return h;
+        if (!/^[a-z0-9.-]+$/.test(h) || /^[0-9.]+$/.test(h) || h.indexOf(".") < 0) return "";   // no address, no lone name
+        if (/\.(local|localdomain|lan|home|internal|intranet|corp|private|localhost|test|example|invalid|arpa)$/.test(h)) return "";   // a machine's or a home network's own name
+        const p = h.split(".");
+        const k = p.length > 2 && p[p.length - 1].length === 2 && /^(ac|co|com|edu|gov|net|org)$/.test(p[p.length - 2]) ? 3 : 2;
+        const d = p.slice(-k).join(".");
+        return d === "lnkd.in" ? "linkedin.com" : d;   // LinkedIn's short links
+      };
+      // an app's own browser often gives no page before: LinkedIn's, Instagram's and Facebook's name their app
+      const app = () => {
+        const ua = navigator.userAgent || "";
+        return /LinkedInApp/i.test(ua) ? "linkedin.com" : /Instagram/i.test(ua) ? "instagram.com"
+          : /FBAN|FBAV|FB_IAB|FBIOS/.test(ua) ? "facebook.com" : "";
+      };
+      const source = () => {
+        if (/^[a-z][a-z0-9-]{1,23}$/.test(tag)) return tag;   // a link's tag names where the link was put, never a person
+        let s = "";
+        try { const u = new URL(document.referrer); s = /^https?:$/.test(u.protocol) ? site(u.hostname.toLowerCase()) : ""; } catch (e) { s = ""; }
+        return s || app();
+      };
+      const fresh = (first) => ({ id: rid(), from: first ? source() : "", secs: 0, last: Date.now(), landed: false, stays: 0,
+        sentActs: "", sentSecs: -1, acts: {}, touched: [] });
+      let visit = null;
+      try { visit = JSON.parse(sessionStorage.getItem(VISIT) || "null"); } catch (e) { visit = null; }
+      if (!visit || typeof visit !== "object" || !/^v-[0-9a-f]{16}$/.test(String(visit.id)) || typeof visit.acts !== "object"
+          || !visit.acts || !Array.isArray(visit.touched)) {
+        visit = fresh(true);
+      }
+      const keep = () => { try { sessionStorage.setItem(VISIT, JSON.stringify(visit)); } catch (e) { /* not kept */ } };
+      const renew = (first) => {   // back after 30 minutes away: a new visit, from the link that opened it, else from no site
+        if (visit.landed && !(Date.now() - visit.last <= AWAY)) { visit = fresh(first); keep(); }
+      };
+      const nav = (() => { try { return performance.getEntriesByType("navigation")[0].type; } catch (e) { return ""; } })();
+      renew(nav === "navigate");   // a tab opened again from a link keeps where it came from; a reload or a restore does not
+      const anon = () => {
+        const d = new Date(), month = d.getFullYear() * 12 + d.getMonth();
+        let a = load("anon", null);
+        if (!a || typeof a.id !== "string" || !(month - a.born >= 0 && month - a.born <= 12)) {
+          a = { id: (crypto.randomUUID ? crypto.randomUUID() : rid().slice(2) + rid().slice(2)), born: month };
+          save("anon", a);
+        }
+        return a.id;
+      };
+      const zone = () => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) { return ""; } };
+      const device = () => {
+        const mq = (q) => !!(window.matchMedia && window.matchMedia(q).matches);
+        const side = Math.min(screen.width || 0, screen.height || 0);
+        const kind = !mq("(pointer: coarse)") ? "desktop" : side && side < 600 ? "phone" : "tablet";
+        return kind + (mq("(display-mode: standalone)") || navigator.standalone === true ? "-app" : "");
+      };
+      // true once the browser has queued it; counting never stops the lab. A fetch kept alive goes without cookies and
+      // follows the server's redirect to its answer (a browser refuses a no-cors fetch that would not); a browser that
+      // cannot keep a fetch alive still sends it while the page lives. Never a beacon: a beacon carries cookies.
+      const send = (body) => {
+        try {
+          fetch(ENDPOINT, { method: "POST", body: JSON.stringify(body), keepalive: true, credentials: "omit", mode: "no-cors" })
+            .catch(() => { /* lost: never retried, so a visit is never written twice */ });
+          return true;
+        } catch (e) {
+          return false;
+        }
+      };
+      let since = document.visibilityState === "visible" && !document.prerendering ? performance.now() : null;
+      let lastInput = performance.now();
+      const upto = (now) => Math.max(since, Math.min(now, lastInput + IDLE));   // the clock stops two minutes after the last input
+      const seen = () => visit.secs + (since === null ? 0 : (upto(performance.now()) - since) / 1000);
+      const wake = () => {
+        const now = performance.now();
+        if (since !== null && now - lastInput > IDLE) { visit.secs += (upto(now) - since) / 1000; since = now; }
+        lastInput = now;
+      };
+      ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll"]
+        .forEach((ev) => window.addEventListener(ev, wake, { capture: true, passive: true }));
+      let timer = 0;
+      const arm = () => {
+        clearTimeout(timer);
+        if (!visit.landed && since !== null && allowed()) timer = setTimeout(land, Math.max(0, 2000 - seen() * 1000));
+      };
+      function land() {
+        if (visit.landed || !allowed()) return;
+        if (seen() < 2) { arm(); return; }
+        visit.landed = send({ action: "logLanding", ref: REF, anonId: anon(), lang: state.lang, geo: zone(),
+          from: visit.from, device: device() });
+        keep();
+      }
+      // the visit's totals, each time the page is hidden: for a new act or 2 more seconds, and past ten rows for a new act
+      // or 30 more seconds, so that twenty rows reach the end of a long visit
+      const stay = () => {
+        if (!visit.landed || visit.stays >= 20 || !allowed()) return;
+        const secs = Math.round(seen()), acts = JSON.stringify(visit.acts);
+        if (acts === visit.sentActs && secs - visit.sentSecs < (visit.stays >= 10 ? 30 : 2)) return;
+        if (send({ action: "logStay", ref: REF, visit: visit.id, secs, acts: visit.acts })) {
+          visit.sentActs = acts;
+          visit.sentSecs = secs;
+          visit.stays++;
+        }
+        keep();
+      };
+      const pause = () => {
+        if (since !== null) { visit.secs += (upto(performance.now()) - since) / 1000; since = null; }
+        visit.last = Date.now();
+        clearTimeout(timer);
+        if (!visit.landed) land();   // seen two seconds, its timer not run yet
+        keep();
+        stay();
+      };
+      const resume = () => {
+        if (since !== null || document.visibilityState !== "visible") return;
+        renew(false);
+        since = lastInput = performance.now();
+        arm();
+      };
+      document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") pause(); else resume(); });
+      window.addEventListener("pagehide", pause);
+      window.addEventListener("pageshow", resume);
+      document.addEventListener("prerenderingchange", resume);
+      // what a visit does, noted only while this browser may be counted
+      const tally = (k) => { if (off()) return; visit.acts[k] = Math.min(9999, (visit.acts[k] || 0) + 1); keep(); };
+      const once = (k) => { if (off()) return; visit.acts[k] = 1; keep(); };
+      const note = (k, v) => {
+        if (off()) return;
+        const l = Array.isArray(visit.acts[k]) ? visit.acts[k] : (visit.acts[k] = []);
+        if (!l.includes(v) && l.length < 30) l.push(v);
+      };
+      const touch = () => { if (!visit.touched.includes(state.n)) visit.touched.push(state.n); };
+      const link = (ev) => {
+        const a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
+        if (!a) return;
+        if (/^https:\/\/arxiv\.org\//.test(a.href)) tally("arxiv");
+        else if (/^https:\/\/github\.com\//.test(a.href)) tally("github");
+      };
+      document.addEventListener("click", link, true);
+      document.addEventListener("auxclick", link, true);
+      $("about-btn").addEventListener("click", () => once("about"));
+      window.addEventListener("appinstalled", () => once("install"));
+      function paint() {
+        const no = off(), browser = asked();
+        $("count-text").textContent = t("countNote") + (browser ? " " + t("countAsked") : no ? " " + t("countOff") : "");
+      }
+      // the note waits behind its (i), so the board stays quiet; each opening of the
+      // explanation starts with it closed, and the word in the footer opens the explanation with the note open
+      const countOpen = (open) => { $("count-more").hidden = !open; $("count-info").setAttribute("aria-expanded", String(open)); };
+      $("count-info").addEventListener("click", () => countOpen($("count-more").hidden));
+      $("about").addEventListener("close", () => countOpen(false));
+      $("privacy").addEventListener("click", () => {
+        once("privacy");
+        $("about-btn").click();
+        countOpen(true);
+        requestAnimationFrame(() => { try { document.querySelector("#about .count-note").scrollIntoView({ block: "nearest" }); } catch (e) { /* shown */ } });
+      });
+      arm();
+      return {
+        paint,
+        act(a) { touch(); tally(a.add ? "cuts" : a.remove ? "removed" : "cleared"); },
+        undo() { touch(); tally("undo"); },
+        plain() { tally("plain"); },
+        lang(l) { note("lang", l); keep(); },
+        side(n, an, optimal) {
+          if (off()) return;
+          note("sides", n);
+          if (visit.touched.includes(n)) {   // a drawing kept from an earlier visit is not this visit's
+            if (an.valid && an.pieces.length >= 2) {
+              const b = visit.acts.best && typeof visit.acts.best === "object" ? visit.acts.best : (visit.acts.best = {});
+              if (b[n] === undefined || an.defect < b[n]) b[n] = an.defect;
+            }
+            if (optimal) note("gold", n);
+          }
+          keep();
+        },
+      };
+    })();
 
     // hatching of the same size on every screen and every side: about 8 px apart
     function sizePatterns(px) {
@@ -529,6 +765,7 @@
           save("best", state.best);
         }
       }
+      count.side(n, an, optimal);
       const best = state.best[n];
       $("cup-small").classList.toggle("on", best !== undefined);
       const big = $("cup-big");
@@ -619,6 +856,7 @@
       if (action.remove) list.splice(action.at, 1);
       if (action.clear) list.length = 0;
       undoStack().push(action);
+      count.act(action);
       render();
     }
 
@@ -678,6 +916,7 @@
     $("undo").addEventListener("click", () => {
       const a = undoStack().pop();
       if (!a) return;
+      count.undo();
       const list = strokes();
       if (a.add) list.splice(list.lastIndexOf(a.add), 1);
       if (a.remove) list.splice(a.at, 0, a.remove);
@@ -695,6 +934,7 @@
     $("plain").addEventListener("click", () => {
       state.plain = !state.plain;
       save("plain", state.plain);
+      count.plain();
       applyPlain();
     });
     applyPlain();
@@ -808,12 +1048,14 @@
         + `<a href="${PAPER_URL}" target="_blank" rel="noopener">${t("code")}</a></p>`
         + `<p class="ref">${t("made")} <span class="byline">${t("byWord")} <a href="https://erikaroldan.net" target="_blank" rel="noopener">${t("dr")}</a></span></p>`;
       aboutInstall();
+      count.paint();
       render();
     }
     for (const b of document.querySelectorAll("[data-lang]")) {
       b.addEventListener("click", () => {
         state.lang = b.dataset.lang;
         save("lang", state.lang);
+        count.lang(state.lang);
         applyLang();
       });
     }

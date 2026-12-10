@@ -231,7 +231,8 @@ button:focus-visible, a:focus-visible { outline: 2.5px solid var(--blue); outlin
 .credit a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-size: 15px; font-weight: 600; text-decoration: none; }
 @media (hover: hover) { .credit a:hover { text-decoration: underline; } }
 .credit cite { font-style: italic; }
-.credit a.paper { color: inherit; font-size: inherit; font-weight: inherit; }
+.credit a.paper { color: inherit; font-size: inherit; font-weight: inherit; }   /* the title and its year: one link, one text in it that wraps */
+.credit .nobr { white-space: nowrap; }   /* a name keeps its hyphen on one line */
 .credit .maker { color: var(--ink); font-size: 15px; text-align: center; }
 /* the paper on arXiv and the code on GitHub: two chips in the paper's colours at the right end of the footer; arXiv's
    brand rules keep its logo for acknowledging its API or data, so its name stands in a chip of the paper's red */
@@ -245,20 +246,42 @@ button:focus-visible, a:focus-visible { outline: 2.5px solid var(--blue); outlin
   .credit a.ext-link.arxiv:hover { background: #962f25; }
   .credit a.ext-link.github:hover { background: #000; }
 }
-/* phones and narrow windows: the title with the two chips on its right, the signature below */
+/* wide screens: one row; the paper's title gives up its width first, onto two short lines within the row's height, so
+   that on a sideways phone the signature, the privacy word and the chips keep one row and the hexagon its size */
+@media (min-width: 800px) {
+  .credit { flex-wrap: nowrap; }
+  .credit .maker, .credit .privacy { flex: none; }
+  .credit a.paper { text-align: right; }   /* on two lines, the title and its year lean against the signature */
+}
+/* phones and narrow windows: the title with the two chips on its right, the signature below, then the privacy word */
 @media (max-width: 799px) {
-  .credit { display: grid; grid-template-columns: 1fr auto auto 1fr; grid-template-areas: ". title ext ." "maker maker maker maker"; column-gap: 0; }
+  .credit { display: grid; grid-template-columns: 1fr auto auto 1fr; grid-template-areas: ". title ext ." "maker maker maker maker" "priv priv priv priv"; column-gap: 0; }
   .credit .title-line { grid-area: title; }
   .credit .ext { grid-area: ext; margin-left: 12px; }
   .credit .maker { grid-area: maker; }
+  .credit .privacy { grid-area: priv; justify-self: center; }
 }
-/* the smallest phones: the two chips on a row of their own above the title, which then keeps one line */
+/* sideways phones, short of height: the privacy word joins the title's row, before the chips, and adds no row */
+@media (max-width: 799px) and (max-height: 500px) {
+  .credit { grid-template-columns: 1fr auto auto auto 1fr; grid-template-areas: ". title priv ext ." "maker maker maker maker maker"; }
+  .credit .privacy { margin-left: 12px; }
+}
+/* the smallest phones: the two chips on a row of their own above the title, which then keeps one line; the privacy
+   word on the chips' row, before them */
 @media (max-width: 359px) {
-  .credit { grid-template-columns: 1fr auto 1fr; grid-template-areas: ". ext ." ". title ." "maker maker maker"; }
-  .credit .ext { margin-left: 0; justify-self: center; }
+  .credit { grid-template-columns: 1fr auto auto 1fr; grid-template-areas: ". priv ext ." ". title title ." "maker maker maker maker"; }
+  .credit .privacy { justify-self: end; margin-left: 0; }
+  .credit .ext { justify-self: start; }
   .credit .title-line { justify-self: center; }
 }
 .byline { white-space: nowrap; }   /* the preposition stays with the name: a wrapped line starts with it */
+/* the word that opens the note on counting: small and quiet, an item of the footer of its own, never inside the signature
+   (a separator would start a line when it wraps): after the signature on wide screens, before the chips on short and the
+   smallest screens, on a row of its own on upright phones, whose hexagon is held by the width */
+.credit .privacy { min-height: 44px; padding: 0 2px; border: 0; background: none; color: var(--muted); font: inherit; font-size: 13px;
+  text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+@media (hover: hover) { .credit .privacy:hover { color: var(--ink); } }
+.credit .privacy:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 
 /* ---- the install offer, on a first visit until it is used or set aside; the hexagon makes room for it */
 .install { display: flex; justify-content: center; align-items: center; gap: 4px; padding: 2px 8px 0 12px; }
@@ -277,6 +300,18 @@ button:focus-visible, a:focus-visible { outline: 2.5px solid var(--blue); outlin
   cursor: pointer;
 }
 .install-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+/* the visits: a small (i) under the explanation; its sentence and switch open under it, never in the way */
+.count-note { display: flex; flex-direction: column; align-items: center; gap: 4px; margin: 8px 0 0; }
+.count-info { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none;
+  color: var(--muted); cursor: pointer; }
+.count-info span { display: grid; place-items: center; width: 22px; height: 22px; border: 1.5px solid currentColor;
+  border-radius: 50%; font: italic 600 14px/1 var(--serif); }
+.count-info[aria-expanded="true"] { color: var(--ink); }
+@media (hover: hover) { .count-info:hover { color: var(--ink); } }
+.count-info:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; border-radius: 50%; }
+.count-more { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.count-more[hidden] { display: none; }
+.count-note .ref { margin: 0; text-align: center; }
 .install-ios { margin: 0; max-width: 290px; font-size: 14px; line-height: 1.35; text-align: center; }
 .install-x { flex: none; width: 44px; height: 44px; border: 0; background: none; font-size: 24px; line-height: 1; color: var(--muted); cursor: pointer; }
 body.offer .board {
