@@ -96,7 +96,8 @@ drawn in colors after Sophie Taeuber-Arp's palette.
 
 ## Since the paper
 
-Within a week of the paper, people took up its open problems. Thank you to all of them.
+Since the paper was published on arXiv on 8 December 2026, people have taken up its open problems. Amazing!!! 🪅
+Thank you to all of them.
 
 - **Four pieces never have defect 1** (Section 10, problem 2). KamuiTranslator proved it in
   [Discussion #1](https://github.com/ErikaRoldanRoa/sophie-taeuber-arp-problem/discussions/1) of this repository on
@@ -113,13 +114,19 @@ Within a week of the paper, people took up its open problems. Thank you to all o
   into 42 pairwise non-congruent rectangles of equal area, in
   [perfect-mondrian-partition](https://github.com/skyho0526/perfect-mondrian-partition) on 12 December 2026. It
   answers Section 1 of the paper, which reports existence as unknown, and refutes the conjecture recalled in
-  Section 10. On 12 December as well, Ho Kim posted a Lean proof that the Mondrian defect is unbounded, in
+  Section 10. The Mondrian problem itself is still open: the minimum defect is unknown for most sides, and so is the
+  smallest square with a perfect partition, whose side lies between 1001
+  ([García-Colín, Leemans, Müßig and Roldán, 2024](https://doi.org/10.1016/j.dam.2024.09.021)) and 1,366,041,600. On
+  12 December as well, Ho Kim posted a Lean proof that the Mondrian defect is unbounded, in
   [mondrian-defect-unbounded](https://github.com/skyho0526/mondrian-defect-unbounded).
 - **Still open:** Question 10.1, the paper's challenge: a perfect partition of the hexagon.
 
 KamuiTranslator, Ho Kim and the Omega Institute say that they worked with AI systems. As far as we know, none of these
-results has been refereed yet. We checked KamuiTranslator's and Destopirow's proofs and the 42-rectangle partition; we
-have not checked any of the Lean proofs.
+results has been refereed yet. How much have we checked? KamuiTranslator's and Destopirow's proofs, against the paper,
+with computer searches of our own up to side 500 alongside; the 42 rectangles of the partition, with two programs of our own;
+and Ho Kim's formula for Conjecture 6.3, against our values of $D_3(n)$
+([A403340](https://oeis.org/A403340)) for every side up to 300. The rest, the Lean proofs among them, I will not
+check: I need my tokens for other things this week, and my money is a very finite quantity. 😄
 
 ---
 
