@@ -94,6 +94,35 @@ drawn in colors after Sophie Taeuber-Arp's palette.
 
 ---
 
+## Since the paper
+
+Within a week of the paper, people took up its open problems. Thank you to all of them.
+
+- **Four pieces never have defect 1** (Section 10, problem 2). KamuiTranslator proved it in
+  [Discussion #1](https://github.com/ErikaRoldanRoa/sophie-taeuber-arp-problem/discussions/1) of this repository on
+  14 December 2026, and Destopirow's note gives another proof (next item). The paper had it only for even $n$.
+- **Four pieces reach defect 2 only on the Pell family of Corollary 5.5, and a lower bound for $D_4(n)$, the
+  four-piece analogue of Corollary 5.2** (Section 10, problem 2). Destopirow proved both in
+  [sophie-taeuber-arp-four-pieces](https://github.com/Destopirow/sophie-taeuber-arp-four-pieces), in a note dated
+  14 December 2026; with Corollary 5.5, four pieces reach defect 2 exactly on that family.
+- **Conjecture 6.3, the exact value of $D_3(n)$** (Section 10, problem 1). Ho Kim posted a Lean 4 proof in
+  [hexagon-three-polyiamonds](https://github.com/skyho0526/hexagon-three-polyiamonds) on 10 and 11 December 2026. The
+  Omega Institute's library [trureturing](https://github.com/the-omega-institute/trureturing) also holds Lean files on
+  it, first committed on 9 December, and on the four-piece results, committed on 13 and 14 December.
+- **The square.** Ho Kim posted a perfect Mondrian partition, the first we know of: a square of side 1,366,041,600 cut
+  into 42 pairwise non-congruent rectangles of equal area, in
+  [perfect-mondrian-partition](https://github.com/skyho0526/perfect-mondrian-partition) on 12 December 2026. It
+  answers Section 1 of the paper, which reports existence as unknown, and refutes the conjecture recalled in
+  Section 10. On 12 December as well, Ho Kim posted a Lean proof that the Mondrian defect is unbounded, in
+  [mondrian-defect-unbounded](https://github.com/skyho0526/mondrian-defect-unbounded).
+- **Still open:** Question 10.1, the paper's challenge: a perfect partition of the hexagon.
+
+All of these were found with AI systems, as their authors say, and as far as we know none has been refereed yet. We
+checked KamuiTranslator's and Destopirow's proofs and the 42-rectangle partition; we have not checked any of the Lean
+proofs.
+
+---
+
 ## Cut the hexagon
 
 [Cut the hexagon](https://erikaroldanroa.github.io/sophie-taeuber-arp-problem/) is an interactive lab, in English,
