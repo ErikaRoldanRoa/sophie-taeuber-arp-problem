@@ -101,10 +101,10 @@ Within a week of the paper, people took up its open problems. Thank you to all o
 - **Four pieces never have defect 1** (Section 10, problem 2). KamuiTranslator proved it in
   [Discussion #1](https://github.com/ErikaRoldanRoa/sophie-taeuber-arp-problem/discussions/1) of this repository on
   14 December 2026, and Destopirow's note gives another proof (next item). The paper had it only for even $n$.
-- **Four pieces reach defect 2 only on the Pell family of Corollary 5.5, and a lower bound for $D_4(n)$, the
+- **Four pieces reach defect 2 only when $n = 2m$ with $x^2 - 10m^2 = 1$, and a lower bound for $D_4(n)$, the
   four-piece analogue of Corollary 5.2** (Section 10, problem 2). Destopirow proved both in
   [sophie-taeuber-arp-four-pieces](https://github.com/Destopirow/sophie-taeuber-arp-four-pieces), in a note dated
-  14 December 2026; with Corollary 5.5, four pieces reach defect 2 exactly on that family.
+  14 December 2026. Corollary 5.5 builds such partitions for these $n$, so four pieces reach defect 2 exactly for them.
 - **Conjecture 6.3, the exact value of $D_3(n)$** (Section 10, problem 1). Ho Kim posted a Lean 4 proof in
   [hexagon-three-polyiamonds](https://github.com/skyho0526/hexagon-three-polyiamonds) on 10 and 11 December 2026. The
   Omega Institute's library [trureturing](https://github.com/the-omega-institute/trureturing) also holds Lean files on
@@ -117,9 +117,9 @@ Within a week of the paper, people took up its open problems. Thank you to all o
   [mondrian-defect-unbounded](https://github.com/skyho0526/mondrian-defect-unbounded).
 - **Still open:** Question 10.1, the paper's challenge: a perfect partition of the hexagon.
 
-All of these were found with AI systems, as their authors say, and as far as we know none has been refereed yet. We
-checked KamuiTranslator's and Destopirow's proofs and the 42-rectangle partition; we have not checked any of the Lean
-proofs.
+KamuiTranslator, Ho Kim and the Omega Institute say that they worked with AI systems. As far as we know, none of these
+results has been refereed yet. We checked KamuiTranslator's and Destopirow's proofs and the 42-rectangle partition; we
+have not checked any of the Lean proofs.
 
 ---
 
