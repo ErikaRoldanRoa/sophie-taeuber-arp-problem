@@ -126,17 +126,22 @@ Thank you to all of them.
   [answer on Mathematics Stack Exchange](https://math.stackexchange.com/a/5158612), and it gives two more perfect
   partitions into 42 rectangles, of the squares of sides 213,102,489,600 and 994,478,284,800. These sides are 156 and
   728 times 1,366,041,600, so scaling Ho Kim's partition also gives perfect partitions of these squares, but different
-  ones. The Mondrian problem itself is still open: the minimum defect is unknown for most sides, and so is the
-  smallest square with a perfect partition, whose side lies between 1001
-  ([García-Colín, Leemans, Müßig and Roldán, 2024](https://doi.org/10.1016/j.dam.2024.09.021)) and 1,366,041,600. On
-  12 December as well, Ho Kim posted a Lean proof that the Mondrian defect is unbounded, in
+  ones. On 13 December, Victor Tao posted much smaller perfect squares, of side 4,435,200 in 24 rectangles and of side
+  2,402,400 in 26, in [mondrian-problem](https://github.com/platers/mondrian-problem), and Remi Sergi found the same
+  24-rectangle square independently, in
+  [A perfect Mondrian partition of an integer square](https://doi.org/10.5281/zenodo.25240442), a preprint posted on
+  Zenodo on 15 December. The Mondrian problem itself is still open: the minimum defect is unknown for most sides, and
+  so is the smallest square with a perfect partition, whose side lies between 1001
+  ([García-Colín, Leemans, Müßig and Roldán, 2024](https://doi.org/10.1016/j.dam.2024.09.021)) and 2,402,400. On
+  12 December, Ho Kim had also posted a Lean proof that the Mondrian defect is unbounded, in
   [mondrian-defect-unbounded](https://github.com/skyho0526/mondrian-defect-unbounded).
 - **Still open:** Question 10.1, the paper's challenge: a perfect partition of the hexagon.
 
-KamuiTranslator, Destopirow, Ho Kim and the Omega Institute say that they worked with AI systems. As far as we know, none of these
+KamuiTranslator, Destopirow, Ho Kim, the Omega Institute, Victor Tao and Remi Sergi say that they worked with AI systems.
+As far as we know, none of these
 results has been refereed yet. How much have we checked? KamuiTranslator's and Destopirow's proofs, against the paper,
-with computer searches of our own up to side 500 alongside; the 42 rectangles of the partition and Mia Müßig's two new
-partitions, with two programs of our own;
+with computer searches of our own up to side 500 alongside; the 42 rectangles of the partition, Mia Müßig's two new
+partitions and the squares of 24 and 26 rectangles, with programs of our own;
 and Ho Kim's formula for Conjecture 6.3, against our values of $D_3(n)$
 ([A403340](https://oeis.org/A403340)) for every side up to 300. The rest, the Lean proofs among them, I will not
 check: I need my tokens for other things this week, and my money is a very finite quantity. 😄
