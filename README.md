@@ -122,7 +122,11 @@ Thank you to all of them.
   into 42 pairwise non-congruent rectangles of equal area, in
   [perfect-mondrian-partition](https://github.com/skyho0526/perfect-mondrian-partition) on 12 December 2026. It
   answers Section 1 of the paper, which reports existence as unknown, and refutes the conjecture recalled in
-  Section 10. The Mondrian problem itself is still open: the minimum defect is unknown for most sides, and so is the
+  Section 10. What an exciting moment! Mia Müßig found a construction that rebuilds this partition, in an
+  [answer on Mathematics Stack Exchange](https://math.stackexchange.com/a/5158612), and it gives two more perfect
+  partitions into 42 rectangles, of the squares of sides 213,102,489,600 and 994,478,284,800. These sides are 156 and
+  728 times 1,366,041,600, so scaling Ho Kim's partition also gives perfect partitions of these squares, but different
+  ones. The Mondrian problem itself is still open: the minimum defect is unknown for most sides, and so is the
   smallest square with a perfect partition, whose side lies between 1001
   ([García-Colín, Leemans, Müßig and Roldán, 2024](https://doi.org/10.1016/j.dam.2024.09.021)) and 1,366,041,600. On
   12 December as well, Ho Kim posted a Lean proof that the Mondrian defect is unbounded, in
@@ -131,7 +135,8 @@ Thank you to all of them.
 
 KamuiTranslator, Destopirow, Ho Kim and the Omega Institute say that they worked with AI systems. As far as we know, none of these
 results has been refereed yet. How much have we checked? KamuiTranslator's and Destopirow's proofs, against the paper,
-with computer searches of our own up to side 500 alongside; the 42 rectangles of the partition, with two programs of our own;
+with computer searches of our own up to side 500 alongside; the 42 rectangles of the partition and Mia Müßig's two new
+partitions, with two programs of our own;
 and Ho Kim's formula for Conjecture 6.3, against our values of $D_3(n)$
 ([A403340](https://oeis.org/A403340)) for every side up to 300. The rest, the Lean proofs among them, I will not
 check: I need my tokens for other things this week, and my money is a very finite quantity. 😄
