@@ -114,7 +114,10 @@ Thank you to all of them.
   most a constant times $n^{5/6}$ for every large enough $n$, in
   [Sublinear area defect for convex dissections of a triangular-lattice hexagon](https://zenodo.org/records/25121305), a
   preprint posted on Zenodo on 12 December 2026. The pieces are parallelograms, cut in strips as Garrison, Seiler and
-  Semchankau cut the square. We have not checked it.
+  Semchankau cut the square. Destopirow posted another proof by the same method, with explicit constants: a defect of at
+  most $238\,n^{5/6}$ for every $n \ge 4096^3$, in
+  [open-math-notes](https://github.com/Destopirow/open-math-notes/tree/645fa310c1dff8e8fd18d9f263bb2cc53407eabc/taeuber-arp-sublinear-defect)
+  on 15 December 2026. We have checked neither.
 - **The square.** Ho Kim posted a perfect Mondrian partition, the first we know of: a square of side 1,366,041,600 cut
   into 42 pairwise non-congruent rectangles of equal area, in
   [perfect-mondrian-partition](https://github.com/skyho0526/perfect-mondrian-partition) on 12 December 2026. It
