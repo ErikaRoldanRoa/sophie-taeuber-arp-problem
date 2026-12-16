@@ -115,7 +115,7 @@ Thank you to all of them.
   [Sublinear area defect for convex dissections of a triangular-lattice hexagon](https://zenodo.org/records/25121305), a
   preprint posted on Zenodo on 12 December 2026. The pieces are parallelograms, cut in strips as Garrison, Seiler and
   Semchankau cut the square. Destopirow posted another proof by the same method, with explicit constants: a defect of at
-  most $238\,n^{5/6}$ for every $n \ge 4096^3$, in
+  most $`238\,n^{5/6}`$ for every $n \ge 4096^3$, in
   [open-math-notes](https://github.com/Destopirow/open-math-notes/tree/645fa310c1dff8e8fd18d9f263bb2cc53407eabc/taeuber-arp-sublinear-defect)
   on 15 December 2026. We have checked neither.
 - **The square.** Ho Kim posted a perfect Mondrian partition, the first we know of: a square of side 1,366,041,600 cut
@@ -156,7 +156,7 @@ engine of the [Fence Challenge](https://erikaroldanroa.github.io/fence-challenge
 
 | Claim of the paper | Script | How |
 |---|---|---|
-| Section 2.3 (Proposition 2.6) and Appendix A: $c(k)$, the number of convex polyiamonds of area $k$ up to congruence, agrees with OEIS A096004 for every $k \le 2000$; $c(k) = 1$ there only for $k \in \{1, 2, 3, 5\}$ | `python/ck_bfile_check.py`, `python/ck_pairs_check.py` | Every quadruple $(s, t, a, d)$ of Section 2, its side tuple, and its class under the 12 symmetries; compared term by term with the b-file of A096004; `ck_pairs_check.py` builds, for every $k \le 200\,000$ other than 1, 2, 3 and 5, two non-congruent convex polyiamonds of area $k$, lists the classes of areas 1 to 5, and checks that the same construction fails at $k = 5$ |
+| Section 2.3 (Proposition 2.6) and Appendix A: $c(k)$, the number of convex polyiamonds of area $k$ up to congruence, agrees with OEIS A096004 for every $k \le 2000$; $c(k) = 1$ there only for $`k \in \{1, 2, 3, 5\}`$ | `python/ck_bfile_check.py`, `python/ck_pairs_check.py` | Every quadruple $(s, t, a, d)$ of Section 2, its side tuple, and its class under the 12 symmetries; compared term by term with the b-file of A096004; `ck_pairs_check.py` builds, for every $`k \le 200\,000`$ other than 1, 2, 3 and 5, two non-congruent convex polyiamonds of area $k$, lists the classes of areas 1 to 5, and checks that the same construction fails at $k = 5$ |
 | Lemma 2.3 and Corollary 2.4: every partition into two pieces is a chord cut, and $D_2(n) = 8n - 2$ | `python/cover_census.py hex2 8` | Exact cover by two convex polyiamonds, assuming nothing about the cut: exactly $3(2n - 1)$ partitions for $2 \le n \le 8$, all chord cuts |
 | Theorem 1 and Proposition 4.4: two forms of a partition into three pieces, none perfect | `python/three_pieces.py`, `python/cover_census.py hex3 5` | Every partition of $\mathrm{hex}(n)$ into three convex polyiamonds, $n \le 6$: each is of one of the two forms, and none is perfect; the census of `cover_census.py`, which shares no code with it, gives the same counts for $2 \le n \le 5$ |
 | Propositions 4.2, 4.3 and 4.6, Lemma 4.5: the areas of the wedges of a Y-partition and the least defects | `python/y_case_validation.py` | Every interior apex, both classes, $2 \le n \le 8$: the formulas against the triangles; $D(y) \ge 3d(2n - d)$; the minima $6n - 3$ and, off the mirrors, $12n - 5$, with their equality sets; no off-mirror apex at $n = 2$ |
