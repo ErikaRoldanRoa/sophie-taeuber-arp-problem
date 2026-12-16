@@ -126,7 +126,7 @@ Thank you to all of them.
   [mondrian-defect-unbounded](https://github.com/skyho0526/mondrian-defect-unbounded).
 - **Still open:** Question 10.1, the paper's challenge: a perfect partition of the hexagon.
 
-KamuiTranslator, Ho Kim and the Omega Institute say that they worked with AI systems. As far as we know, none of these
+KamuiTranslator, Destopirow, Ho Kim and the Omega Institute say that they worked with AI systems. As far as we know, none of these
 results has been refereed yet. How much have we checked? KamuiTranslator's and Destopirow's proofs, against the paper,
 with computer searches of our own up to side 500 alongside; the 42 rectangles of the partition, with two programs of our own;
 and Ho Kim's formula for Conjecture 6.3, against our values of $D_3(n)$
