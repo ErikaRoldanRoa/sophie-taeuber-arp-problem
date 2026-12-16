@@ -110,6 +110,11 @@ Thank you to all of them.
   [hexagon-three-polyiamonds](https://github.com/skyho0526/hexagon-three-polyiamonds) on 10 and 11 December 2026. The
   Omega Institute's library [trureturing](https://github.com/the-omega-institute/trureturing) also holds Lean files on
   it, first committed on 9 December, and on the four-piece results, committed on 13 and 14 December.
+- **Question 10.3, a sublinear defect** (Section 10). Zixuan He claims that $S_\triangle(n) = o(n)$, with a defect of at
+  most a constant times $n^{5/6}$ for every large enough $n$, in
+  [Sublinear area defect for convex dissections of a triangular-lattice hexagon](https://zenodo.org/records/25121305), a
+  preprint posted on Zenodo on 12 December 2026. The pieces are parallelograms, cut in strips as Garrison, Seiler and
+  Semchankau cut the square. We have not checked it.
 - **The square.** Ho Kim posted a perfect Mondrian partition, the first we know of: a square of side 1,366,041,600 cut
   into 42 pairwise non-congruent rectangles of equal area, in
   [perfect-mondrian-partition](https://github.com/skyho0526/perfect-mondrian-partition) on 12 December 2026. It
