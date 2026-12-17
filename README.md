@@ -97,7 +97,19 @@ drawn in colors after Sophie Taeuber-Arp's palette.
 ## Since the paper
 
 Since the paper was published on arXiv on 8 December 2026, people have taken up its open problems. Amazing!!! 🪅
-Thank you to all of them.
+Thank you to all of them. Here is the timeline, which we will keep up to date; each result follows in more detail.
+
+| 2026 | The hexagon | The square |
+|---|---|---|
+| 8 December | The paper, on arXiv | |
+| 9 December | Lean files on Conjecture 6.3 (the Omega Institute) | |
+| 10 and 11 December | A Lean 4 proof of Conjecture 6.3 (Ho Kim) | |
+| 12 December | A sublinear defect, at most a constant times $n^{5/6}$, claimed (Zixuan He) | **The first perfect Mondrian partition we know of:** 42 rectangles, side 1,366,041,600; and a Lean proof that the Mondrian defect is unbounded (both Ho Kim) |
+| 13 December | Lean files on the four-piece results, 13 and 14 December (the Omega Institute) | 24 rectangles, side 4,435,200, and 26 rectangles, side 2,402,400 (Victor Tao) |
+| 14 December | Four pieces never have defect 1, odd $n$ included (KamuiTranslator, Destopirow), and reach defect 2 only when $n = 2m$ and $x^2 - 10m^2 = 1$ for some integer $x$ (Destopirow) | |
+| 15 December | A defect of at most $`238\,n^{5/6}`$ for $n \ge 4096^3$, claimed (Destopirow) | The same 24 rectangles, found independently, with a proof that can be checked by hand (Remi Sergi) |
+| 16 December | | A construction that rebuilds the 42 rectangles and gives two more perfect squares (Mia Müßig) |
+| Still open | A perfect partition of the hexagon (Question 10.1) | The smallest perfect square, whose side lies between 1001 and 2,402,400 |
 
 - **Four pieces never have defect 1** (Section 10, problem 2). KamuiTranslator proved it in
   [Discussion #1](https://github.com/ErikaRoldanRoa/sophie-taeuber-arp-problem/discussions/1) of this repository on
