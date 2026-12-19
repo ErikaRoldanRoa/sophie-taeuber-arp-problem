@@ -13,7 +13,7 @@ Non-Congruent Convex Polyiamonds*](https://arxiv.org/abs/2612.12915) by [Dr. Ér
 Université de Genève; Max Planck Institute for Mathematics in the Sciences, Leipzig; and Department
 of Statistical Learning, ScaDS.AI, Leipzig University · erika.roldan@unige.ch · roldan@mis.mpg.de
 
-Dr. Érika Roldán is a Mexican mathematician who works in stochastic topology and its applications
+A Mexican mathematician who works in stochastic topology and its applications
 (random cell growth, polyforms, extremal problems), increasingly with AI as a research tool. Érika
 leads the research group Stochastic Topology and its Applications at the Max Planck Institute for
 Mathematics in the Sciences and is also affiliated with ScaDS.AI, Leipzig University, as a research
@@ -28,12 +28,7 @@ Skłodowska-Curie EuroTechPostdoc fellow at TUM and EPFL, and created the
 The author chose the problem, named it, set its definitions and decided which results to pursue and
 how to state them. The work was done in collaboration with AI assistants, among them Claude Opus 5.5
 and Claude Fable 5.2 (Anthropic) and Gemini 4 Carbon (Google), directed by the author throughout.
-The assistants checked all the results for mathematical accuracy, caught gaps in the proofs, and
-helped to improve the algorithms and some of the proofs. Two results were first found by an
-assistant, in a last reading of the manuscript by Claude Fable 5.2: the closed form of Lemma 6.4,
-with Proposition 6.5, and the infinite family of Corollary 5.5. No assistant is an author. The
-author has checked every proof by hand and is responsible for every statement of the paper; every
-computed statement is labeled as computed, and its programs are in this repository.
+The assistants checked all the results for mathematical accuracy, caught gaps in the proofs, and helped to improve the algorithms and some of the proofs. Two results were first found by an assistant, in a last reading of the manuscript by Claude Fable 5.2: the closed form of Lemma 6.4, with Proposition 6.5, and the infinite family of Corollary 5.5. No assistant is an author. The author has checked every proof by hand and is responsible for every statement of the paper; every computed statement is labeled as computed, and its programs are in this repository.
 
 ---
 
