@@ -104,8 +104,10 @@ Thank you to all of them. Here is the timeline, which we will keep up to date; e
 | 14 December | Four pieces never have defect 1, odd $n$ included (KamuiTranslator, Destopirow), and reach defect 2 only when $n = 2m$ and $x^2 - 10m^2 = 1$ for some integer $x$ (Destopirow) | |
 | 15 December | A defect of at most $`238\,n^{5/6}`$ for $n \ge 4096^3$, claimed (Destopirow) | The same 24 rectangles, found independently, with a proof that can be checked by hand (Remi Sergi) |
 | 16 December | | A construction that rebuilds the 42 rectangles and gives two more perfect squares (Mia Müßig) |
-| 17 December | **The first perfect partition of the hexagon we know of:** 159 parallelograms of equal area, side 797,577,580,800 (Freeman Slaughter, from Victor Tao's squares) | |
-| Still open | The smallest perfect hexagon, whose side lies between 39 and 797,577,580,800, and the fewest pieces it can have, between 5 and 159 | The smallest perfect square, whose side lies between 1001 and 2,402,400 |
+| 17 December | **The first perfect partition of the hexagon we know of:** 159 parallelograms of equal area, side 797,577,580,800 (Freeman Slaughter, from Victor Tao's squares) | A 16,128 × 13,200 rectangle cut into 24 non-square rectangles (Freeman Slaughter, from Victor Tao's 24-rectangle square) |
+| 18 and 19 December | Smaller and fewer-piece perfect hexagons, down to **side 6,875,668,800** (159 parallelograms) and **126 parallelograms** (side 1,996,131,020,083,200); every all-parallelogram perfect hexagon comes from three perfect squares; and perfect partitions of lattice trapezoids and irregular pentagons (Freeman Slaughter) | |
+| 20 December | | A perfect square of 42 rectangles, side 10,108,211,097,600,000, where four rectangles meet at one interior corner (Freeman Slaughter) |
+| Still open | The smallest perfect hexagon, whose side lies between 39 and 6,875,668,800, and the fewest pieces it can have, between 5 and 126 | The smallest perfect square, whose side lies between 1001 and 2,402,400 |
 
 - **Question 10.1, a perfect partition of the hexagon** (Section 10), the paper's challenge. On 17 December 2026,
   Freeman Slaughter posted one [on X](https://x.com/IsomorphismThm/status/2133582934666059871): the hexagon of side
@@ -114,12 +116,16 @@ Thank you to all of them. Here is the timeline, which we will keep up to date; e
   $b$ becomes a parallelogram of $2ab$ unit triangles, a convex polyiamond, and two such parallelograms are congruent
   only when they have the same two side lengths, as for the rectangles. So three perfect Mondrian partitions of the same
   square, 53 rectangles each and no shape used twice among the 159, make a perfect partition of the hexagon; Freeman
-  Slaughter credits the squares of Victor Tao's repository. The partition's coordinates are not public yet, so we have
-  not checked it. We built a different one the same way, of side 18,982,346,423,040,000, its three squares cut into
-  stretched copies of Victor Tao's squares of 24 and 26 rectangles and a few strips, and checked it with programs of
-  our own. Still open: the smallest perfect hexagon, whose side is at least 39 (Observation 8.1) and, with Freeman
-  Slaughter's, at most 797,577,580,800; and the fewest pieces it can have, at least five, since the paper rules out two,
-  three and four, and at most 159.
+  Slaughter credits the squares of Victor Tao's repository. In
+  [perfect-mondrian](https://github.com/FreemanSlaughter/perfect-mondrian/tree/main/hexagon) (18 and 19 December),
+  Freeman Slaughter published the coordinates and brought the bounds down to **side 6,875,668,800** (159 parallelograms,
+  116 times smaller than the first) and to **126 parallelograms** (side 1,996,131,020,083,200, built from Mia Müßig's
+  42-rectangle square and two of Victor Tao's), and proved the converse: *every* perfect partition of $\mathrm{hex}(n)$
+  into parallelograms has $3r$ pieces and projects onto three perfect Mondrian partitions of the same square with no
+  rectangle shape shared among them (at least 81 pieces if Victor Tao's classifications through 26 rectangles hold). The
+  same repository gives perfect convex-polyiamond partitions of lattice trapezoids and irregular pentagons, while the
+  equilateral triangle stays open. When all convex polyiamonds are allowed, the smallest perfect hexagon has side
+  between 39 (Observation 8.1) and 6,875,668,800, and the fewest pieces between five and 126.
 - **Four pieces never have defect 1** (Section 10, problem 2). KamuiTranslator proved it in
   [Discussion #1](https://github.com/ErikaRoldanRoa/sophie-taeuber-arp-problem/discussions/1) of this repository on
   14 December 2026, and Destopirow's note gives another proof (next item). The paper had it only for even $n$.
@@ -151,21 +157,24 @@ Thank you to all of them. Here is the timeline, which we will keep up to date; e
   2,402,400 in 26, in [mondrian-problem](https://github.com/platers/mondrian-problem), and Remi Sergi found the same
   24-rectangle square independently, in
   [A perfect Mondrian partition of an integer square](https://doi.org/10.5281/zenodo.25240442), a preprint posted on
-  Zenodo on 15 December. The Mondrian problem itself is still open: the minimum defect is unknown for most sides, and
-  so is the smallest square with a perfect partition, whose side lies between 1001
-  ([García-Colín, Leemans, Müßig and Roldán, 2024](https://doi.org/10.1016/j.dam.2024.09.021)) and 2,402,400. On
-  12 December, Ho Kim had also posted a Lean proof that the Mondrian defect is unbounded, in
+  Zenodo on 15 December. Freeman Slaughter also rescaled Victor Tao's 24-rectangle square into a 16,128 × 13,200
+  rectangle of 24 non-square pieces (17 December) and built a 42-rectangle perfect square of side
+  10,108,211,097,600,000 where four rectangles meet at one interior corner (20 December), both in
+  [perfect-mondrian](https://github.com/FreemanSlaughter/perfect-mondrian). The Mondrian problem itself is still open:
+  the minimum defect is unknown for most sides, and so is the smallest square with a perfect partition, whose side lies
+  between 1001 ([García-Colín, Leemans, Müßig and Roldán, 2024](https://doi.org/10.1016/j.dam.2024.09.021)) and
+  2,402,400. On 12 December, Ho Kim had also posted a Lean proof that the Mondrian defect is unbounded, in
   [mondrian-defect-unbounded](https://github.com/skyho0526/mondrian-defect-unbounded).
 
-KamuiTranslator, Destopirow, Ho Kim, the Omega Institute, Victor Tao and Remi Sergi say that they worked with AI systems.
-As far as we know, none of these
-results has been refereed yet. How much have we checked? KamuiTranslator's and Destopirow's proofs, against the paper,
-with computer searches of our own up to side 500 alongside; the 42 rectangles of the partition, Mia Müßig's two new
-partitions, the squares of 24 and 26 rectangles and a perfect hexagon built by Freeman Slaughter's method, with programs
-of our own;
-and Ho Kim's formula for Conjecture 6.3, against our values of $D_3(n)$
-([A403340](https://oeis.org/A403340)) for every side up to 300. The rest, the Lean proofs among them, I will not
-check: I need my tokens for other things this week, and my money is a very finite quantity. 😄
+KamuiTranslator, Destopirow, Ho Kim, the Omega Institute, Victor Tao, Remi Sergi and Freeman Slaughter say that they
+worked with AI systems. As far as we know, none of these results has been refereed yet. How much have we checked?
+KamuiTranslator's and Destopirow's proofs, against the paper, with computer searches of our own up to side 500
+alongside; the 42 rectangles of Ho Kim's partition, Mia Müßig's two new partitions, the squares of 24 and 26
+rectangles, and Freeman Slaughter's hexagons, rectangle, four-way-corner square, polygon partitions and parallelogram
+proof, with programs of our own; and Ho Kim's formula for Conjecture 6.3, against our values of $D_3(n)$
+([A403340](https://oeis.org/A403340)) for every side up to 300. The rest, the Lean proofs and the computer
+classifications through 26 rectangles among them, I will not check: I need my tokens for other things this week, and my
+money is a very finite quantity. 😄
 
 ---
 
