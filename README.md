@@ -2,40 +2,43 @@
   <img src="images/banner.svg" width="100%" alt="The Sophie Taeuber-Arp Problem, by Dr. Érika Roldán: an optimal partition of the hexagon of side 10 into thirteen pairwise non-congruent convex polyiamonds, each labeled by its area, from 44 to 48">
 </p>
 
-Companion repository for the paper [*The Sophie Taeuber-Arp Problem: Partitioning Hexagons into
-Non-Congruent Convex Polyiamonds*](https://arxiv.org/abs/2612.12915) by [Dr. Érika Roldán](https://erikaroldan.net) (2026).
+This is the companion repository of my paper [*The Sophie Taeuber-Arp Problem: Partitioning Hexagons into
+Non-Congruent Convex Polyiamonds*](https://arxiv.org/abs/2612.12915) (2026). In it you will find the programs behind
+every computed statement of the paper, the story of what happened once the paper was out, and a lab where you can cut
+the hexagon yourself.
 
 ---
 
 ## Author
 
-**[Dr. Érika Roldán](https://erikaroldan.net)**, scientific collaborator, Section de mathématiques,
-Université de Genève; Max Planck Institute for Mathematics in the Sciences, Leipzig; and Department
-of Statistical Learning, ScaDS.AI, Leipzig University · erika.roldan@unige.ch · roldan@mis.mpg.de
-
-A Mexican mathematician who works in stochastic topology and its applications
-(random cell growth, polyforms, extremal problems), increasingly with AI as a research tool. Érika
-leads the research group Stochastic Topology and its Applications at the Max Planck Institute for
-Mathematics in the Sciences and is also affiliated with ScaDS.AI, Leipzig University, as a research
-group leader. Érika holds a PhD in probability and statistics from CIMAT (Mexico), was a Marie
-Skłodowska-Curie EuroTechPostdoc fellow at TUM and EPFL, and created the
-[Fence Challenge](https://erikaroldanroa.github.io/fence-challenge/).
+I am **[Dr. Érika Roldán](https://erikaroldan.net)**, a Mexican mathematician. I work in stochastic topology and its
+applications (random cell growth, polyforms, extremal problems), more and more with AI as a research tool. I lead the
+research group Stochastic Topology and its Applications at the Max Planck Institute for Mathematics in the Sciences,
+Leipzig; I am a research group leader at ScaDS.AI, Leipzig University (Department of Statistical Learning); and I am a
+scientific collaborator at the Section de mathématiques of the Université de Genève. I hold a PhD in probability and
+statistics from CIMAT (Mexico), I was a Marie Skłodowska-Curie EuroTechPostdoc fellow at TUM and EPFL, and I created
+the [Fence Challenge](https://erikaroldanroa.github.io/fence-challenge/). You can write to me at erika.roldan@unige.ch
+or roldan@mis.mpg.de.
 
 ---
 
 ## Authorship
 
-The author chose the problem, named it, set its definitions and decided which results to pursue and
-how to state them. The work was done in collaboration with AI assistants, among them Claude Opus 5.5
-and Claude Fable 5.2 (Anthropic) and Gemini 4 Carbon (Google), directed by the author throughout.
-The assistants checked all the results for mathematical accuracy, caught gaps in the proofs, and helped to improve the algorithms and some of the proofs. Two results were first found by an assistant, in a last reading of the manuscript by Claude Fable 5.2: the closed form of Lemma 6.4, with Proposition 6.5, and the infinite family of Corollary 5.5. No assistant is an author. The author has checked every proof by hand and is responsible for every statement of the paper; every computed statement is labeled as computed, and its programs are in this repository.
+I chose the problem, named it, set its definitions, and decided which results to pursue and how to state them. I did
+the work in collaboration with AI assistants, among them Claude Opus 5.5 and Claude Fable 5.2 (Anthropic) and Gemini 4
+Carbon (Google), and I directed them throughout; on this page, "we" means them and me. The assistants checked all the
+results for mathematical accuracy, caught gaps in the proofs, and helped to improve the algorithms and some of the
+proofs. Two results were first found by an assistant, in a last reading of the manuscript by Claude Fable 5.2: the
+closed form of Lemma 6.4, with Proposition 6.5, and the infinite family of Corollary 5.5. No assistant is an author. I
+checked every proof by hand, and I am responsible for every statement of the paper. Every computed statement is
+labeled as computed, and its programs are in this repository.
 
 ---
 
 ## Overview
 
-This repository contains the programs behind every computational statement of the paper, each with its stored
-output, so that a rerun can be compared with it.
+Here are the programs behind every computed statement of the paper, each with its stored output, so that you can rerun
+it and compare.
 
 They count the convex polyiamonds by area (Section 2) and take a census of all partitions of the
 hexagon into two, three and four convex polyiamonds, which tests Theorem 1, Lemma 3.1 and
@@ -68,7 +71,7 @@ partition is the difference between its largest and smallest areas; the Sophie T
 $S_\triangle(n)$ is the minimum defect, $D_r(n)$ the minimum defect with exactly $r$ pieces, and a
 partition is perfect when its defect is zero.
 
-The paper proves that no partition into two, three or four pairwise non-congruent convex
+In the paper I prove that no partition into two, three or four pairwise non-congruent convex
 polyiamonds is perfect, for every $n$; for four pieces this is Theorem 3. Every partition into three
 convex polyiamonds is made by two chords or by three cuts meeting at $120^\circ$ (Theorem 1). For
 $n \ge 2$, $D_3(n) \ge 3$, with equality exactly when $x^2 - 3n^2 = -2$ has a solution in positive
@@ -77,7 +80,7 @@ With four pieces, defect 2 is reached whenever $x^2 - 10m^2 = 1$ has a solution 
 and $n = 2m$, hence for infinitely many $n$, first at $n = 12$ (Corollary 5.5). By exhaustive search,
 the paper gives $S_\triangle(n)$ for every $n \le 12$ and finds no perfect partition for $n \le 38$.
 
-The problem is named after Sophie Taeuber-Arp (1889–1943). In 1915–1916, before or alongside
+I named the problem after Sophie Taeuber-Arp (1889–1943). In 1915–1916, before or alongside
 Mondrian's and Malevich's earliest geometric abstractions, she made her *Vertical-Horizontal
 Compositions*, grids of colored rectangles derived from textile structure, and from 1916 she also
 composed with triangles and circles.
@@ -91,8 +94,9 @@ drawn in colors after Sophie Taeuber-Arp's palette.
 
 ## Since the paper
 
-Since the paper was published on arXiv on 8 December 2026, people have taken up its open problems. Amazing!!! 🪅
-Thank you to all of them. Here is the timeline, which we will keep up to date; each result follows in more detail.
+The paper appeared on arXiv on 8 December 2026, and within days people took up its open problems. Amazing!!! 🪅
+Thank you all. Here is the story so far, day by day; I will keep it up to date, and each result is told in more
+detail below the table.
 
 | 2026 | The hexagon | The square |
 |---|---|---|
@@ -109,28 +113,31 @@ Thank you to all of them. Here is the timeline, which we will keep up to date; e
 | 20 December | | A perfect square of 42 rectangles, side 10,108,211,097,600,000, where four rectangles meet at one interior corner (Freeman Slaughter) |
 | Still open | The smallest perfect hexagon, whose side lies between 39 and 6,875,668,800, and the fewest pieces it can have, between 5 and 126 | The smallest perfect square, whose side lies between 1001 and 2,402,400 |
 
-- **Question 10.1, a perfect partition of the hexagon** (Section 10), the paper's challenge. On 17 December 2026,
-  Freeman Slaughter posted one [on X](https://x.com/IsomorphismThm/status/2133582934666059871): the hexagon of side
-  797,577,580,800 cut into 159 parallelograms of equal area, no two congruent. The hexagon is made of three rhombi with
-  angles of 60 and 120 degrees, and such a rhombus is a square drawn at a slant. Slanted, a rectangle of sides $a$ and
-  $b$ becomes a parallelogram of $2ab$ unit triangles, a convex polyiamond, and two such parallelograms are congruent
-  only when they have the same two side lengths, as for the rectangles. So three perfect Mondrian partitions of the same
-  square, 53 rectangles each and no shape used twice among the 159, make a perfect partition of the hexagon; Freeman
-  Slaughter credits the squares of Victor Tao's repository. The same day, we built a different one the same way, of
-  side 18,982,346,423,040,000, its three squares cut into stretched copies of Victor Tao's squares of 24 and 26
-  rectangles and a few strips, and checked it with programs of our own. In
-  [perfect-mondrian](https://github.com/FreemanSlaughter/perfect-mondrian/tree/main/hexagon) (18 and 19 December),
-  Freeman Slaughter published the coordinates and brought the bounds down to **side 6,875,668,800** (159 parallelograms,
-  116 times smaller than the first) and to **126 parallelograms** (side 1,996,131,020,083,200, built from Mia Müßig's
-  42-rectangle square and two of Victor Tao's), and proved the converse: *every* perfect partition of $\mathrm{hex}(n)$
-  into parallelograms has $3r$ pieces and projects onto three perfect Mondrian partitions of the same square with no
-  rectangle shape shared among them (at least 81 pieces if Victor Tao's classifications through 26 rectangles hold). The
-  same repository gives perfect convex-polyiamond partitions of lattice trapezoids and irregular pentagons, while the
-  equilateral triangle stays open. When all convex polyiamonds are allowed, the smallest perfect hexagon has side
-  between 39 (Observation 8.1) and 6,875,668,800, and the fewest pieces between five and 126.
-- **Four pieces never have defect 1** (Section 10, problem 2). KamuiTranslator proved it in
+- **Question 10.1, a perfect partition of the hexagon** (Section 10), the challenge of the paper. On 17 December 2026,
+  Freeman Slaughter posted the first one [on X](https://x.com/IsomorphismThm/status/2133582934666059871): the hexagon
+  of side 797,577,580,800 cut into 159 parallelograms of equal area, no two congruent. Here is the idea. The hexagon
+  is made of three rhombi with angles of 60 and 120 degrees, and such a rhombus is a square drawn at a slant. Slanted,
+  a rectangle of sides $a$ and $b$ becomes a parallelogram of $2ab$ unit triangles, a convex polyiamond, and two such
+  parallelograms are congruent only when they have the same two side lengths, as for the rectangles. So three perfect
+  Mondrian partitions of the same square, 53 rectangles each and no shape used twice among the 159, make a perfect
+  partition of the hexagon. Freeman Slaughter credits the squares of Victor Tao's repository. The same day, we built a
+  different one the same way, of side 18,982,346,423,040,000, its three squares cut into stretched copies of Victor
+  Tao's squares of 24 and 26 rectangles and a few strips, and checked it with programs of our own.
+
+  On 18 and 19 December, Freeman Slaughter published the coordinates in
+  [perfect-mondrian](https://github.com/FreemanSlaughter/perfect-mondrian/tree/main/hexagon) and brought the bounds
+  down: to **side 6,875,668,800** (159 parallelograms, 116 times smaller than the first) and to **126 parallelograms**
+  (side 1,996,131,020,083,200, built from Mia Müßig's 42-rectangle square and two of Victor Tao's). Freeman Slaughter
+  also proved the converse: *every* perfect partition of $\mathrm{hex}(n)$ into parallelograms has $3r$ pieces and
+  projects onto three perfect Mondrian partitions of the same square with no rectangle shape shared among them (at
+  least 81 pieces if Victor Tao's classifications through 26 rectangles hold). The same repository gives perfect
+  convex-polyiamond partitions of lattice trapezoids and irregular pentagons; the equilateral triangle stays open. So,
+  when all convex polyiamonds are allowed, the smallest perfect hexagon has a side between 39 (Observation 8.1) and
+  6,875,668,800, and the fewest pieces are between five and 126.
+- **Four pieces never have defect 1** (Section 10, problem 2). In the paper I had it only for even $n$.
+  KamuiTranslator proved it for every $n$ in
   [Discussion #1](https://github.com/ErikaRoldanRoa/sophie-taeuber-arp-problem/discussions/1) of this repository on
-  14 December 2026, and Destopirow's note gives another proof (next item). The paper had it only for even $n$.
+  14 December 2026, and Destopirow's note gives another proof (next item).
 - **Four pieces reach defect 2 only when $n = 2m$ with $x^2 - 10m^2 = 1$, and a lower bound for $D_4(n)$, the
   four-piece analogue of Corollary 5.2** (Section 10, problem 2). Destopirow proved both in
   [sophie-taeuber-arp-four-pieces](https://github.com/Destopirow/sophie-taeuber-arp-four-pieces), in a note dated
@@ -147,11 +154,11 @@ Thank you to all of them. Here is the timeline, which we will keep up to date; e
   most $`238\,n^{5/6}`$ for every $n \ge 4096^3$, in
   [open-math-notes](https://github.com/Destopirow/open-math-notes/tree/645fa310c1dff8e8fd18d9f263bb2cc53407eabc/taeuber-arp-sublinear-defect)
   on 15 December 2026. We have checked neither.
-- **The square.** Ho Kim posted a perfect Mondrian partition, the first we know of: a square of side 1,366,041,600 cut
-  into 42 pairwise non-congruent rectangles of equal area, in
-  [perfect-mondrian-partition](https://github.com/skyho0526/perfect-mondrian-partition) on 12 December 2026. It
-  answers Section 1 of the paper, which reports existence as unknown, and refutes the conjecture recalled in
-  Section 10. What an exciting moment! Mia Müßig found a construction that rebuilds this partition, in an
+- **The square.** On 12 December 2026, Ho Kim posted the first perfect Mondrian partition we know of: a square of side
+  1,366,041,600 cut into 42 pairwise non-congruent rectangles of equal area, in
+  [perfect-mondrian-partition](https://github.com/skyho0526/perfect-mondrian-partition). It answers Section 1 of the
+  paper, which reports existence as unknown, and refutes the conjecture recalled in Section 10. What an exciting
+  moment! Mia Müßig then found a construction that rebuilds this partition, in an
   [answer on Mathematics Stack Exchange](https://math.stackexchange.com/a/5158612), and it gives two more perfect
   partitions into 42 rectangles, of the squares of sides 213,102,489,600 and 994,478,284,800. These sides are 156 and
   728 times 1,366,041,600, so scaling Ho Kim's partition also gives perfect partitions of these squares, but different
@@ -159,32 +166,33 @@ Thank you to all of them. Here is the timeline, which we will keep up to date; e
   2,402,400 in 26, in [mondrian-problem](https://github.com/platers/mondrian-problem), and Remi Sergi found the same
   24-rectangle square independently, in
   [A perfect Mondrian partition of an integer square](https://doi.org/10.5281/zenodo.25240442), a preprint posted on
-  Zenodo on 15 December. Freeman Slaughter also rescaled Victor Tao's 24-rectangle square into a 16,128 × 13,200
-  rectangle of 24 non-square pieces (17 December) and built a 42-rectangle perfect square of side
-  10,108,211,097,600,000 where four rectangles meet at one interior corner (20 December), both in
-  [perfect-mondrian](https://github.com/FreemanSlaughter/perfect-mondrian). The Mondrian problem itself is still open:
-  the minimum defect is unknown for most sides, and so is the smallest square with a perfect partition, whose side lies
-  between 1001 ([García-Colín, Leemans, Müßig and Roldán, 2024](https://doi.org/10.1016/j.dam.2024.09.021)) and
-  2,402,400. On 12 December, Ho Kim had also posted a Lean proof that the Mondrian defect is unbounded, in
-  [mondrian-defect-unbounded](https://github.com/skyho0526/mondrian-defect-unbounded).
+  Zenodo on 15 December. Freeman Slaughter rescaled Victor Tao's 24-rectangle square into a 16,128 × 13,200 rectangle
+  of 24 non-square pieces (17 December) and built a 42-rectangle perfect square of side 10,108,211,097,600,000 where
+  four rectangles meet at one interior corner (20 December), both in
+  [perfect-mondrian](https://github.com/FreemanSlaughter/perfect-mondrian). On 12 December, Ho Kim had also posted a
+  Lean proof that the Mondrian defect is unbounded, in
+  [mondrian-defect-unbounded](https://github.com/skyho0526/mondrian-defect-unbounded). The Mondrian problem itself is
+  still open: the minimum defect is unknown for most sides, and so is the smallest square with a perfect partition,
+  whose side lies between 1001
+  ([García-Colín, Leemans, Müßig and Roldán, 2024](https://doi.org/10.1016/j.dam.2024.09.021)) and 2,402,400.
 
 KamuiTranslator, Destopirow, Ho Kim, the Omega Institute, Victor Tao, Remi Sergi and Freeman Slaughter say that they
 worked with AI systems. As far as we know, none of these results has been refereed yet. How much have we checked?
 KamuiTranslator's and Destopirow's proofs, against the paper, with computer searches of our own up to side 500
 alongside; the 42 rectangles of Ho Kim's partition, Mia Müßig's two new partitions, the squares of 24 and 26
 rectangles, and Freeman Slaughter's hexagons, rectangle, four-way-corner square and polygon partitions, with programs
-of our own; his proof of the converse, by reading it; and Ho Kim's formula for Conjecture 6.3, against our values of $D_3(n)$
-([A403340](https://oeis.org/A403340)) for every side up to 300. The rest, the Lean proofs and the computer
-classifications through 26 rectangles among them, I will not check: I need my tokens for other things this week, and my
-money is a very finite quantity. 😄
+of our own; the proof of the converse, by reading it; and Ho Kim's formula for Conjecture 6.3, against our values of
+$D_3(n)$ ([A403340](https://oeis.org/A403340)) for every side up to 300. The rest, the Lean proofs and the computer
+classifications through 26 rectangles among them, I will not check: I need my tokens for other things this week, and
+my money is a very finite quantity. 😄
 
 ---
 
 ## Cut the hexagon
 
-[Cut the hexagon](https://erikaroldanroa.github.io/sophie-taeuber-arp-problem/) is an interactive lab, in English,
-French, Spanish and German: cut the hexagon along the lattice lines into pairwise non-congruent convex pieces and
-bring the defect down. For sides 1 to 12 it knows the minimum; from side 13 on, nobody knows.
+Try it yourself: [Cut the hexagon](https://erikaroldanroa.github.io/sophie-taeuber-arp-problem/) is an interactive lab,
+in English, French, Spanish and German. Cut the hexagon along the lattice lines into pairwise non-congruent convex
+pieces and bring the defect down. For sides 1 to 12 the lab knows the minimum; from side 13 on, nobody knows.
 
 From research to outreach: on paper and with colored pencils, the same question became an art-and-maths workshop
 for girls at Élargis tes Horizons (Geneva, November 2026): *low floor, no ceiling*. The lab runs on the triangular
