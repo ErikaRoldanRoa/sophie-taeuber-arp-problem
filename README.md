@@ -104,7 +104,7 @@ Thank you to all of them. Here is the timeline, which we will keep up to date; e
 | 14 December | Four pieces never have defect 1, odd $n$ included (KamuiTranslator, Destopirow), and reach defect 2 only when $n = 2m$ and $x^2 - 10m^2 = 1$ for some integer $x$ (Destopirow) | |
 | 15 December | A defect of at most $`238\,n^{5/6}`$ for $n \ge 4096^3$, claimed (Destopirow) | The same 24 rectangles, found independently, with a proof that can be checked by hand (Remi Sergi) |
 | 16 December | | A construction that rebuilds the 42 rectangles and gives two more perfect squares (Mia Müßig) |
-| 17 December | **The first perfect partition of the hexagon we know of:** 159 parallelograms of equal area, side 797,577,580,800 (Freeman Slaughter, from Victor Tao's squares) | A 16,128 × 13,200 rectangle cut into 24 non-square rectangles (Freeman Slaughter, from Victor Tao's 24-rectangle square) |
+| 17 December | **The first perfect partition of the hexagon we know of:** 159 parallelograms of equal area, side 797,577,580,800 (Freeman Slaughter, from Victor Tao's squares); a second one, side 18,982,346,423,040,000, which we built the same way and checked with our own programs | A 16,128 × 13,200 rectangle cut into 24 non-square rectangles (Freeman Slaughter, from Victor Tao's 24-rectangle square) |
 | 18 and 19 December | Smaller and fewer-piece perfect hexagons, down to **side 6,875,668,800** (159 parallelograms) and **126 parallelograms** (side 1,996,131,020,083,200); every all-parallelogram perfect hexagon comes from three perfect squares; and perfect partitions of lattice trapezoids and irregular pentagons (Freeman Slaughter) | |
 | 20 December | | A perfect square of 42 rectangles, side 10,108,211,097,600,000, where four rectangles meet at one interior corner (Freeman Slaughter) |
 | Still open | The smallest perfect hexagon, whose side lies between 39 and 6,875,668,800, and the fewest pieces it can have, between 5 and 126 | The smallest perfect square, whose side lies between 1001 and 2,402,400 |
@@ -116,7 +116,9 @@ Thank you to all of them. Here is the timeline, which we will keep up to date; e
   $b$ becomes a parallelogram of $2ab$ unit triangles, a convex polyiamond, and two such parallelograms are congruent
   only when they have the same two side lengths, as for the rectangles. So three perfect Mondrian partitions of the same
   square, 53 rectangles each and no shape used twice among the 159, make a perfect partition of the hexagon; Freeman
-  Slaughter credits the squares of Victor Tao's repository. In
+  Slaughter credits the squares of Victor Tao's repository. The same day, we built a different one the same way, of
+  side 18,982,346,423,040,000, its three squares cut into stretched copies of Victor Tao's squares of 24 and 26
+  rectangles and a few strips, and checked it with programs of our own. In
   [perfect-mondrian](https://github.com/FreemanSlaughter/perfect-mondrian/tree/main/hexagon) (18 and 19 December),
   Freeman Slaughter published the coordinates and brought the bounds down to **side 6,875,668,800** (159 parallelograms,
   116 times smaller than the first) and to **126 parallelograms** (side 1,996,131,020,083,200, built from Mia Müßig's
@@ -170,8 +172,8 @@ KamuiTranslator, Destopirow, Ho Kim, the Omega Institute, Victor Tao, Remi Sergi
 worked with AI systems. As far as we know, none of these results has been refereed yet. How much have we checked?
 KamuiTranslator's and Destopirow's proofs, against the paper, with computer searches of our own up to side 500
 alongside; the 42 rectangles of Ho Kim's partition, Mia Müßig's two new partitions, the squares of 24 and 26
-rectangles, and Freeman Slaughter's hexagons, rectangle, four-way-corner square, polygon partitions and parallelogram
-proof, with programs of our own; and Ho Kim's formula for Conjecture 6.3, against our values of $D_3(n)$
+rectangles, and Freeman Slaughter's hexagons, rectangle, four-way-corner square and polygon partitions, with programs
+of our own; his proof of the converse, by reading it; and Ho Kim's formula for Conjecture 6.3, against our values of $D_3(n)$
 ([A403340](https://oeis.org/A403340)) for every side up to 300. The rest, the Lean proofs and the computer
 classifications through 26 rectangles among them, I will not check: I need my tokens for other things this week, and my
 money is a very finite quantity. 😄
