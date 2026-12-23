@@ -111,8 +111,8 @@ detail below the table.
 | 17 December | Another perfect hexagon made only of parallelograms: 159 of equal area, side 797,577,580,800 (Freeman Slaughter, from Victor Tao's squares); a second one, side 18,982,346,423,040,000, which we built the same way and checked with our own programs | A 16,128 × 13,200 rectangle cut into 24 non-square rectangles (Freeman Slaughter, from Victor Tao's 24-rectangle square) |
 | 18 and 19 December | Smaller and fewer-piece perfect hexagons of parallelograms, down to **side 6,875,668,800** (159 parallelograms) and **126 parallelograms** (side 1,996,131,020,083,200); another proof that every all-parallelogram perfect hexagon comes from three perfect squares; and perfect partitions of lattice trapezoids and irregular pentagons (Freeman Slaughter). Lean proofs of Conjecture 6.3 and of the two four-piece results (Matthew-Eucaristo) | |
 | 20 December | | A perfect square of 42 rectangles, side 10,108,211,097,600,000, where four rectangles meet at one interior corner (Freeman Slaughter) |
-| 23 December | **The first perfect equilateral triangle we know of:** 60,690 pieces of equal area, no two congruent (menglei) | |
-| Still open | The smallest perfect hexagon, whose side lies between 39 and 504, and the fewest pieces it can have, between 5 and 9 (CazzoKenny claims that nine is the fewest, by a computer search we have not checked); the fewest pieces of a perfect equilateral triangle, between 4 and 60,690 | The smallest perfect square, whose side lies between 1001 and 2,402,400 |
+| 23 December | **The first perfect equilateral triangle we know of:** 60,690 pieces of equal area, no two congruent; a few hours later, another one with **41,160 pieces** (both menglei) | |
+| Still open | The smallest perfect hexagon, whose side lies between 39 and 504, and the fewest pieces it can have, between 5 and 9 (CazzoKenny claims that nine is the fewest, by a computer search we have not checked); the fewest pieces of a perfect equilateral triangle, between 4 and 41,160 | The smallest perfect square, whose side lies between 1001 and 2,402,400 |
 
 - **Question 10.1, a perfect partition of the hexagon** (Section 10), the challenge of the paper. It took three
   days. On 11 December 2026, "Agent 113", one of the AI agents of FlareZ123's project, wrote down
@@ -159,11 +159,13 @@ detail below the table.
   when all convex polyiamonds are allowed, the smallest perfect hexagon has a side between 39 (Observation 8.1) and
   504, and the fewest pieces are between five and nine.
 - **A perfect equilateral triangle.** On 23 December 2026, menglei shared
-  [the first one we know of](https://github.com/menglei/perfect-triangle-partition) in
+  [the first one we know of](https://github.com/menglei/perfect-triangle-partition/tree/821d8176f6ea5b1fe005d5765ffc646a7c3b2433) in
   [Discussion #1](https://github.com/ErikaRoldanRoa/sophie-taeuber-arp-problem/discussions/1): 60,690 convex polyiamonds
   of equal area, 60,301 parallelograms and 389 trapezoids, no two congruent. Its side is a number with 139 digits! It
-  uses squares and a strip method from Victor Tao's repository, and draws on Freeman Slaughter's work on polygons. We
-  rebuilt every piece from the published cutting plan and checked the whole triangle with a program of our own.
+  uses squares and a strip method from Victor Tao's repository, and draws on Freeman Slaughter's work on polygons. A few
+  hours later, menglei found [another one with **41,160 pieces**](https://github.com/menglei/perfect-triangle-partition/tree/56a67e4a6609133bd3dbe79b941aee5cfcd4910a),
+  40,849 parallelograms and 311 trapezoids, its side a number with 82 digits. We rebuilt every piece of both triangles
+  from the published cutting plans and checked them with a program of our own.
 - **The side 13.** The paper gives $S_\triangle(n)$ for every $n \le 12$. On 14 December 2026, wxhbjsdfz-cell published
   [a computer search](https://github.com/wxhbjsdfz-cell/sophie-taeuber-arp/tree/main/A403341) that finds
   $S_\triangle(13) = 5$, and finds the paper's twelve values again. We checked its two partitions into thirteen pieces,
@@ -231,7 +233,7 @@ KamuiTranslator's and Destopirow's proofs, against the paper, with computer sear
 alongside; "Agent 11"'s proofs on four pieces and on the sublinear defect, by reading them, with a program of our own for
 their formulas; the 42 rectangles of Ho Kim's partition, Mia Müßig's two new partitions, the squares of 24 and 26
 rectangles, Freeman Slaughter's hexagons, rectangle, four-way-corner square and polygon partitions, the other perfect
-hexagons and the perfect triangle named above, with programs of our own; the two proofs of the converse, by reading them; and Ho Kim's formula for Conjecture 6.3, against our values of
+hexagons and the two perfect triangles named above, with programs of our own; the two proofs of the converse, by reading them; and Ho Kim's formula for Conjecture 6.3, against our values of
 $D_3(n)$ ([A403340](https://oeis.org/A403340)) for every side up to 300. The rest, the Lean proofs and the computer
 classifications through 26 rectangles among them, I will not check: I need my tokens for other things this week, and
 my money is a very finite quantity. 😄
