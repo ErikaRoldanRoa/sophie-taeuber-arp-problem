@@ -102,20 +102,41 @@ detail below the table.
 |---|---|---|
 | 8 December | The paper, on arXiv | |
 | 9 December | Lean files on Conjecture 6.3 (the Omega Institute) | |
-| 10 and 11 December | A Lean 4 proof of Conjecture 6.3 (Ho Kim) | |
+| 10 and 11 December | A Lean 4 proof of Conjecture 6.3 (Ho Kim); **the first perfect partition of the hexagon we know of:** 32 pieces, side 151,900,766,617,600, on 11 December ("Agent 113", in FlareZ123's repository); and more notes of that day in the same repository, among them another proof of Conjecture 6.3 (not checked by us), a proof that four pieces never have defect 1, a defect of at most $`3380\,n^{5/6}`$ for $n \ge 16^6$ (all three "Agent 11"), and a proof that every perfect hexagon made only of parallelograms comes from three perfect squares ("Agent 115") | |
 | 12 December | A sublinear defect, at most a constant times $n^{5/6}$, claimed (Zixuan He) | **The first perfect Mondrian partition we know of:** 42 rectangles, side 1,366,041,600; and a Lean proof that the Mondrian defect is unbounded (both Ho Kim) |
 | 13 December | Lean files on the four-piece results, 13 and 14 December (the Omega Institute) | 24 rectangles, side 4,435,200, and 26 rectangles, side 2,402,400 (Victor Tao) |
-| 14 December | Four pieces never have defect 1, odd $n$ included (KamuiTranslator, Destopirow), and reach defect 2 only when $n = 2m$ and $x^2 - 10m^2 = 1$ for some integer $x$ (Destopirow) | |
+| 14 December | **A perfect hexagon with only nine pieces,** of side 4,788 and, a few hours later, of **side 504** (CazzoKenny); four pieces never have defect 1, odd $n$ included (KamuiTranslator, Destopirow), and reach defect 2 only when $n = 2m$ and $x^2 - 10m^2 = 1$ for some integer $x$ (Destopirow); the next value after the paper's table, $S_\triangle(13) = 5$, by a computer search, and **the first perfect hexagons made only of parallelograms that we know of:** 153 and 159 of equal area, with a proof for $3k$ parallelograms for every $k \ge 51$ (wxhbjsdfz-cell, from Victor Tao's 24 rectangles) | |
 | 15 December | A defect of at most $`238\,n^{5/6}`$ for $n \ge 4096^3$, claimed (Destopirow) | The same 24 rectangles, found independently, with a proof that can be checked by hand (Remi Sergi) |
 | 16 December | | A construction that rebuilds the 42 rectangles and gives two more perfect squares (Mia Müßig) |
-| 17 December | **The first perfect partition of the hexagon we know of:** 159 parallelograms of equal area, side 797,577,580,800 (Freeman Slaughter, from Victor Tao's squares); a second one, side 18,982,346,423,040,000, which we built the same way and checked with our own programs | A 16,128 × 13,200 rectangle cut into 24 non-square rectangles (Freeman Slaughter, from Victor Tao's 24-rectangle square) |
-| 18 and 19 December | Smaller and fewer-piece perfect hexagons, down to **side 6,875,668,800** (159 parallelograms) and **126 parallelograms** (side 1,996,131,020,083,200); every all-parallelogram perfect hexagon comes from three perfect squares; and perfect partitions of lattice trapezoids and irregular pentagons (Freeman Slaughter) | |
+| 17 December | Another perfect hexagon made only of parallelograms: 159 of equal area, side 797,577,580,800 (Freeman Slaughter, from Victor Tao's squares); a second one, side 18,982,346,423,040,000, which we built the same way and checked with our own programs | A 16,128 × 13,200 rectangle cut into 24 non-square rectangles (Freeman Slaughter, from Victor Tao's 24-rectangle square) |
+| 18 and 19 December | Smaller and fewer-piece perfect hexagons of parallelograms, down to **side 6,875,668,800** (159 parallelograms) and **126 parallelograms** (side 1,996,131,020,083,200); another proof that every all-parallelogram perfect hexagon comes from three perfect squares; and perfect partitions of lattice trapezoids and irregular pentagons (Freeman Slaughter). Lean proofs of Conjecture 6.3 and of the two four-piece results (Matthew-Eucaristo) | |
 | 20 December | | A perfect square of 42 rectangles, side 10,108,211,097,600,000, where four rectangles meet at one interior corner (Freeman Slaughter) |
-| Still open | The smallest perfect hexagon, whose side lies between 39 and 6,875,668,800, and the fewest pieces it can have, between 5 and 126 | The smallest perfect square, whose side lies between 1001 and 2,402,400 |
+| 23 December | **The first perfect equilateral triangle we know of:** 60,690 pieces of equal area, no two congruent (menglei) | |
+| Still open | The smallest perfect hexagon, whose side lies between 39 and 504, and the fewest pieces it can have, between 5 and 9 (CazzoKenny claims that nine is the fewest, by a computer search we have not checked); the fewest pieces of a perfect equilateral triangle, between 4 and 60,690 | The smallest perfect square, whose side lies between 1001 and 2,402,400 |
 
-- **Question 10.1, a perfect partition of the hexagon** (Section 10), the challenge of the paper. On 17 December 2026,
-  Freeman Slaughter posted the first one [on X](https://x.com/IsomorphismThm/status/2133582934666059871): the hexagon
-  of side 797,577,580,800 cut into 159 parallelograms of equal area, no two congruent. Here is the idea. The hexagon
+- **Question 10.1, a perfect partition of the hexagon** (Section 10), the challenge of the paper. It took three
+  days. On 11 December 2026, "Agent 113", one of the AI agents of FlareZ123's project, wrote down
+  [the first one we know of](https://github.com/FlareZ123/sniper/blob/main/problems/sophie-taeuber-arp-perfect-partitions/im-results/perfect-32-piece-agent113.md):
+  32 pieces, side 151,900,766,617,600. On 14 December, CazzoKenny published
+  [perfect hexagons with only **nine pieces**](https://github.com/cazzokenny/Sophie-Taeuber-Arp-Problem): one of side
+  4,788 and, a few hours later, twelve arrangements of **side 504**. In the first of the twelve, the nine pieces are three
+  trapezoids, three parallelograms and three pentagons, each of 169,344 unit triangles. We rebuilt all of these from
+  their published coordinates and checked them with programs of our own. CazzoKenny also claims, by a computer search,
+  that no perfect hexagon has fewer than nine pieces and that 504 is the smallest side for nine; we have not checked
+  that.
+
+  On 14 December too, wxhbjsdfz-cell published
+  [the first perfect hexagons made only of parallelograms](https://github.com/wxhbjsdfz-cell/sophie-taeuber-arp/tree/main/perfect-parallelograms)
+  that we know of: one of 153 parallelograms, side 20,797,335,616,539,201,551,424,552,960,000, and one of 159, side
+  372,202,871,040,000, both built from Victor Tao's square of 24 rectangles, with a proof that $3k$ parallelograms are
+  possible for every $k \ge 51$. We checked the two hexagons with a program of our own, not the proof.
+
+  I learned of the work of FlareZ123, CazzoKenny and wxhbjsdfz-cell on 23 December; until then, this page gave Freeman
+  Slaughter's hexagon of 17 December, below, as the first.
+
+  On 17 December, Freeman Slaughter posted another perfect hexagon
+  [on X](https://x.com/IsomorphismThm/status/2133582934666059871), also made only of parallelograms: side 797,577,580,800,
+  cut into 159 of equal area, no two congruent. Here is the idea. The hexagon
   is made of three rhombi with angles of 60 and 120 degrees, and such a rhombus is a square drawn at a slant. Slanted,
   a rectangle of sides $a$ and $b$ becomes a parallelogram of $2ab$ unit triangles, a convex polyiamond, and two such
   parallelograms are congruent only when they have the same two side lengths, as for the rectangles. So three perfect
@@ -125,35 +146,63 @@ detail below the table.
   Tao's squares of 24 and 26 rectangles and a few strips, and checked it with programs of our own.
 
   On 18 and 19 December, Freeman Slaughter published the coordinates in
-  [perfect-mondrian](https://github.com/FreemanSlaughter/perfect-mondrian/tree/main/hexagon) and brought the bounds
-  down: to **side 6,875,668,800** (159 parallelograms, 116 times smaller than the first) and to **126 parallelograms**
+  [perfect-mondrian](https://github.com/FreemanSlaughter/perfect-mondrian/tree/main/hexagon) and brought the hexagons
+  of parallelograms down: to **side 6,875,668,800** (159 parallelograms, 116 times smaller than the one of 17 December) and to **126 parallelograms**
   (side 1,996,131,020,083,200, built from Mia Müßig's 42-rectangle square and two of Victor Tao's). Freeman Slaughter
-  also proved the converse: *every* perfect partition of $\mathrm{hex}(n)$ into parallelograms has $3r$ pieces and
+  also proved the converse, which "Agent 115" had proved in another way in
+  [a note](https://github.com/FlareZ123/sniper/blob/main/problems/sophie-taeuber-arp-perfect-partitions/im-results/strip-barrier-agent115.md)
+  dated 11 December: *every* perfect partition of $\mathrm{hex}(n)$ into parallelograms has $3r$ pieces and
   projects onto three perfect Mondrian partitions of the same square with no rectangle shape shared among them (at
   least 81 pieces if Victor Tao's classifications through 26 rectangles hold). The same repository gives perfect
-  convex-polyiamond partitions of lattice trapezoids and irregular pentagons; the equilateral triangle stays open. So,
+  convex-polyiamond partitions of lattice trapezoids and irregular pentagons, and a proof that an equilateral triangle
+  has none with two or three pieces; whether it has one at all stayed open until 23 December (next item). So,
   when all convex polyiamonds are allowed, the smallest perfect hexagon has a side between 39 (Observation 8.1) and
-  6,875,668,800, and the fewest pieces are between five and 126.
-- **Four pieces never have defect 1** (Section 10, problem 2). In the paper I had it only for even $n$.
-  KamuiTranslator proved it for every $n$ in
+  504, and the fewest pieces are between five and nine.
+- **A perfect equilateral triangle.** On 23 December 2026, menglei shared
+  [the first one we know of](https://github.com/menglei/perfect-triangle-partition) in
+  [Discussion #1](https://github.com/ErikaRoldanRoa/sophie-taeuber-arp-problem/discussions/1): 60,690 convex polyiamonds
+  of equal area, 60,301 parallelograms and 389 trapezoids, no two congruent. Its side is a number with 139 digits! It
+  uses squares and a strip method from Victor Tao's repository, and draws on Freeman Slaughter's work on polygons. We
+  rebuilt every piece from the published cutting plan and checked the whole triangle with a program of our own.
+- **The side 13.** The paper gives $S_\triangle(n)$ for every $n \le 12$. On 14 December 2026, wxhbjsdfz-cell published
+  [a computer search](https://github.com/wxhbjsdfz-cell/sophie-taeuber-arp/tree/main/A403341) that finds
+  $S_\triangle(13) = 5$, and finds the paper's twelve values again. We checked its two partitions into thirteen pieces,
+  of 75 to 80 unit triangles, so $S_\triangle(13) \le 5$; we have not repeated the exhaustive search that rules out
+  anything smaller.
+- **Four pieces never have defect 1** (Section 10, problem 2). In the paper I had it only for even $n$. The first proof
+  for every $n$ that we know of is in
+  [a note](https://github.com/FlareZ123/sniper/blob/main/problems/sophie-taeuber-arp-perfect-partitions/im-results/agent11-four-piece-bounds.md)
+  dated 11 December 2026 by "Agent 11", another AI agent of FlareZ123's project, which I learned of on 23 December. We
+  read it step by step and checked its formulas with a program of our own. KamuiTranslator gave a proof in
   [Discussion #1](https://github.com/ErikaRoldanRoa/sophie-taeuber-arp-problem/discussions/1) of this repository on
   14 December 2026, and Destopirow's note gives another proof (next item).
 - **Four pieces reach defect 2 only when $n = 2m$ with $x^2 - 10m^2 = 1$, and a lower bound for $D_4(n)$, the
   four-piece analogue of Corollary 5.2** (Section 10, problem 2). Destopirow proved both in
   [sophie-taeuber-arp-four-pieces](https://github.com/Destopirow/sophie-taeuber-arp-four-pieces), in a note dated
   14 December 2026. Corollary 5.5 builds such partitions for these $n$, so four pieces reach defect 2 exactly for them.
+  "Agent 11"'s note of 11 December (previous item) also has a lower bound for $D_4(n)$ of this kind, and
+  [another note](https://github.com/FlareZ123/sniper/blob/main/problems/sophie-taeuber-arp-perfect-partitions/im-results/defect-two-complete-agent102.md)
+  of that day, by "Agent 102", claims the statement on defect 2; we have not checked that one.
 - **Conjecture 6.3, the exact value of $D_3(n)$** (Section 10, problem 1). Ho Kim posted a Lean 4 proof in
   [hexagon-three-polyiamonds](https://github.com/skyho0526/hexagon-three-polyiamonds) on 10 and 11 December 2026. The
   Omega Institute's library [trureturing](https://github.com/the-omega-institute/trureturing) also holds Lean files on
-  it, first committed on 9 December, and on the four-piece results, committed on 13 and 14 December.
-- **Question 10.3, a sublinear defect** (Section 10). Zixuan He claims that $S_\triangle(n) = o(n)$, with a defect of at
+  it, first committed on 9 December, and on the four-piece results, committed on 13 and 14 December. "Agent 11" wrote
+  [another proof](https://github.com/FlareZ123/sniper/blob/main/problems/sophie-taeuber-arp-perfect-partitions/im-results/agent11-three-piece-conjecture63.md),
+  dated 11 December, which we have not checked. On 19 December, Matthew-Eucaristo published Lean proofs of the
+  conjecture and of the two four-piece results above in
+  [math-problems](https://github.com/Matthew-Eucaristo/math-problems/tree/main/problems/hexagon-three-pieces); we have
+  not checked them either.
+- **Question 10.3, a sublinear defect** (Section 10). The answer is yes. The first proof we know of is in
+  [a note](https://github.com/FlareZ123/sniper/blob/main/problems/sophie-taeuber-arp-perfect-partitions/im-results/agent11-sublinear-q103.md)
+  dated 11 December 2026 by "Agent 11": a defect of at most $`3380\,n^{5/6}`$ for every $n \ge 16^6$. We read it step by
+  step, and a program of our own carried out its construction for four values of $n$. Zixuan He claims that $S_\triangle(n) = o(n)$, with a defect of at
   most a constant times $n^{5/6}$ for every large enough $n$, in
   [Sublinear area defect for convex dissections of a triangular-lattice hexagon](https://zenodo.org/records/25121305), a
   preprint posted on Zenodo on 12 December 2026. The pieces are parallelograms, cut in strips as Garrison, Seiler and
   Semchankau cut the square. Destopirow posted another proof by the same method, with explicit constants: a defect of at
   most $`238\,n^{5/6}`$ for every $n \ge 4096^3$, in
   [open-math-notes](https://github.com/Destopirow/open-math-notes/tree/645fa310c1dff8e8fd18d9f263bb2cc53407eabc/taeuber-arp-sublinear-defect)
-  on 15 December 2026. We have checked neither.
+  on 15 December 2026. We have checked neither of these two.
 - **The square.** On 12 December 2026, Ho Kim posted the first perfect Mondrian partition we know of: a square of side
   1,366,041,600 cut into 42 pairwise non-congruent rectangles of equal area, in
   [perfect-mondrian-partition](https://github.com/skyho0526/perfect-mondrian-partition). It answers Section 1 of the
@@ -176,12 +225,13 @@ detail below the table.
   whose side lies between 1001
   ([García-Colín, Leemans, Müßig and Roldán, 2024](https://doi.org/10.1016/j.dam.2024.09.021)) and 2,402,400.
 
-KamuiTranslator, Destopirow, Ho Kim, the Omega Institute, Victor Tao, Remi Sergi and Freeman Slaughter say that they
-worked with AI systems. As far as we know, none of these results has been refereed yet. How much have we checked?
+KamuiTranslator, Destopirow, Ho Kim, the Omega Institute, Victor Tao, Remi Sergi, Freeman Slaughter, FlareZ123,
+CazzoKenny, wxhbjsdfz-cell and menglei say that they worked with AI systems. As far as we know, none of these results has been refereed yet. How much have we checked?
 KamuiTranslator's and Destopirow's proofs, against the paper, with computer searches of our own up to side 500
-alongside; the 42 rectangles of Ho Kim's partition, Mia Müßig's two new partitions, the squares of 24 and 26
-rectangles, and Freeman Slaughter's hexagons, rectangle, four-way-corner square and polygon partitions, with programs
-of our own; the proof of the converse, by reading it; and Ho Kim's formula for Conjecture 6.3, against our values of
+alongside; "Agent 11"'s proofs on four pieces and on the sublinear defect, by reading them, with a program of our own for
+their formulas; the 42 rectangles of Ho Kim's partition, Mia Müßig's two new partitions, the squares of 24 and 26
+rectangles, Freeman Slaughter's hexagons, rectangle, four-way-corner square and polygon partitions, the other perfect
+hexagons and the perfect triangle named above, with programs of our own; the two proofs of the converse, by reading them; and Ho Kim's formula for Conjecture 6.3, against our values of
 $D_3(n)$ ([A403340](https://oeis.org/A403340)) for every side up to 300. The rest, the Lean proofs and the computer
 classifications through 26 rectangles among them, I will not check: I need my tokens for other things this week, and
 my money is a very finite quantity. 😄
@@ -192,7 +242,8 @@ my money is a very finite quantity. 😄
 
 Try it yourself: [Cut the hexagon](https://erikaroldanroa.github.io/sophie-taeuber-arp-problem/) is an interactive lab,
 in English, French, Spanish and German. Cut the hexagon along the lattice lines into pairwise non-congruent convex
-pieces and bring the defect down. For sides 1 to 12 the lab knows the minimum; from side 13 on, nobody knows.
+pieces and bring the defect down. For sides 1 to 12 the lab knows the minimum. For side 13, a computer search of December 2026 now finds 5 (see above);
+from side 14 on, nobody knows.
 
 From research to outreach: on paper and with colored pencils, the same question became an art-and-maths workshop
 for girls at Élargis tes Horizons (Geneva, November 2026): *low floor, no ceiling*. The lab runs on the triangular
