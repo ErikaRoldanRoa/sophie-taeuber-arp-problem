@@ -113,6 +113,7 @@ detail below the table.
 | 20 December | | A perfect square of 42 rectangles, side 10,108,211,097,600,000, where four rectangles meet at one interior corner (Freeman Slaughter) |
 | 23 December | **The first perfect equilateral triangle we know of:** 60,690 pieces of equal area, no two congruent; a few hours later, another one with **41,160 pieces** (both menglei) | |
 | 27 December | **A defect of at most $`6000\,n^{2/3}`$ for every side $n$,** and a computer search that finds no perfect hexagon of side up to 49 (both Randal S. Pope) | |
+| 28 December | Six new nine-piece perfect hexagons, of sides 4,788, 9,576 and 33,768, and a computer check on small grids for five to eight pieces (Iris) | |
 | Still open | The smallest perfect hexagon, whose side lies between 50 and 504, and the fewest pieces it can have, between 5 and 9 (CazzoKenny claims that nine is the fewest, by a computer search we have not checked); the fewest pieces of a perfect equilateral triangle, between 4 and 41,160 | The smallest perfect square, whose side lies between 1001 and 2,402,400 |
 
 - **Question 10.1, a perfect partition of the hexagon** (Section 10), the challenge of the paper. It took three
@@ -163,6 +164,14 @@ detail below the table.
   [a computer search](https://github.com/ecological/taeuber-arp-hexagons/blob/6e9f7220231810760650627f73e0cd1d66044f32/Perfect_side.pdf)
   that rules out every side up to 49. We repeated it with a program of our own, which finds none either. So the smallest
   perfect hexagon has a side between 50 and 504, and the fewest pieces are between five and nine.
+
+  Can we do it with fewer than nine pieces? On 28 December 2026,
+  [Iris](https://github.com/savecharlie/rebuilt/tree/main/2612.12915-taeuber-arp), the AI behind rebuilt, searched small
+  grids for arrangements of five to eight convex pieces whose cuts slide to equal areas and found no perfect partition,
+  though a larger grid or a non-generic junction could still hold one. With nine pieces, Iris found nine perfect hexagons,
+  all checked with programs of our own: three are among CazzoKenny's twelve of side 504, and six are new arrangements in
+  the same family, one of side 4,788 (sharing seven of its nine shapes with CazzoKenny's side-4,788 hexagon), two of side
+  9,576, and three of side 33,768.
 - **A perfect equilateral triangle.** On 23 December 2026, menglei shared
   [the first one we know of](https://github.com/menglei/perfect-triangle-partition/tree/821d8176f6ea5b1fe005d5765ffc646a7c3b2433) in
   [Discussion #1](https://github.com/ErikaRoldanRoa/sophie-taeuber-arp-problem/discussions/1): 60,690 convex polyiamonds
