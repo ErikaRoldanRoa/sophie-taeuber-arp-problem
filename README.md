@@ -112,7 +112,7 @@ detail below the table.
 | 18 and 19 December | Smaller and fewer-piece perfect hexagons of parallelograms, down to **side 6,875,668,800** (159 parallelograms) and **126 parallelograms** (side 1,996,131,020,083,200); another proof that every all-parallelogram perfect hexagon comes from three perfect squares; and perfect partitions of lattice trapezoids and irregular pentagons (Freeman Slaughter). Lean proofs of Conjecture 6.3 and of the two four-piece results (Matthew-Eucaristo) | |
 | 20 December | | A perfect square of 42 rectangles, side 10,108,211,097,600,000, where four rectangles meet at one interior corner (Freeman Slaughter) |
 | 23 December | **The first perfect equilateral triangle we know of:** 60,690 pieces of equal area, no two congruent; a few hours later, another one with **41,160 pieces** (both menglei) | |
-| 27 December | **A defect of at most $`6000\,n^{2/3}`$ for every side $n$,** and a computer search that finds no perfect hexagon of side up to 49 (both Randal S. Pope) | |
+| 27 December | **A defect of at most $`6000\,n^{2/3}`$ for every side $n$,** perfect hexagons with **every number of pieces from 73 on**, and a computer search that finds no perfect hexagon of side up to 49 (all three Randal S. Pope) | |
 | 28 December | Six new nine-piece perfect hexagons, of sides 4,788, 9,576 and 33,768, and a computer check on small grids for five to eight pieces (Iris) | |
 | Still open | The smallest perfect hexagon, whose side lies between 50 and 504, and the fewest pieces it can have, between 5 and 9 (CazzoKenny claims that nine is the fewest, by a computer search we have not checked); the fewest pieces of a perfect equilateral triangle, between 4 and 41,160 | The smallest perfect square, whose side lies between 1001 and 2,402,400 |
 
@@ -171,7 +171,10 @@ detail below the table.
   though a larger grid or a non-generic junction could still hold one. With nine pieces, Iris found nine perfect hexagons,
   all checked with programs of our own: three are among CazzoKenny's twelve of side 504, and six are new arrangements in
   the same family, one of side 4,788 (sharing seven of its nine shapes with CazzoKenny's side-4,788 hexagon), two of side
-  9,576, and three of side 33,768.
+  9,576, and three of side 33,768. And above nine pieces, which counts occur? On 27 December 2026 too, Randal S. Pope
+  proved in [Perfect_Counts.pdf](https://github.com/ecological/taeuber-arp-hexagons/blob/d0c21a6dbfdc5aafbf6367a22b44089006ff77fa/counts/Perfect_Counts.pdf)
+  that **every** number of pieces from 73 on is possible if we let the side length vary; we read the proof and checked
+  its schedules and boards with programs of our own.
 - **A perfect equilateral triangle.** On 23 December 2026, menglei shared
   [the first one we know of](https://github.com/menglei/perfect-triangle-partition/tree/821d8176f6ea5b1fe005d5765ffc646a7c3b2433) in
   [Discussion #1](https://github.com/ErikaRoldanRoa/sophie-taeuber-arp-problem/discussions/1): 60,690 convex polyiamonds
@@ -250,7 +253,7 @@ KamuiTranslator, Destopirow, Ho Kim, the Omega Institute, Victor Tao, Remi Sergi
 CazzoKenny, wxhbjsdfz-cell, menglei and Randal S. Pope say that they worked with AI systems. As far as we know, none of these results has been refereed yet. How much have we checked?
 KamuiTranslator's and Destopirow's proofs, against the paper, with computer searches of our own up to side 500
 alongside; "Agent 11"'s proofs on four pieces and on the sublinear defect, by reading them, with a program of our own for
-their formulas; Randal S. Pope's proof of the new bound, by reading it, with a program of our own for its construction, and the search up to
+their formulas; Randal S. Pope's proofs of the new bound and of every piece count from 73 on, by reading them, with programs of our own for their constructions, and the search up to
 side 49, by repeating it with a program of our own; the 42 rectangles of Ho Kim's partition, Mia Müßig's two new partitions, the squares of 24 and 26
 rectangles, Freeman Slaughter's hexagons, rectangle, four-way-corner square and polygon partitions, the other perfect
 hexagons and the two perfect triangles named above, with programs of our own; the two proofs of the converse, by reading them; and Ho Kim's formula for Conjecture 6.3, against our values of
